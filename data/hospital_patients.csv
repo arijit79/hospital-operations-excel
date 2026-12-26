@@ -1,0 +1,2401 @@
+patient_id,admission_date,department,age,length_of_stay_days,bill_inr,wait_minutes,readmitted_30d,insurance
+P2000,2025-01-21,General Medicine,30,10,96612.0,40,No,Insurance
+P2001,2025-06-13,Neurology,12,3,44869.0,19,No,Cash
+P2002,2025-01-14,General Medicine,42,3,28548.0,31,No,Insurance
+P2003,2025-05-13,Orthopaedics,26,3,36605.0,87,No,Insurance
+P2004,2025-01-22,Paediatrics,77,8,56860.0,112,No,Govt Scheme
+P2005,2025-05-14,Cardiology,82,7,92257.0,23,No,Govt Scheme
+P2006,2025-06-11,Paediatrics,11,2,21539.0,42,No,Insurance
+P2007,2025-04-01,Cardiology,73,5,34990.0,43,No,Cash
+P2008,2025-05-18,Orthopaedics,71,4,30577.0,14,No,Insurance
+P2009,2025-06-07,General Medicine,2,2,28554.0,59,Yes,Insurance
+P2010,2025-05-02,General Medicine,27,2,34138.0,9,No,Cash
+P2011,2025-06-08,Neurology,44,2,23167.0,14,No,Cash
+P2012,2025-05-22,Neurology,86,4,54515.0,31,No,Insurance
+P2013,2025-03-08,Cardiology,61,3,39377.0,12,No,Insurance
+P2014,2025-03-22,General Medicine,71,1,19332.0,57,No,Cash
+P2015,2025-04-15,Cardiology,52,12,93861.0,142,Yes,Govt Scheme
+P2016,2025-06-20,Cardiology,7,3,52419.0,25,No,Cash
+P2017,2025-03-14,Paediatrics,40,10,125194.0,13,No,Cash
+P2018,2025-04-13,Oncology,48,2,20397.0,14,No,Cash
+P2019,2025-02-10,General Medicine,69,2,25640.0,11,No,Insurance
+P2020,2025-06-20,Oncology,88,1,15601.0,46,No,Insurance
+P2021,2025-01-20,Cardiology,13,3,41083.0,20,No,Cash
+P2022,2025-04-25,Oncology,67,2,28725.0,17,No,Cash
+P2023,2025-03-31,Cardiology,83,1,13877.0,5,No,Cash
+P2024,2025-02-16,General Medicine,86,8,122834.0,17,No,Cash
+P2025,2025-03-11,Paediatrics,56,1,12316.0,38,No,Cash
+P2026,2025-04-07,Orthopaedics,68,3,31100.0,28,No,Insurance
+P2027,2025-02-10,General Medicine,81,3,45027.0,9,Yes,Govt Scheme
+P2028,2025-04-12,Orthopaedics,34,9,111240.0,33,No,Govt Scheme
+P2029,2025-05-08,Cardiology,88,1,21066.0,38,Yes,Insurance
+P2030,2025-05-29,Orthopaedics,57,6,76466.0,22,No,Cash
+P2031,2025-04-07,General Medicine,54,5,79143.0,94,No,Cash
+P2032,2025-05-27,Orthopaedics,63,3,36236.0,11,No,Cash
+P2033,2025-04-16,Orthopaedics,1,4,47038.0,8,No,Insurance
+P2034,2025-04-17,Neurology,10,10,139330.0,43,Yes,Cash
+P2035,2025-04-20,Neurology,8,3,35091.0,55,No,Cash
+P2036,2025-02-27,Cardiology,36,3,28825.0,12,No,Cash
+P2037,2025-02-05,General Medicine,75,3,30217.0,17,Yes,Insurance
+P2038,2025-01-12,Cardiology,85,9,86509.0,18,No,Cash
+P2039,2025-04-01,Orthopaedics,60,6,91865.0,49,No,Insurance
+P2040,2025-03-21,Neurology,7,2,24152.0,31,No,Govt Scheme
+P2041,2025-04-17,Cardiology,45,4,35074.0,60,No,Cash
+P2042,2025-05-07,General Medicine,12,3,35737.0,25,No,Insurance
+P2043,2025-01-23,Neurology,47,5,83245.0,37,No,Cash
+P2044,2025-06-27,Paediatrics,80,4,30842.0,53,No,Insurance
+P2045,2025-06-26,Orthopaedics,32,2,36957.0,100,No,Cash
+P2046,2025-05-23,General Medicine,9,1,16088.0,16,No,Cash
+P2047,2025-03-31,Neurology,10,3,20816.0,5,No,Govt Scheme
+P2048,2025-06-29,Oncology,22,4,34371.0,35,No,Insurance
+P2049,2025-01-11,General Medicine,48,4,52009.0,45,No,Cash
+P2050,2025-03-22,Paediatrics,64,5,50424.0,33,No,Cash
+P2051,2025-06-24,General Medicine,49,2,28828.0,41,No,Govt Scheme
+P2052,2025-03-20,Cardiology,82,2,23048.0,8,No,Cash
+P2053,2025-05-20,General Medicine,21,3,22788.0,44,No,Cash
+P2054,2025-04-12,Cardiology,1,3,42897.0,94,No,Insurance
+P2055,2025-04-21,Orthopaedics,30,5,45137.0,57,No,Cash
+P2056,2025-06-09,Orthopaedics,58,3,43182.0,6,No,Insurance
+P2057,2025-03-31,Cardiology,30,3,41701.0,47,No,Insurance
+P2058,2025-02-09,Neurology,49,2,24745.0,19,No,Insurance
+P2059,2025-04-27,Neurology,12,6,56568.0,13,Yes,Govt Scheme
+P2060,2025-03-01,General Medicine,80,7,38845.0,84,No,Insurance
+P2061,2025-04-30,Cardiology,26,2,34268.0,26,No,Insurance
+P2062,2025-05-02,Cardiology,62,2,30829.0,64,No,Insurance
+P2063,2025-03-28,General Medicine,89,4,51448.0,35,Yes,Govt Scheme
+P2064,2025-05-12,Cardiology,38,11,82303.0,30,No,Insurance
+P2065,2025-02-24,Paediatrics,1,8,83133.0,51,No,Cash
+P2066,2025-02-01,Neurology,10,2,18569.0,20,No,Govt Scheme
+P2067,2025-01-06,Paediatrics,20,2,21958.0,49,Yes,Insurance
+P2068,2025-05-23,General Medicine,77,4,63021.0,41,No,Insurance
+P2069,2025-06-10,General Medicine,75,9,86112.0,53,No,Insurance
+P2070,2025-04-30,Orthopaedics,87,3,34864.0,123,No,Insurance
+P2071,2025-01-10,General Medicine,37,7,49526.0,32,No,Cash
+P2072,2025-04-03,Orthopaedics,55,8,63355.0,22,No,Cash
+P2073,2025-04-15,Cardiology,4,3,27008.0,40,No,Govt Scheme
+P2074,2025-04-28,Orthopaedics,47,1,18790.0,21,No,Insurance
+P2075,2025-03-10,Cardiology,70,1,17194.0,24,No,Cash
+P2076,2025-06-21,Oncology,44,2,23188.0,26,No,Cash
+P2077,2025-01-07,Cardiology,83,6,68889.0,30,No,Cash
+P2078,2025-04-02,Cardiology,78,5,74583.0,5,No,Cash
+P2079,2025-05-14,Paediatrics,10,1,17663.0,50,No,Cash
+P2080,2025-04-07,Paediatrics,74,5,40474.0,32,No,Govt Scheme
+P2081,2025-02-16,General Medicine,17,1,12488.0,6,No,Insurance
+P2082,2025-01-20,General Medicine,5,1,14514.0,70,No,Govt Scheme
+P2083,2025-05-01,General Medicine,87,5,57491.0,87,No,Insurance
+P2084,2025-05-12,Orthopaedics,79,4,54757.0,25,No,Insurance
+P2085,2025-03-24,Paediatrics,55,9,113369.0,17,No,Cash
+P2086,2025-03-25,Paediatrics,48,3,47478.0,40,No,Cash
+P2087,2025-05-28,Paediatrics,14,4,44925.0,54,No,Insurance
+P2088,2025-06-22,Orthopaedics,42,3,34476.0,18,No,Cash
+P2089,2025-04-24,Cardiology,64,3,36392.0,22,No,Insurance
+P2090,2025-02-20,Cardiology,70,6,32175.0,73,No,Insurance
+P2091,2025-03-06,Oncology,67,2,24318.0,78,No,Cash
+P2092,2025-06-14,Paediatrics,91,3,30472.0,22,Yes,Insurance
+P2093,2025-05-08,Neurology,15,6,43375.0,21,No,Cash
+P2094,2025-02-22,Orthopaedics,5,8,108415.0,13,No,Insurance
+P2095,2025-05-04,Orthopaedics,34,6,51369.0,35,No,Cash
+P2096,2025-01-09,Neurology,35,3,39453.0,13,No,Insurance
+P2097,2025-03-25,General Medicine,77,1,11754.0,58,No,Cash
+P2098,2025-03-23,Paediatrics,53,2,21851.0,22,No,Insurance
+P2099,2025-05-30,Cardiology,23,6,98336.0,10,No,Cash
+P2100,2025-02-21,General Medicine,90,1,18352.0,7,No,Insurance
+P2101,2025-06-17,Paediatrics,59,6,84529.0,17,No,Cash
+P2102,2025-02-01,Neurology,16,1,15510.0,17,No,Govt Scheme
+P2103,2025-02-26,Orthopaedics,73,6,79212.0,20,No,Insurance
+P2104,2025-05-26,Oncology,63,6,53601.0,33,No,Cash
+P2105,2025-02-04,Orthopaedics,9,4,37802.0,46,No,Insurance
+P2106,2025-01-18,Oncology,62,7,84986.0,70,No,Cash
+P2107,2025-02-16,Cardiology,69,3,46301.0,20,No,Cash
+P2108,2025-06-12,Cardiology,54,4,37506.0,32,No,Cash
+P2109,2025-02-27,Paediatrics,63,5,63022.0,47,No,Insurance
+P2110,2025-02-22,Cardiology,36,7,40026.0,38,Yes,Cash
+P2111,2025-03-23,General Medicine,75,3,31036.0,120,No,Insurance
+P2112,2025-01-28,Paediatrics,66,4,80279.0,27,No,Cash
+P2113,2025-01-08,Paediatrics,43,14,122062.0,17,No,Cash
+P2114,2025-02-08,Paediatrics,2,3,30606.0,60,No,Insurance
+P2115,2025-01-24,Paediatrics,61,3,36705.0,11,No,Insurance
+P2116,2025-03-31,Paediatrics,52,2,18248.0,30,Yes,Cash
+P2117,2025-03-20,Oncology,50,2,28030.0,69,No,Govt Scheme
+P2118,2025-04-27,Paediatrics,73,7,86860.0,8,No,Cash
+P2119,2025-04-26,Neurology,69,4,41706.0,35,No,Cash
+P2120,2025-03-02,Cardiology,5,14,191919.0,20,No,Cash
+P2121,2025-06-04,Neurology,68,1,12776.0,21,No,Cash
+P2122,2025-06-05,Paediatrics,6,6,57407.0,13,No,Insurance
+P2123,2025-01-18,Orthopaedics,62,5,71760.0,41,No,Govt Scheme
+P2124,2025-05-26,Paediatrics,75,8,98958.0,9,Yes,Govt Scheme
+P2125,2025-01-13,General Medicine,14,2,28678.0,46,No,Insurance
+P2126,2025-02-01,General Medicine,10,2,22720.0,6,No,Cash
+P2127,2025-03-18,General Medicine,80,5,56682.0,51,No,Govt Scheme
+P2128,2025-05-25,Paediatrics,24,1,11583.0,20,No,Insurance
+P2129,2025-01-17,Cardiology,84,5,53050.0,20,No,Insurance
+P2130,2025-05-15,Paediatrics,3,3,42001.0,44,No,Govt Scheme
+P2131,2025-01-29,Cardiology,31,2,18717.0,71,No,Cash
+P2132,2025-03-12,Neurology,65,8,84050.0,49,No,Insurance
+P2133,2025-01-18,General Medicine,62,6,69855.0,38,No,Insurance
+P2134,2025-05-08,Cardiology,37,7,44966.0,45,No,Govt Scheme
+P2135,2025-03-17,General Medicine,29,5,48216.0,48,No,Cash
+P2136,2025-05-09,Orthopaedics,58,2,19218.0,16,Yes,Insurance
+P2137,2025-04-14,General Medicine,31,2,22954.0,33,No,Cash
+P2138,2025-01-22,Cardiology,74,9,80911.0,80,No,Cash
+P2139,2025-03-29,Cardiology,13,3,46388.0,18,No,Cash
+P2140,2025-02-10,General Medicine,89,2,32193.0,18,No,Govt Scheme
+P2141,2025-04-15,Paediatrics,29,3,50928.0,13,No,Cash
+P2142,2025-06-11,Oncology,48,3,29997.0,85,No,Cash
+P2143,2025-06-03,Orthopaedics,16,4,43613.0,43,Yes,Insurance
+P2144,2025-03-26,Neurology,47,3,36369.0,36,No,Insurance
+P2145,2025-04-26,Paediatrics,19,1,24041.0,21,No,Cash
+P2146,2025-04-10,Cardiology,11,5,73140.0,27,No,Insurance
+P2147,2025-02-05,Cardiology,78,4,58742.0,89,No,Insurance
+P2148,2025-05-13,General Medicine,3,3,46289.0,14,No,Insurance
+P2149,2025-03-02,Neurology,89,3,30387.0,16,No,Cash
+P2150,2025-06-14,Oncology,55,3,40197.0,31,No,Cash
+P2151,2025-04-10,Cardiology,51,8,75908.0,54,Yes,Insurance
+P2152,2025-06-02,Cardiology,4,2,38479.0,47,No,Govt Scheme
+P2153,2025-04-15,Cardiology,85,3,36102.0,37,No,Cash
+P2154,2025-03-21,Oncology,80,7,76527.0,51,No,Insurance
+P2155,2025-05-16,General Medicine,77,3,44910.0,46,No,Insurance
+P2156,2025-03-09,Oncology,40,1,29636.0,55,No,Cash
+P2157,2025-04-10,Oncology,22,8,102387.0,38,No,Govt Scheme
+P2158,2025-04-02,Cardiology,75,2,17728.0,34,No,Cash
+P2159,2025-04-09,General Medicine,61,2,31736.0,53,Yes,Cash
+P2160,2025-06-12,General Medicine,55,10,61452.0,34,No,Govt Scheme
+P2161,2025-01-13,Orthopaedics,78,1,14547.0,15,No,Insurance
+P2162,2025-05-26,Neurology,36,3,31631.0,40,No,Insurance
+P2163,2025-03-13,Paediatrics,15,11,99428.0,42,No,Insurance
+P2164,2025-05-15,Orthopaedics,28,4,51655.0,25,No,Govt Scheme
+P2165,2025-01-20,Orthopaedics,64,3,45867.0,83,No,Insurance
+P2166,2025-05-22,General Medicine,68,16,214480.0,25,No,Insurance
+P2167,2025-03-16,Orthopaedics,64,1,16822.0,48,Yes,Insurance
+P2168,2025-06-17,Orthopaedics,11,3,30918.0,37,No,Cash
+P2169,2025-02-20,Oncology,68,3,39277.0,22,No,Cash
+P2170,2025-03-05,General Medicine,91,5,55688.0,14,No,Govt Scheme
+P2171,2025-05-04,Cardiology,20,3,23192.0,45,No,Cash
+P2172,2025-01-20,Cardiology,71,4,36942.0,50,No,Cash
+P2173,2025-01-19,Orthopaedics,75,4,41214.0,74,No,Cash
+P2174,2025-03-03,Paediatrics,59,5,32685.0,18,No,Cash
+P2175,2025-04-18,Orthopaedics,6,2,31794.0,11,No,Govt Scheme
+P2176,2025-04-27,Neurology,57,3,24515.0,5,No,Cash
+P2177,2025-06-12,Cardiology,32,1,14614.0,54,No,Insurance
+P2178,2025-05-15,Neurology,86,2,27274.0,55,No,Cash
+P2179,2025-03-08,Orthopaedics,3,4,25986.0,43,No,Cash
+P2180,2025-01-11,Orthopaedics,3,4,36375.0,22,No,Insurance
+P2181,2025-02-19,Cardiology,66,1,21297.0,57,Yes,Govt Scheme
+P2182,2025-01-02,Neurology,29,1,23796.0,29,No,Insurance
+P2183,2025-05-12,Paediatrics,37,7,101321.0,5,No,Govt Scheme
+P2184,2025-02-22,Neurology,77,1,17618.0,23,No,Govt Scheme
+P2185,2025-06-09,Cardiology,29,1,18872.0,92,No,Govt Scheme
+P2186,2025-05-26,Orthopaedics,31,1,19924.0,35,No,Cash
+P2187,2025-06-11,Orthopaedics,30,8,98576.0,10,No,Cash
+P2188,2025-05-04,Orthopaedics,67,2,20503.0,26,No,Insurance
+P2189,2025-05-18,General Medicine,10,3,35860.0,82,No,Insurance
+P2190,2025-06-13,Oncology,45,7,74513.0,21,No,Cash
+P2191,2025-03-10,Paediatrics,21,3,39580.0,26,No,Insurance
+P2192,2025-01-18,Orthopaedics,7,5,40165.0,73,No,Cash
+P2193,2025-02-17,Neurology,72,3,26983.0,29,No,Insurance
+P2194,2025-03-04,General Medicine,70,2,23758.0,64,No,Cash
+P2195,2025-04-08,General Medicine,88,2,28757.0,20,No,Govt Scheme
+P2196,2025-04-20,General Medicine,56,1,17090.0,32,No,Cash
+P2197,2025-04-22,Oncology,84,1,9898.0,22,Yes,Insurance
+P2198,2025-03-18,General Medicine,37,6,95530.0,6,No,Cash
+P2199,2025-01-04,Orthopaedics,14,11,86977.0,25,Yes,Insurance
+P2200,2025-03-27,Paediatrics,82,4,31720.0,13,No,Govt Scheme
+P2201,2025-02-28,Neurology,35,2,23674.0,23,No,Govt Scheme
+P2202,2025-03-02,Paediatrics,34,5,53619.0,18,No,Cash
+P2203,2025-03-08,Paediatrics,2,3,33159.0,58,No,Insurance
+P2204,2025-04-04,General Medicine,39,9,89663.0,29,No,Insurance
+P2205,2025-03-18,General Medicine,31,4,38205.0,85,No,Cash
+P2206,2025-05-21,Neurology,43,2,30184.0,14,No,Insurance
+P2207,2025-01-18,Neurology,26,6,61225.0,49,No,Cash
+P2208,2025-03-25,Paediatrics,1,3,38289.0,54,No,Insurance
+P2209,2025-06-14,Paediatrics,61,6,94546.0,6,No,Cash
+P2210,2025-01-21,Neurology,70,1,20379.0,36,No,Insurance
+P2211,2025-06-19,General Medicine,68,7,56494.0,21,No,Govt Scheme
+P2212,2025-03-16,Orthopaedics,85,1,17656.0,26,No,Govt Scheme
+P2213,2025-06-04,Paediatrics,42,7,78118.0,24,No,Govt Scheme
+P2214,2025-05-31,Oncology,39,1,18651.0,35,No,Govt Scheme
+P2215,2025-05-31,Orthopaedics,43,7,78468.0,18,No,Cash
+P2216,2025-04-27,Cardiology,57,3,31124.0,5,No,Insurance
+P2217,2025-01-24,General Medicine,60,6,87383.0,90,No,Cash
+P2218,2025-04-12,General Medicine,78,2,32276.0,17,No,Insurance
+P2219,2025-05-26,Neurology,51,2,26721.0,26,No,Govt Scheme
+P2220,2025-05-21,Cardiology,26,4,39330.0,28,No,Insurance
+P2221,2025-03-05,Orthopaedics,84,2,17661.0,24,No,Insurance
+P2222,2025-06-27,General Medicine,25,2,29962.0,61,Yes,Govt Scheme
+P2223,2025-01-29,General Medicine,1,2,26428.0,30,No,Insurance
+P2224,2025-01-10,Orthopaedics,81,4,55857.0,7,No,Cash
+P2225,2025-05-01,Orthopaedics,57,1,13807.0,32,No,Insurance
+P2226,2025-01-27,Cardiology,24,4,42692.0,32,No,Insurance
+P2227,2025-05-23,Orthopaedics,23,3,36513.0,28,No,Insurance
+P2228,2025-06-17,Orthopaedics,38,1,11643.0,16,No,Insurance
+P2229,2025-02-14,Neurology,51,5,36853.0,9,No,Cash
+P2230,2025-05-02,Cardiology,15,10,107246.0,20,No,Govt Scheme
+P2231,2025-02-03,Neurology,34,2,38992.0,54,No,Insurance
+P2232,2025-03-02,Paediatrics,76,4,60967.0,45,No,Cash
+P2233,2025-01-22,Cardiology,56,3,18217.0,84,No,Cash
+P2234,2025-05-22,Orthopaedics,31,8,91745.0,26,No,Cash
+P2235,2025-05-15,General Medicine,57,2,25006.0,11,No,Insurance
+P2236,2025-02-17,Orthopaedics,41,6,75244.0,55,No,Cash
+P2237,2025-04-03,General Medicine,77,4,48723.0,64,No,Insurance
+P2238,2025-03-06,Cardiology,88,4,35772.0,18,No,Cash
+P2239,2025-05-16,Paediatrics,14,4,55689.0,15,No,Cash
+P2240,2025-06-21,Neurology,91,5,51183.0,29,No,Cash
+P2241,2025-03-05,General Medicine,89,1,20922.0,57,No,Cash
+P2242,2025-05-19,Neurology,58,3,33717.0,45,No,Insurance
+P2243,2025-03-23,Cardiology,70,1,19947.0,58,No,Insurance
+P2244,2025-01-22,General Medicine,56,1,14823.0,42,Yes,Cash
+P2245,2025-01-07,General Medicine,56,5,72794.0,49,No,Cash
+P2246,2025-03-07,General Medicine,8,4,55513.0,108,No,Cash
+P2247,2025-04-14,Orthopaedics,37,3,45836.0,68,No,Cash
+P2248,2025-01-26,Cardiology,82,1,13962.0,15,No,Insurance
+P2249,2025-05-02,Cardiology,51,3,36683.0,15,Yes,Cash
+P2250,2025-03-17,General Medicine,50,3,22775.0,47,No,Cash
+P2251,2025-06-17,Orthopaedics,5,6,65740.0,16,No,Insurance
+P2252,2025-01-10,Paediatrics,49,4,61480.0,67,No,Insurance
+P2253,2025-06-21,General Medicine,8,1,13534.0,49,No,Govt Scheme
+P2254,2025-03-30,Neurology,36,4,46535.0,60,Yes,Insurance
+P2255,2025-02-16,Paediatrics,28,2,29556.0,25,Yes,Cash
+P2256,2025-03-19,Orthopaedics,50,3,41170.0,20,No,Cash
+P2257,2025-04-08,Neurology,91,2,30891.0,11,Yes,Cash
+P2258,2025-02-18,Neurology,81,3,30975.0,34,No,Cash
+P2259,2025-04-23,Paediatrics,25,2,22563.0,30,No,Insurance
+P2260,2025-02-02,Paediatrics,78,2,31072.0,14,No,Insurance
+P2261,2025-02-10,Neurology,84,2,37928.0,49,No,Insurance
+P2262,2025-06-27,Cardiology,58,4,46254.0,35,No,Insurance
+P2263,2025-02-03,Neurology,79,6,66637.0,56,No,Cash
+P2264,2025-05-02,Neurology,43,5,67646.0,16,No,Cash
+P2265,2025-02-05,Paediatrics,71,3,34650.0,46,No,Govt Scheme
+P2266,2025-04-03,Cardiology,72,1,20719.0,48,No,Cash
+P2267,2025-04-12,Oncology,67,1,14056.0,10,No,Cash
+P2268,2025-05-06,Oncology,49,1,19145.0,131,No,Govt Scheme
+P2269,2025-06-26,General Medicine,40,7,72827.0,14,No,Govt Scheme
+P2270,2025-02-07,Orthopaedics,13,12,89299.0,15,No,Cash
+P2271,2025-02-03,Paediatrics,24,4,51158.0,91,No,Insurance
+P2272,2025-01-18,Neurology,59,7,105290.0,39,No,Cash
+P2273,2025-06-02,General Medicine,21,2,26794.0,97,No,Cash
+P2274,2025-05-30,Neurology,5,4,38546.0,88,Yes,Cash
+P2275,2025-01-02,Neurology,68,1,22919.0,78,No,Cash
+P2276,2025-03-26,General Medicine,29,6,80396.0,70,No,Insurance
+P2277,2025-05-09,Neurology,76,5,61495.0,15,No,Govt Scheme
+P2278,2025-01-29,General Medicine,53,9,102536.0,12,No,Insurance
+P2279,2025-03-23,Paediatrics,90,1,18887.0,14,No,Cash
+P2280,2025-04-27,Paediatrics,64,5,76565.0,12,No,Cash
+P2281,2025-01-03,Orthopaedics,33,3,39797.0,14,No,Cash
+P2282,2025-06-07,General Medicine,51,1,20896.0,55,Yes,Cash
+P2283,2025-06-17,Paediatrics,18,2,29381.0,69,No,Cash
+P2284,2025-01-03,General Medicine,13,2,28795.0,67,No,Insurance
+P2285,2025-01-09,Orthopaedics,50,2,24785.0,64,No,Cash
+P2286,2025-01-03,Orthopaedics,34,2,23572.0,32,No,Cash
+P2287,2025-02-26,Cardiology,35,1,14772.0,48,No,Cash
+P2288,2025-03-27,Paediatrics,43,3,35265.0,54,No,Cash
+P2289,2025-01-06,General Medicine,18,1,14404.0,54,No,Govt Scheme
+P2290,2025-04-14,Paediatrics,88,6,65523.0,21,Yes,Insurance
+P2291,2025-06-22,Paediatrics,51,6,79907.0,15,No,Cash
+P2292,2025-05-30,Orthopaedics,89,9,124611.0,50,No,Cash
+P2293,2025-04-28,Oncology,83,2,21159.0,23,No,Govt Scheme
+P2294,2025-04-29,Cardiology,61,1,10772.0,5,No,Cash
+P2295,2025-01-23,Cardiology,4,10,114893.0,5,No,Cash
+P2296,2025-01-10,General Medicine,22,3,44272.0,58,No,Govt Scheme
+P2297,2025-05-06,Orthopaedics,34,2,18448.0,17,No,Insurance
+P2298,2025-03-07,Cardiology,12,2,24707.0,15,No,Cash
+P2299,2025-06-26,Orthopaedics,11,17,180807.0,13,No,Cash
+P2300,2025-05-02,Cardiology,18,2,31662.0,48,No,Cash
+P2301,2025-04-04,Paediatrics,26,8,106470.0,39,No,Cash
+P2302,2025-04-03,Neurology,52,1,19888.0,9,No,Cash
+P2303,2025-02-16,Cardiology,64,2,39807.0,10,No,Insurance
+P2304,2025-06-01,General Medicine,2,6,69686.0,17,No,Cash
+P2305,2025-04-15,General Medicine,31,4,40131.0,13,No,Cash
+P2306,2025-03-01,Paediatrics,14,5,64745.0,70,No,Cash
+P2307,2025-04-21,Oncology,20,3,36471.0,5,No,Cash
+P2308,2025-05-23,Orthopaedics,89,4,50041.0,51,No,Insurance
+P2309,2025-03-29,Orthopaedics,89,5,46756.0,8,No,Govt Scheme
+P2310,2025-02-27,General Medicine,89,4,36836.0,16,No,Govt Scheme
+P2311,2025-06-09,Cardiology,39,2,20267.0,14,No,Insurance
+P2312,2025-01-14,Oncology,36,4,44356.0,19,No,Cash
+P2313,2025-04-15,Orthopaedics,19,5,49207.0,10,No,Insurance
+P2314,2025-05-05,Cardiology,83,3,47740.0,37,No,Insurance
+P2315,2025-05-05,Neurology,21,3,49816.0,8,No,Insurance
+P2316,2025-04-26,Cardiology,20,4,44054.0,28,No,Cash
+P2317,2025-05-07,Paediatrics,12,6,53846.0,5,No,Insurance
+P2318,2025-05-10,General Medicine,33,2,28214.0,20,No,Insurance
+P2319,2025-03-21,Orthopaedics,62,4,36217.0,53,No,Insurance
+P2320,2025-05-01,Orthopaedics,51,4,40500.0,28,No,Insurance
+P2321,2025-03-09,Paediatrics,71,5,56741.0,55,No,Govt Scheme
+P2322,2025-03-10,Neurology,86,7,62068.0,59,No,Insurance
+P2323,2025-05-08,Neurology,63,5,46783.0,22,No,Govt Scheme
+P2324,2025-06-03,Neurology,25,2,34605.0,70,No,Cash
+P2325,2025-01-27,General Medicine,76,2,23282.0,38,Yes,Insurance
+P2326,2025-03-08,Cardiology,1,3,34582.0,57,No,Govt Scheme
+P2327,2025-04-12,Paediatrics,72,5,75770.0,48,No,Cash
+P2328,2025-03-12,Neurology,9,3,47725.0,34,No,Insurance
+P2329,2025-03-11,Orthopaedics,31,3,44659.0,15,No,Cash
+P2330,2025-01-10,Orthopaedics,4,4,49303.0,78,No,Insurance
+P2331,2025-03-16,Neurology,34,10,84901.0,27,No,Cash
+P2332,2025-06-07,Cardiology,26,2,32389.0,21,No,Insurance
+P2333,2025-06-02,Neurology,35,2,22784.0,29,No,Cash
+P2334,2025-05-25,General Medicine,45,5,34449.0,21,No,Cash
+P2335,2025-02-05,General Medicine,8,1,19529.0,20,No,Insurance
+P2336,2025-01-02,Orthopaedics,1,3,28354.0,117,No,Cash
+P2337,2025-03-04,Cardiology,81,6,52682.0,69,No,Insurance
+P2338,2025-02-15,Orthopaedics,12,4,56369.0,13,No,Cash
+P2339,2025-04-16,Orthopaedics,85,4,63563.0,34,No,Cash
+P2340,2025-05-05,Cardiology,35,4,36705.0,29,No,Cash
+P2341,2025-02-24,Orthopaedics,91,2,22009.0,58,No,Govt Scheme
+P2342,2025-02-11,Oncology,79,4,38767.0,19,No,Insurance
+P2343,2025-06-16,Oncology,54,10,146520.0,39,No,Cash
+P2344,2025-01-18,Cardiology,59,4,62144.0,21,No,Insurance
+P2345,2025-04-03,Orthopaedics,86,5,47384.0,17,No,Cash
+P2346,2025-04-21,General Medicine,41,7,95124.0,8,No,Cash
+P2347,2025-03-15,General Medicine,23,4,49150.0,10,No,Cash
+P2348,2025-03-03,General Medicine,15,4,51345.0,23,No,Cash
+P2349,2025-04-28,Paediatrics,62,4,55359.0,34,No,Insurance
+P2350,2025-04-04,Neurology,56,4,44614.0,35,No,Cash
+P2351,2025-04-09,Cardiology,46,2,30032.0,16,No,Govt Scheme
+P2352,2025-02-10,Oncology,54,3,48704.0,39,No,Insurance
+P2353,2025-02-10,General Medicine,32,1,17589.0,5,No,Govt Scheme
+P2354,2025-04-18,Orthopaedics,45,6,78123.0,43,No,Insurance
+P2355,2025-02-21,Cardiology,52,1,20251.0,19,No,Cash
+P2356,2025-01-31,Neurology,12,3,38995.0,22,Yes,Cash
+P2357,2025-06-15,Oncology,49,4,46083.0,19,Yes,Insurance
+P2358,2025-02-21,Neurology,4,2,29959.0,12,Yes,Cash
+P2359,2025-03-29,General Medicine,78,4,40319.0,12,No,Govt Scheme
+P2360,2025-03-29,Paediatrics,47,5,61880.0,36,No,Govt Scheme
+P2361,2025-03-04,Neurology,55,4,38918.0,10,No,Cash
+P2362,2025-04-09,General Medicine,16,10,93307.0,22,No,Govt Scheme
+P2363,2025-06-20,Oncology,74,4,24566.0,20,No,Insurance
+P2364,2025-04-22,General Medicine,79,3,39182.0,35,No,Cash
+P2365,2025-04-21,Oncology,66,2,26049.0,43,No,Insurance
+P2366,2025-03-31,Orthopaedics,56,2,36873.0,107,No,Cash
+P2367,2025-05-05,Cardiology,57,8,69163.0,77,No,Cash
+P2368,2025-01-01,Cardiology,26,8,71262.0,31,No,Cash
+P2369,2025-02-19,Cardiology,14,6,63377.0,5,No,Cash
+P2370,2025-01-02,General Medicine,18,1,14639.0,39,No,Govt Scheme
+P2371,2025-02-06,Orthopaedics,8,2,18574.0,13,No,Cash
+P2372,2025-01-29,Cardiology,38,3,42317.0,60,No,Govt Scheme
+P2373,2025-03-24,General Medicine,75,2,32709.0,20,No,Cash
+P2374,2025-06-21,General Medicine,90,4,41691.0,5,Yes,Cash
+P2375,2025-03-16,Cardiology,23,5,48827.0,122,No,Govt Scheme
+P2376,2025-05-22,Paediatrics,42,5,52875.0,27,Yes,Insurance
+P2377,2025-05-22,Orthopaedics,49,1,15910.0,85,No,Insurance
+P2378,2025-03-31,Orthopaedics,70,1,16606.0,16,No,Govt Scheme
+P2379,2025-02-10,Neurology,20,4,60532.0,36,No,Cash
+P2380,2025-02-25,Paediatrics,18,4,53344.0,41,No,Govt Scheme
+P2381,2025-04-19,General Medicine,25,1,19067.0,16,Yes,Govt Scheme
+P2382,2025-01-07,Paediatrics,21,5,45327.0,23,No,Insurance
+P2383,2025-03-23,General Medicine,4,2,36118.0,19,No,Govt Scheme
+P2384,2025-03-31,Cardiology,7,3,46740.0,90,No,Govt Scheme
+P2385,2025-05-13,Orthopaedics,44,1,20244.0,66,No,Cash
+P2386,2025-06-06,General Medicine,4,2,43007.0,25,No,Govt Scheme
+P2387,2025-06-19,Orthopaedics,60,2,24695.0,15,No,Cash
+P2388,2025-05-04,Cardiology,66,5,47673.0,15,No,Cash
+P2389,2025-01-31,General Medicine,76,7,62739.0,41,No,Insurance
+P2390,2025-04-02,Cardiology,10,11,96264.0,46,No,Insurance
+P2391,2025-06-03,Paediatrics,91,2,28045.0,15,Yes,Insurance
+P2392,2025-02-08,Orthopaedics,71,6,53934.0,31,No,Cash
+P2393,2025-05-25,Orthopaedics,60,1,8115.0,24,No,Insurance
+P2394,2025-01-05,Oncology,23,6,53019.0,27,No,Cash
+P2395,2025-05-02,Paediatrics,36,2,29383.0,24,No,Cash
+P2396,2025-05-19,General Medicine,71,6,73976.0,8,No,Cash
+P2397,2025-01-28,Neurology,49,3,19569.0,10,No,Insurance
+P2398,2025-03-29,General Medicine,72,4,40815.0,5,No,Govt Scheme
+P2399,2025-05-14,Orthopaedics,63,3,33511.0,24,No,Govt Scheme
+P2400,2025-03-26,Orthopaedics,5,3,36125.0,25,No,Insurance
+P2401,2025-03-10,Orthopaedics,18,4,56595.0,15,No,Insurance
+P2402,2025-06-18,Orthopaedics,79,2,21678.0,31,No,Cash
+P2403,2025-06-24,Neurology,59,1,19465.0,16,No,Insurance
+P2404,2025-03-16,Cardiology,46,5,61634.0,19,No,Insurance
+P2405,2025-03-21,Paediatrics,48,3,33407.0,11,No,Cash
+P2406,2025-04-04,Cardiology,48,2,25743.0,13,Yes,Cash
+P2407,2025-01-28,Orthopaedics,40,3,34704.0,43,No,Cash
+P2408,2025-04-29,Paediatrics,87,4,52573.0,51,No,Insurance
+P2409,2025-05-19,Oncology,64,3,31887.0,30,No,Cash
+P2410,2025-04-21,General Medicine,52,5,63287.0,37,No,Cash
+P2411,2025-05-22,Orthopaedics,86,5,73719.0,38,No,Insurance
+P2412,2025-04-23,Oncology,10,5,66252.0,18,No,Cash
+P2413,2025-03-19,Cardiology,66,3,23163.0,40,No,Govt Scheme
+P2414,2025-02-20,Cardiology,23,3,28001.0,52,No,Cash
+P2415,2025-05-26,Cardiology,1,2,30424.0,18,No,Cash
+P2416,2025-05-05,Orthopaedics,81,2,26962.0,42,No,Cash
+P2417,2025-04-24,General Medicine,72,4,44497.0,13,No,Cash
+P2418,2025-02-02,General Medicine,43,2,23898.0,23,Yes,Govt Scheme
+P2419,2025-05-01,Paediatrics,13,2,21730.0,16,No,Cash
+P2420,2025-02-22,Neurology,25,5,31865.0,26,No,Insurance
+P2421,2025-03-08,Cardiology,38,4,31646.0,40,No,Cash
+P2422,2025-06-27,Orthopaedics,76,3,38753.0,26,Yes,Cash
+P2423,2025-02-08,Neurology,89,7,102078.0,45,No,Cash
+P2424,2025-06-02,Cardiology,83,5,82640.0,18,No,Insurance
+P2425,2025-01-24,Paediatrics,3,7,75176.0,44,No,Insurance
+P2426,2025-01-20,General Medicine,9,5,39968.0,21,No,Cash
+P2427,2025-05-17,Cardiology,53,4,47040.0,27,No,Cash
+P2428,2025-04-29,Paediatrics,47,1,16386.0,7,No,Insurance
+P2429,2025-06-24,Neurology,27,5,29417.0,23,No,Cash
+P2430,2025-06-03,Neurology,40,3,25712.0,9,No,Cash
+P2431,2025-04-14,Cardiology,90,7,54058.0,30,No,Cash
+P2432,2025-05-19,Paediatrics,56,12,161233.0,24,No,Govt Scheme
+P2433,2025-03-23,Paediatrics,24,5,53755.0,75,No,Cash
+P2434,2025-01-14,Orthopaedics,20,2,23025.0,56,No,Cash
+P2435,2025-01-05,Neurology,74,1,19855.0,147,No,Insurance
+P2436,2025-02-19,General Medicine,87,1,20818.0,130,Yes,Govt Scheme
+P2437,2025-06-12,Neurology,49,2,22394.0,39,No,Cash
+P2438,2025-01-21,Oncology,58,4,49651.0,9,No,Insurance
+P2439,2025-06-11,Oncology,59,1,16310.0,36,No,Insurance
+P2440,2025-02-26,Oncology,73,4,58156.0,26,No,Govt Scheme
+P2441,2025-03-16,Cardiology,34,4,49735.0,83,No,Cash
+P2442,2025-04-26,General Medicine,29,7,49711.0,25,No,Insurance
+P2443,2025-05-11,Paediatrics,11,1,17882.0,40,Yes,Govt Scheme
+P2444,2025-01-28,Cardiology,53,5,59338.0,28,No,Insurance
+P2445,2025-05-13,Paediatrics,55,10,98363.0,10,No,Cash
+P2446,2025-05-20,General Medicine,52,5,47825.0,19,No,Cash
+P2447,2025-01-17,Neurology,12,4,29632.0,31,No,Insurance
+P2448,2025-06-05,General Medicine,39,3,42316.0,22,No,Cash
+P2449,2025-04-09,General Medicine,63,4,50697.0,10,No,Insurance
+P2450,2025-05-04,Neurology,70,1,16416.0,52,No,Cash
+P2451,2025-02-19,Paediatrics,25,9,66714.0,21,No,Govt Scheme
+P2452,2025-05-12,General Medicine,31,5,60911.0,80,No,Insurance
+P2453,2025-05-02,Cardiology,13,2,21902.0,36,No,Insurance
+P2454,2025-01-16,General Medicine,10,7,42228.0,20,No,Govt Scheme
+P2455,2025-02-01,Cardiology,22,1,18966.0,19,Yes,Insurance
+P2456,2025-05-18,Paediatrics,91,2,17049.0,17,No,Insurance
+P2457,2025-05-14,Orthopaedics,28,2,28754.0,100,No,Insurance
+P2458,2025-02-16,Oncology,66,1,20322.0,12,No,Govt Scheme
+P2459,2025-03-25,Oncology,7,2,24487.0,5,No,Cash
+P2460,2025-05-17,Cardiology,29,3,45001.0,9,No,Govt Scheme
+P2461,2025-05-28,Paediatrics,47,2,32246.0,25,No,Cash
+P2462,2025-02-02,Cardiology,3,2,22769.0,53,Yes,Insurance
+P2463,2025-05-22,Oncology,91,5,56595.0,52,No,Cash
+P2464,2025-03-17,Oncology,8,1,18013.0,57,No,Insurance
+P2465,2025-05-03,Neurology,66,5,59550.0,16,No,Govt Scheme
+P2466,2025-01-15,Orthopaedics,84,2,30050.0,10,No,Insurance
+P2467,2025-01-08,Paediatrics,70,2,33258.0,23,Yes,Insurance
+P2468,2025-03-13,General Medicine,63,3,44368.0,33,No,Insurance
+P2469,2025-05-19,Oncology,31,4,35892.0,11,No,Cash
+P2470,2025-05-16,Neurology,91,10,110017.0,37,No,Insurance
+P2471,2025-04-20,Neurology,36,3,23529.0,52,No,Insurance
+P2472,2025-05-25,Neurology,33,2,30948.0,37,No,Insurance
+P2473,2025-01-24,Cardiology,2,14,202183.0,33,No,Cash
+P2474,2025-04-04,Cardiology,24,3,39921.0,33,No,Cash
+P2475,2025-02-27,General Medicine,22,7,50646.0,15,No,Insurance
+P2476,2025-03-19,Neurology,19,6,47836.0,10,No,Cash
+P2477,2025-06-29,Paediatrics,69,2,29164.0,68,No,Insurance
+P2478,2025-04-19,General Medicine,84,4,41373.0,85,No,Cash
+P2479,2025-06-12,Orthopaedics,79,8,108820.0,54,No,Govt Scheme
+P2480,2025-06-28,Orthopaedics,51,6,77278.0,8,No,Govt Scheme
+P2481,2025-02-25,Oncology,70,2,34830.0,49,No,Cash
+P2482,2025-05-07,General Medicine,34,12,84032.0,86,No,Insurance
+P2483,2025-03-31,General Medicine,63,3,44195.0,63,No,Insurance
+P2484,2025-03-25,Cardiology,69,2,29015.0,18,No,Cash
+P2485,2025-01-08,Orthopaedics,87,14,137185.0,64,Yes,Cash
+P2486,2025-04-13,Oncology,74,11,74470.0,20,Yes,Govt Scheme
+P2487,2025-06-27,Neurology,34,5,75034.0,38,No,Insurance
+P2488,2025-04-27,Cardiology,84,6,46545.0,79,No,Cash
+P2489,2025-06-24,General Medicine,15,7,47678.0,77,No,Govt Scheme
+P2490,2025-02-06,Cardiology,28,3,36916.0,9,No,Insurance
+P2491,2025-01-21,Orthopaedics,64,6,84747.0,47,No,Govt Scheme
+P2492,2025-01-18,Orthopaedics,35,1,17207.0,36,No,Cash
+P2493,2025-03-04,Orthopaedics,46,3,27131.0,29,No,Cash
+P2494,2025-02-03,General Medicine,87,6,68601.0,11,No,Insurance
+P2495,2025-01-11,Cardiology,4,3,51412.0,44,No,Cash
+P2496,2025-06-11,Cardiology,82,1,24627.0,17,No,Cash
+P2497,2025-05-26,Neurology,46,1,17197.0,98,No,Govt Scheme
+P2498,2025-05-06,Oncology,1,5,56957.0,7,No,Cash
+P2499,2025-03-25,Cardiology,5,5,54322.0,19,No,Cash
+P2500,2025-01-18,General Medicine,10,6,59307.0,33,No,Govt Scheme
+P2501,2025-06-20,Oncology,43,5,50410.0,38,No,Govt Scheme
+P2502,2025-06-28,Cardiology,74,12,128437.0,5,No,Govt Scheme
+P2503,2025-01-26,Orthopaedics,6,6,53009.0,114,No,Insurance
+P2504,2025-04-30,Cardiology,78,4,45645.0,29,No,Insurance
+P2505,2025-01-15,Paediatrics,86,2,21752.0,19,No,Cash
+P2506,2025-02-04,Oncology,1,6,68062.0,19,No,Cash
+P2507,2025-06-16,General Medicine,75,1,22820.0,29,No,Cash
+P2508,2025-03-10,Paediatrics,7,6,72971.0,72,No,Govt Scheme
+P2509,2025-06-16,Oncology,87,3,38431.0,9,No,Insurance
+P2510,2025-05-04,Neurology,85,3,56234.0,40,No,Insurance
+P2511,2025-06-03,Oncology,64,1,20005.0,18,No,Cash
+P2512,2025-01-10,Cardiology,67,2,35456.0,14,No,Cash
+P2513,2025-02-19,General Medicine,19,8,113852.0,23,No,Insurance
+P2514,2025-02-18,Cardiology,29,1,18280.0,17,No,Insurance
+P2515,2025-06-29,Cardiology,52,2,11396.0,130,No,Govt Scheme
+P2516,2025-04-18,Neurology,45,2,30188.0,58,Yes,Govt Scheme
+P2517,2025-01-24,General Medicine,28,2,20693.0,24,No,Insurance
+P2518,2025-06-04,Cardiology,86,4,41157.0,62,No,Insurance
+P2519,2025-03-22,General Medicine,58,3,24741.0,37,Yes,Insurance
+P2520,2025-01-12,Oncology,45,6,40136.0,40,Yes,Cash
+P2521,2025-02-27,Cardiology,87,2,31325.0,59,No,Cash
+P2522,2025-06-19,Cardiology,72,2,28737.0,13,Yes,Insurance
+P2523,2025-05-30,General Medicine,85,14,144131.0,60,No,Cash
+P2524,2025-02-13,Cardiology,10,4,44737.0,56,No,Insurance
+P2525,2025-05-19,Cardiology,6,9,102968.0,86,No,Insurance
+P2526,2025-06-20,Neurology,83,1,20147.0,149,No,Cash
+P2527,2025-03-22,Paediatrics,55,3,36393.0,40,No,Insurance
+P2528,2025-05-22,Orthopaedics,21,3,40712.0,14,No,Cash
+P2529,2025-04-18,Neurology,76,1,17349.0,34,No,Cash
+P2530,2025-06-04,Cardiology,47,6,36674.0,14,No,Cash
+P2531,2025-06-10,Cardiology,19,2,28500.0,7,No,Cash
+P2532,2025-02-20,Cardiology,35,7,61733.0,54,No,Insurance
+P2533,2025-01-15,Neurology,63,3,53584.0,44,No,Insurance
+P2534,2025-06-10,Cardiology,16,4,59303.0,51,No,Insurance
+P2535,2025-06-17,Paediatrics,51,3,38422.0,46,No,Cash
+P2536,2025-02-03,Paediatrics,6,4,51602.0,61,No,Govt Scheme
+P2537,2025-06-24,Paediatrics,5,5,24019.0,20,Yes,Cash
+P2538,2025-01-11,Cardiology,50,10,69328.0,77,No,Insurance
+P2539,2025-01-28,Oncology,74,5,53694.0,12,Yes,Govt Scheme
+P2540,2025-04-11,General Medicine,48,2,31671.0,34,No,Govt Scheme
+P2541,2025-05-31,Orthopaedics,59,5,53894.0,35,No,Cash
+P2542,2025-06-27,Neurology,66,4,65668.0,92,No,Insurance
+P2543,2025-01-25,Neurology,79,3,36098.0,10,No,Insurance
+P2544,2025-05-11,Neurology,34,2,36612.0,26,No,Insurance
+P2545,2025-03-11,Neurology,43,11,76792.0,32,Yes,Cash
+P2546,2025-05-20,Neurology,24,5,66920.0,36,No,Govt Scheme
+P2547,2025-03-23,Paediatrics,70,1,13236.0,23,No,Insurance
+P2548,2025-01-27,Neurology,8,2,23277.0,22,No,Insurance
+P2549,2025-04-25,Orthopaedics,25,8,88018.0,46,Yes,Cash
+P2550,2025-03-24,Paediatrics,18,6,48991.0,23,No,Cash
+P2551,2025-03-23,Orthopaedics,60,2,29923.0,54,No,Insurance
+P2552,2025-04-07,Cardiology,7,3,30786.0,14,No,Cash
+P2553,2025-02-17,Neurology,83,3,39594.0,5,No,Insurance
+P2554,2025-06-20,Paediatrics,29,5,56907.0,40,No,Cash
+P2555,2025-03-12,Orthopaedics,85,7,78621.0,18,No,Insurance
+P2556,2025-03-01,Oncology,26,1,11094.0,43,No,Cash
+P2557,2025-05-21,General Medicine,6,3,46338.0,25,No,Govt Scheme
+P2558,2025-05-30,Orthopaedics,29,4,27562.0,12,No,Insurance
+P2559,2025-01-19,Oncology,2,5,62325.0,36,No,Cash
+P2560,2025-01-11,Orthopaedics,75,5,81440.0,27,No,Insurance
+P2561,2025-03-31,General Medicine,91,1,17772.0,11,No,Insurance
+P2562,2025-06-06,Cardiology,60,2,24014.0,50,Yes,Cash
+P2563,2025-05-08,Orthopaedics,39,2,27556.0,37,Yes,Cash
+P2564,2025-05-02,General Medicine,86,6,61171.0,55,No,Insurance
+P2565,2025-01-03,Neurology,18,3,22580.0,9,No,Insurance
+P2566,2025-06-16,Cardiology,59,3,30050.0,5,No,Cash
+P2567,2025-04-05,Oncology,43,7,51094.0,28,No,Insurance
+P2568,2025-05-20,Neurology,88,4,56791.0,125,No,Govt Scheme
+P2569,2025-01-22,Paediatrics,37,2,30452.0,39,No,Cash
+P2570,2025-06-26,General Medicine,74,5,47060.0,19,No,Govt Scheme
+P2571,2025-01-31,Orthopaedics,73,11,104744.0,16,No,Cash
+P2572,2025-04-01,Orthopaedics,51,2,24983.0,82,Yes,Insurance
+P2573,2025-02-04,Oncology,14,8,97898.0,47,No,Insurance
+P2574,2025-04-05,Cardiology,64,3,35152.0,42,No,Insurance
+P2575,2025-06-15,Paediatrics,59,3,31481.0,41,No,Cash
+P2576,2025-01-09,Orthopaedics,38,3,42028.0,6,No,Govt Scheme
+P2577,2025-03-02,Orthopaedics,19,5,71761.0,28,No,Cash
+P2578,2025-03-14,Cardiology,29,4,47889.0,35,No,Insurance
+P2579,2025-06-02,General Medicine,68,2,20333.0,82,No,Insurance
+P2580,2025-01-17,General Medicine,49,13,164861.0,6,No,Cash
+P2581,2025-06-26,Neurology,90,5,32844.0,155,No,Cash
+P2582,2025-06-13,General Medicine,26,4,33985.0,41,No,Govt Scheme
+P2583,2025-03-14,Neurology,81,5,53033.0,5,No,Insurance
+P2584,2025-05-21,Oncology,77,1,21060.0,62,No,Cash
+P2585,2025-06-15,Cardiology,44,4,34304.0,72,No,Insurance
+P2586,2025-03-02,Oncology,59,3,50281.0,11,No,Cash
+P2587,2025-05-30,Oncology,36,1,18597.0,17,No,Govt Scheme
+P2588,2025-04-17,Oncology,90,2,22705.0,75,No,Cash
+P2589,2025-04-04,Cardiology,70,3,24029.0,101,No,Insurance
+P2590,2025-03-29,Orthopaedics,10,4,55043.0,33,No,Cash
+P2591,2025-06-02,General Medicine,21,5,54579.0,59,Yes,Insurance
+P2592,2025-01-29,Neurology,21,1,13714.0,25,No,Cash
+P2593,2025-04-07,General Medicine,11,3,29981.0,25,No,Insurance
+P2594,2025-05-29,Neurology,79,3,54052.0,17,No,Govt Scheme
+P2595,2025-01-24,Cardiology,68,2,30029.0,17,No,Insurance
+P2596,2025-05-13,Orthopaedics,69,2,28964.0,61,No,Insurance
+P2597,2025-06-28,General Medicine,49,7,63809.0,48,No,Cash
+P2598,2025-01-26,Orthopaedics,21,1,18930.0,17,No,Insurance
+P2599,2025-02-16,Neurology,55,3,25246.0,50,No,Insurance
+P2600,2025-04-25,General Medicine,52,8,89950.0,31,No,Cash
+P2601,2025-05-26,General Medicine,57,2,27321.0,28,Yes,Cash
+P2602,2025-03-17,Orthopaedics,16,4,31730.0,45,No,Cash
+P2603,2025-01-04,Cardiology,67,5,48403.0,15,No,Insurance
+P2604,2025-02-18,Cardiology,23,5,40563.0,74,No,Cash
+P2605,2025-01-20,General Medicine,83,1,16357.0,17,No,Cash
+P2606,2025-06-09,Paediatrics,14,2,10153.0,41,No,Insurance
+P2607,2025-03-23,Orthopaedics,6,1,23246.0,9,Yes,Govt Scheme
+P2608,2025-05-24,Neurology,16,6,47123.0,39,No,Cash
+P2609,2025-05-05,General Medicine,45,3,36224.0,61,No,Insurance
+P2610,2025-06-04,Orthopaedics,59,6,56529.0,48,No,Cash
+P2611,2025-03-29,Paediatrics,58,12,132325.0,32,No,Cash
+P2612,2025-04-29,Neurology,45,2,29060.0,21,Yes,Cash
+P2613,2025-04-27,Orthopaedics,88,8,114868.0,7,No,Insurance
+P2614,2025-03-07,Paediatrics,21,3,26847.0,9,No,Cash
+P2615,2025-04-05,Paediatrics,66,1,20038.0,23,No,Govt Scheme
+P2616,2025-05-16,Neurology,80,2,26319.0,21,No,Insurance
+P2617,2025-03-11,General Medicine,65,8,80898.0,58,No,Cash
+P2618,2025-06-22,Orthopaedics,38,7,99579.0,111,No,Insurance
+P2619,2025-06-02,Orthopaedics,29,4,37341.0,5,No,Govt Scheme
+P2620,2025-03-23,Neurology,45,5,75669.0,58,No,Cash
+P2621,2025-01-07,Orthopaedics,77,3,19346.0,34,No,Cash
+P2622,2025-03-19,Oncology,63,10,108165.0,17,No,Insurance
+P2623,2025-05-19,Paediatrics,25,3,32457.0,44,No,Insurance
+P2624,2025-02-19,Neurology,11,6,31535.0,87,No,Govt Scheme
+P2625,2025-05-20,General Medicine,82,2,28828.0,20,No,Insurance
+P2626,2025-06-05,Oncology,33,4,49130.0,69,Yes,Cash
+P2627,2025-02-20,Neurology,54,1,20748.0,72,Yes,Cash
+P2628,2025-01-13,Paediatrics,73,3,24383.0,66,No,Cash
+P2629,2025-01-09,Orthopaedics,21,4,49504.0,63,No,Cash
+P2630,2025-02-04,Neurology,68,5,52466.0,54,No,Cash
+P2631,2025-02-19,Paediatrics,21,6,79916.0,12,No,Insurance
+P2632,2025-05-31,Orthopaedics,45,4,44268.0,46,No,Insurance
+P2633,2025-04-28,General Medicine,46,5,73759.0,5,No,Insurance
+P2634,2025-05-21,Cardiology,67,4,54054.0,9,No,Govt Scheme
+P2635,2025-06-08,General Medicine,38,7,100659.0,40,No,Cash
+P2636,2025-05-08,Cardiology,32,4,49017.0,26,No,Insurance
+P2637,2025-02-16,General Medicine,27,6,82343.0,5,No,Cash
+P2638,2025-01-23,General Medicine,64,1,20146.0,31,No,Cash
+P2639,2025-01-05,Orthopaedics,14,5,70865.0,40,Yes,Govt Scheme
+P2640,2025-01-31,General Medicine,76,3,32140.0,33,No,Insurance
+P2641,2025-03-10,Cardiology,1,1,18155.0,55,No,Cash
+P2642,2025-01-30,Neurology,58,1,23719.0,52,No,Cash
+P2643,2025-06-02,Paediatrics,38,1,21617.0,10,No,Cash
+P2644,2025-05-31,Oncology,43,3,28207.0,7,No,Govt Scheme
+P2645,2025-01-23,Orthopaedics,23,2,23939.0,30,No,Cash
+P2646,2025-01-25,Cardiology,48,6,80839.0,46,No,Cash
+P2647,2025-01-07,Oncology,11,7,77285.0,35,No,Govt Scheme
+P2648,2025-04-02,Orthopaedics,91,4,51095.0,27,No,Govt Scheme
+P2649,2025-05-28,General Medicine,25,8,74346.0,80,No,Insurance
+P2650,2025-04-11,Oncology,19,2,23968.0,5,No,Insurance
+P2651,2025-05-28,General Medicine,50,4,33628.0,7,No,Insurance
+P2652,2025-04-11,Orthopaedics,74,2,23817.0,30,No,Cash
+P2653,2025-02-26,Cardiology,58,5,34881.0,7,No,Cash
+P2654,2025-02-14,Oncology,55,6,33584.0,17,No,Govt Scheme
+P2655,2025-06-13,Oncology,36,6,61911.0,53,No,Insurance
+P2656,2025-02-01,Orthopaedics,63,4,56126.0,74,No,Insurance
+P2657,2025-03-18,Paediatrics,78,2,22730.0,34,No,Govt Scheme
+P2658,2025-06-23,Cardiology,7,3,53073.0,26,No,Insurance
+P2659,2025-04-04,Paediatrics,1,4,53808.0,84,No,Cash
+P2660,2025-04-06,General Medicine,30,2,26459.0,31,No,Cash
+P2661,2025-06-26,Orthopaedics,35,6,94928.0,10,No,Cash
+P2662,2025-06-20,Cardiology,65,2,21570.0,24,No,Insurance
+P2663,2025-03-24,Orthopaedics,77,6,66054.0,9,No,Insurance
+P2664,2025-03-22,Oncology,4,3,20772.0,20,No,Govt Scheme
+P2665,2025-05-30,Cardiology,63,2,21890.0,38,No,Insurance
+P2666,2025-01-23,Orthopaedics,60,1,17795.0,6,No,Cash
+P2667,2025-03-05,Cardiology,52,4,43452.0,81,No,Govt Scheme
+P2668,2025-05-28,Neurology,9,2,23106.0,52,No,Govt Scheme
+P2669,2025-03-02,Oncology,11,3,24447.0,23,No,Insurance
+P2670,2025-06-10,Oncology,66,3,44725.0,44,No,Govt Scheme
+P2671,2025-01-26,Paediatrics,78,3,21572.0,29,Yes,Cash
+P2672,2025-03-30,Cardiology,11,1,21394.0,56,No,Insurance
+P2673,2025-05-19,Cardiology,15,10,86843.0,32,No,Insurance
+P2674,2025-02-11,Orthopaedics,15,4,31135.0,5,No,Insurance
+P2675,2025-03-22,General Medicine,89,2,25706.0,25,No,Cash
+P2676,2025-06-04,Neurology,39,2,22139.0,80,No,Govt Scheme
+P2677,2025-03-23,Paediatrics,82,5,53286.0,49,No,Govt Scheme
+P2678,2025-01-04,General Medicine,83,6,56132.0,20,No,Insurance
+P2679,2025-04-17,Cardiology,21,1,28365.0,39,Yes,Cash
+P2680,2025-03-29,Orthopaedics,31,2,29720.0,13,No,Insurance
+P2681,2025-06-05,Neurology,13,11,109477.0,21,No,Insurance
+P2682,2025-05-05,General Medicine,83,2,27482.0,44,No,Cash
+P2683,2025-02-23,Paediatrics,37,3,59946.0,69,No,Cash
+P2684,2025-02-08,Oncology,72,2,26428.0,11,No,Cash
+P2685,2025-06-12,Orthopaedics,91,4,44741.0,29,No,Insurance
+P2686,2025-06-15,Orthopaedics,67,1,14165.0,74,No,Cash
+P2687,2025-05-01,Cardiology,22,7,93301.0,28,No,Cash
+P2688,2025-03-06,Orthopaedics,54,3,38474.0,6,No,Cash
+P2689,2025-04-10,Orthopaedics,70,1,12445.0,78,No,Govt Scheme
+P2690,2025-03-09,Neurology,32,3,41441.0,49,No,Cash
+P2691,2025-03-27,Paediatrics,50,5,61639.0,5,No,Cash
+P2692,2025-06-19,Cardiology,89,2,26488.0,51,No,Cash
+P2693,2025-05-04,Oncology,26,5,61585.0,19,No,Govt Scheme
+P2694,2025-04-17,Cardiology,80,7,113312.0,48,Yes,Insurance
+P2695,2025-05-04,Oncology,77,2,36467.0,52,No,Cash
+P2696,2025-01-25,Orthopaedics,22,2,36713.0,14,Yes,Insurance
+P2697,2025-02-15,Cardiology,53,2,30132.0,43,No,Cash
+P2698,2025-03-02,General Medicine,25,10,106070.0,23,No,Insurance
+P2699,2025-02-04,Cardiology,76,5,70556.0,6,No,Insurance
+P2700,2025-05-01,Paediatrics,33,3,19449.0,25,No,Cash
+P2701,2025-03-16,General Medicine,3,5,52659.0,49,No,Cash
+P2702,2025-06-20,General Medicine,16,4,42736.0,57,No,Cash
+P2703,2025-05-09,General Medicine,39,1,16242.0,28,No,Govt Scheme
+P2704,2025-03-08,Orthopaedics,77,7,79011.0,12,No,Insurance
+P2705,2025-06-07,Paediatrics,17,6,75968.0,13,No,Insurance
+P2706,2025-02-04,Neurology,85,5,45491.0,31,No,Cash
+P2707,2025-02-22,Orthopaedics,9,2,12588.0,27,No,Cash
+P2708,2025-05-11,General Medicine,75,8,104058.0,8,No,Insurance
+P2709,2025-01-17,Neurology,80,5,55602.0,47,No,Govt Scheme
+P2710,2025-01-04,Cardiology,46,8,76642.0,24,No,Insurance
+P2711,2025-03-04,Oncology,3,3,26984.0,30,No,Govt Scheme
+P2712,2025-06-06,Orthopaedics,33,16,175714.0,7,No,Cash
+P2713,2025-05-27,Oncology,55,4,34507.0,52,No,Cash
+P2714,2025-06-22,Neurology,49,4,36560.0,72,No,Cash
+P2715,2025-04-07,Neurology,64,12,151705.0,49,No,Cash
+P2716,2025-03-26,General Medicine,91,12,139430.0,11,No,Cash
+P2717,2025-01-18,General Medicine,44,6,74637.0,34,No,Cash
+P2718,2025-03-27,Cardiology,39,3,44865.0,8,No,Cash
+P2719,2025-03-05,Orthopaedics,71,6,58856.0,24,No,Cash
+P2720,2025-03-30,Neurology,67,3,43122.0,29,No,Cash
+P2721,2025-03-28,Paediatrics,57,2,29181.0,5,No,Cash
+P2722,2025-05-28,Paediatrics,33,4,59095.0,55,No,Insurance
+P2723,2025-06-23,Paediatrics,55,7,80424.0,29,No,Cash
+P2724,2025-04-10,Paediatrics,62,4,47846.0,10,No,Insurance
+P2725,2025-06-15,Cardiology,26,1,18102.0,30,No,Cash
+P2726,2025-06-22,Paediatrics,36,5,73785.0,37,No,Insurance
+P2727,2025-03-18,Neurology,21,1,21384.0,87,No,Insurance
+P2728,2025-02-27,Oncology,55,5,65561.0,47,No,Insurance
+P2729,2025-06-26,Paediatrics,85,2,12319.0,47,No,Govt Scheme
+P2730,2025-04-28,Orthopaedics,70,7,45841.0,20,No,Insurance
+P2731,2025-02-08,Oncology,28,5,71826.0,60,No,Insurance
+P2732,2025-05-22,Cardiology,53,9,97497.0,45,No,Cash
+P2733,2025-06-03,Paediatrics,65,2,30531.0,47,No,Insurance
+P2734,2025-03-30,General Medicine,62,3,29902.0,48,No,Cash
+P2735,2025-06-13,Paediatrics,89,1,11510.0,30,No,Govt Scheme
+P2736,2025-06-01,General Medicine,18,5,71442.0,5,No,Cash
+P2737,2025-04-17,Orthopaedics,86,4,51659.0,8,No,Insurance
+P2738,2025-02-18,General Medicine,51,1,20809.0,20,No,Govt Scheme
+P2739,2025-05-12,Orthopaedics,83,4,27070.0,64,No,Cash
+P2740,2025-04-26,General Medicine,80,1,21126.0,10,No,Cash
+P2741,2025-05-12,Paediatrics,82,3,42570.0,41,No,Insurance
+P2742,2025-01-01,Cardiology,77,11,129422.0,5,No,Govt Scheme
+P2743,2025-06-17,Paediatrics,15,5,57287.0,27,No,Cash
+P2744,2025-06-07,Paediatrics,54,3,33225.0,30,No,Cash
+P2745,2025-01-02,Orthopaedics,36,1,16112.0,29,No,Cash
+P2746,2025-06-13,Paediatrics,53,3,32301.0,38,No,Insurance
+P2747,2025-02-22,General Medicine,91,4,53496.0,21,Yes,Insurance
+P2748,2025-06-27,Cardiology,30,3,37710.0,62,No,Cash
+P2749,2025-02-14,General Medicine,19,2,23349.0,8,No,Insurance
+P2750,2025-02-05,General Medicine,67,7,59868.0,16,No,Insurance
+P2751,2025-01-01,General Medicine,26,3,34828.0,7,No,Govt Scheme
+P2752,2025-05-09,Cardiology,43,3,33732.0,36,No,Cash
+P2753,2025-06-27,Oncology,81,7,98627.0,40,No,Insurance
+P2754,2025-02-27,Orthopaedics,74,2,25940.0,25,No,Cash
+P2755,2025-02-11,General Medicine,16,4,19834.0,23,No,Cash
+P2756,2025-06-02,Neurology,64,5,85596.0,54,Yes,Insurance
+P2757,2025-03-09,General Medicine,10,5,47638.0,19,No,Insurance
+P2758,2025-04-07,Orthopaedics,56,4,29559.0,83,No,Cash
+P2759,2025-02-27,Oncology,8,4,57280.0,11,No,Cash
+P2760,2025-06-09,Neurology,4,13,156510.0,25,No,Govt Scheme
+P2761,2025-06-14,Neurology,25,6,55968.0,83,No,Cash
+P2762,2025-06-28,Paediatrics,44,1,15803.0,37,No,Insurance
+P2763,2025-06-27,Orthopaedics,90,3,42300.0,9,No,Cash
+P2764,2025-03-27,General Medicine,26,2,21181.0,69,No,Govt Scheme
+P2765,2025-02-24,Cardiology,62,4,39412.0,5,No,Insurance
+P2766,2025-03-28,Paediatrics,87,6,67348.0,20,No,Insurance
+P2767,2025-06-29,Neurology,8,4,27832.0,37,No,Insurance
+P2768,2025-06-25,Neurology,75,1,18509.0,6,No,Cash
+P2769,2025-02-19,Paediatrics,45,6,59007.0,77,No,Govt Scheme
+P2770,2025-04-25,Orthopaedics,23,2,28617.0,26,No,Govt Scheme
+P2771,2025-06-01,Neurology,11,6,71232.0,86,No,Cash
+P2772,2025-06-19,General Medicine,77,1,11323.0,18,No,Insurance
+P2773,2025-06-08,Paediatrics,24,10,90380.0,11,No,Insurance
+P2774,2025-05-12,General Medicine,29,4,48724.0,48,No,Cash
+P2775,2025-03-12,Orthopaedics,15,2,26044.0,17,No,Govt Scheme
+P2776,2025-01-02,General Medicine,30,1,19588.0,31,Yes,Cash
+P2777,2025-02-07,Oncology,68,5,62944.0,18,No,Cash
+P2778,2025-03-04,Orthopaedics,51,4,70895.0,80,No,Insurance
+P2779,2025-02-11,Cardiology,14,1,5543.0,34,Yes,Cash
+P2780,2025-05-06,Cardiology,46,4,58976.0,23,No,Cash
+P2781,2025-03-27,Paediatrics,40,3,37782.0,59,No,Insurance
+P2782,2025-06-28,Orthopaedics,48,5,50879.0,26,No,Insurance
+P2783,2025-05-07,Orthopaedics,55,10,109171.0,18,No,Insurance
+P2784,2025-06-23,General Medicine,52,9,120651.0,37,No,Govt Scheme
+P2785,2025-06-19,Cardiology,54,3,37526.0,12,No,Insurance
+P2786,2025-06-26,Orthopaedics,71,1,18249.0,17,Yes,Govt Scheme
+P2787,2025-03-14,General Medicine,52,2,34227.0,14,No,Cash
+P2788,2025-01-28,Cardiology,53,5,55884.0,27,No,Cash
+P2789,2025-03-21,Cardiology,12,1,23985.0,19,No,Cash
+P2790,2025-05-16,Paediatrics,71,3,32523.0,54,No,Insurance
+P2791,2025-01-31,Orthopaedics,50,3,44595.0,66,No,Govt Scheme
+P2792,2025-01-04,Orthopaedics,54,2,35485.0,36,No,Insurance
+P2793,2025-03-31,General Medicine,2,3,47779.0,5,No,Cash
+P2794,2025-04-08,General Medicine,69,1,19395.0,23,No,Cash
+P2795,2025-01-24,Oncology,12,6,69361.0,17,No,Cash
+P2796,2025-06-15,Orthopaedics,2,6,46431.0,134,No,Insurance
+P2797,2025-01-26,Cardiology,42,11,85243.0,57,No,Insurance
+P2798,2025-05-22,Cardiology,56,5,67274.0,5,No,Cash
+P2799,2025-05-12,Neurology,45,1,22720.0,45,No,Insurance
+P2800,2025-04-17,Orthopaedics,66,6,46921.0,18,No,Govt Scheme
+P2801,2025-04-04,Paediatrics,80,5,62728.0,53,No,Cash
+P2802,2025-04-04,General Medicine,16,9,80481.0,44,Yes,Cash
+P2803,2025-05-13,Oncology,57,3,37850.0,30,No,Insurance
+P2804,2025-05-13,Neurology,85,4,64127.0,20,No,Insurance
+P2805,2025-01-03,Neurology,20,5,59134.0,25,No,Insurance
+P2806,2025-01-30,Cardiology,7,4,42819.0,20,No,Insurance
+P2807,2025-01-30,General Medicine,19,7,54858.0,36,No,Insurance
+P2808,2025-03-06,Cardiology,6,3,29570.0,47,No,Cash
+P2809,2025-02-15,Cardiology,67,4,41045.0,7,No,Cash
+P2810,2025-06-23,Cardiology,3,2,19710.0,45,No,Govt Scheme
+P2811,2025-04-25,General Medicine,5,1,17435.0,33,Yes,Insurance
+P2812,2025-01-15,General Medicine,67,4,44370.0,17,No,Cash
+P2813,2025-06-26,Cardiology,63,1,22171.0,77,Yes,Cash
+P2814,2025-06-27,Cardiology,90,4,50075.0,15,No,Insurance
+P2815,2025-03-31,General Medicine,15,1,14828.0,27,Yes,Govt Scheme
+P2816,2025-05-17,General Medicine,9,6,62197.0,36,No,Cash
+P2817,2025-01-19,Neurology,78,3,39632.0,30,No,Insurance
+P2818,2025-04-01,Orthopaedics,8,3,39794.0,5,No,Cash
+P2819,2025-02-07,Orthopaedics,40,3,40554.0,126,No,Insurance
+P2820,2025-05-16,Cardiology,90,6,39213.0,124,No,Insurance
+P2821,2025-01-05,General Medicine,54,5,72451.0,68,No,Insurance
+P2822,2025-05-13,General Medicine,24,3,34752.0,38,No,Cash
+P2823,2025-03-15,Cardiology,80,11,147523.0,13,No,Cash
+P2824,2025-02-04,Paediatrics,3,13,141964.0,64,No,Cash
+P2825,2025-05-06,Cardiology,32,7,57106.0,39,No,Insurance
+P2826,2025-04-28,Orthopaedics,84,5,57896.0,28,Yes,Insurance
+P2827,2025-02-15,Oncology,47,3,34206.0,42,Yes,Cash
+P2828,2025-01-14,General Medicine,88,1,13169.0,19,No,Insurance
+P2829,2025-04-29,Cardiology,20,2,40805.0,27,Yes,Cash
+P2830,2025-04-12,Orthopaedics,7,1,11414.0,94,No,Insurance
+P2831,2025-03-20,General Medicine,38,4,47435.0,36,No,Cash
+P2832,2025-01-07,Paediatrics,35,4,58052.0,24,No,Cash
+P2833,2025-03-26,Cardiology,66,3,38848.0,59,No,Cash
+P2834,2025-02-03,Orthopaedics,85,6,51051.0,17,No,Insurance
+P2835,2025-06-29,Oncology,35,2,25005.0,60,No,Cash
+P2836,2025-04-21,Cardiology,10,2,23621.0,38,No,Insurance
+P2837,2025-05-22,Neurology,5,2,20556.0,18,Yes,Cash
+P2838,2025-06-13,Orthopaedics,35,1,11922.0,20,No,Insurance
+P2839,2025-03-16,General Medicine,26,3,45175.0,17,No,Govt Scheme
+P2840,2025-01-26,General Medicine,41,1,17618.0,42,No,Govt Scheme
+P2841,2025-03-04,Paediatrics,53,7,85417.0,27,No,Insurance
+P2842,2025-06-25,Cardiology,77,1,11703.0,11,No,Insurance
+P2843,2025-05-29,Paediatrics,2,2,29215.0,8,No,Cash
+P2844,2025-02-11,Paediatrics,33,9,106647.0,91,No,Cash
+P2845,2025-03-03,Neurology,58,1,14327.0,45,No,Insurance
+P2846,2025-01-13,Orthopaedics,82,2,33804.0,7,No,Govt Scheme
+P2847,2025-02-15,Cardiology,80,5,65122.0,80,No,Cash
+P2848,2025-05-22,Cardiology,55,4,30938.0,6,No,Cash
+P2849,2025-03-29,Neurology,28,2,19559.0,9,No,Insurance
+P2850,2025-05-06,Cardiology,22,6,72029.0,13,No,Insurance
+P2851,2025-04-07,Paediatrics,60,3,44723.0,13,No,Cash
+P2852,2025-04-22,Cardiology,13,1,21294.0,87,No,Cash
+P2853,2025-02-24,General Medicine,50,9,102470.0,67,No,Cash
+P2854,2025-06-21,Orthopaedics,46,1,20643.0,12,No,Cash
+P2855,2025-02-25,Cardiology,53,4,38179.0,31,No,Cash
+P2856,2025-01-17,Paediatrics,58,2,18637.0,19,Yes,Cash
+P2857,2025-05-23,General Medicine,54,3,51008.0,7,No,Insurance
+P2858,2025-01-27,Cardiology,3,3,36637.0,15,No,Cash
+P2859,2025-06-22,Orthopaedics,47,1,10989.0,15,No,Cash
+P2860,2025-05-22,Orthopaedics,30,8,96499.0,25,No,Insurance
+P2861,2025-01-11,Paediatrics,61,7,82216.0,20,No,Govt Scheme
+P2862,2025-05-12,Orthopaedics,48,4,38966.0,33,No,Govt Scheme
+P2863,2025-01-17,Cardiology,54,4,51599.0,64,No,Govt Scheme
+P2864,2025-04-23,Oncology,11,6,63512.0,17,No,Cash
+P2865,2025-05-09,Orthopaedics,49,2,31483.0,128,No,Cash
+P2866,2025-03-29,Cardiology,64,5,64384.0,80,Yes,Cash
+P2867,2025-05-04,Paediatrics,21,4,52045.0,5,No,Cash
+P2868,2025-02-18,Orthopaedics,64,2,26570.0,99,Yes,Cash
+P2869,2025-03-13,Orthopaedics,83,14,178128.0,18,No,Cash
+P2870,2025-01-01,Neurology,80,1,10295.0,5,No,Cash
+P2871,2025-04-18,Cardiology,20,3,41097.0,65,No,Insurance
+P2872,2025-03-08,Neurology,37,2,27084.0,28,No,Insurance
+P2873,2025-02-01,General Medicine,10,2,23855.0,24,No,Insurance
+P2874,2025-03-04,Paediatrics,19,7,89768.0,16,No,Cash
+P2875,2025-01-17,General Medicine,66,6,59863.0,83,No,Insurance
+P2876,2025-04-23,Cardiology,80,3,36065.0,28,No,Insurance
+P2877,2025-05-16,Neurology,12,4,47187.0,16,No,Govt Scheme
+P2878,2025-06-12,General Medicine,57,4,29180.0,14,No,Govt Scheme
+P2879,2025-05-05,Neurology,21,4,53708.0,36,No,Govt Scheme
+P2880,2025-04-16,Orthopaedics,37,1,20490.0,26,No,Insurance
+P2881,2025-02-22,Cardiology,80,6,84621.0,24,No,Govt Scheme
+P2882,2025-06-17,Cardiology,62,8,65166.0,39,No,Insurance
+P2883,2025-06-05,Cardiology,41,2,28370.0,65,No,Cash
+P2884,2025-02-11,Oncology,56,7,88871.0,11,No,Cash
+P2885,2025-02-18,Paediatrics,61,1,15860.0,12,No,Insurance
+P2886,2025-06-13,Orthopaedics,49,7,79293.0,13,No,Govt Scheme
+P2887,2025-02-25,Paediatrics,36,3,41477.0,54,No,Cash
+P2888,2025-01-06,Neurology,40,4,34102.0,13,No,Insurance
+P2889,2025-04-02,General Medicine,59,1,17971.0,82,No,Insurance
+P2890,2025-06-25,Orthopaedics,16,2,17443.0,24,No,Insurance
+P2891,2025-03-05,Paediatrics,77,6,45739.0,17,No,Govt Scheme
+P2892,2025-02-11,Oncology,65,2,27617.0,44,No,Cash
+P2893,2025-06-10,General Medicine,47,2,21708.0,29,No,Govt Scheme
+P2894,2025-04-01,Orthopaedics,21,5,56231.0,32,No,Cash
+P2895,2025-04-13,General Medicine,56,7,86865.0,5,No,Cash
+P2896,2025-01-10,Cardiology,38,1,13404.0,12,No,Insurance
+P2897,2025-04-22,Orthopaedics,7,1,15581.0,29,No,Cash
+P2898,2025-02-28,Orthopaedics,42,2,24962.0,233,No,Cash
+P2899,2025-01-23,Oncology,22,8,94163.0,24,No,Govt Scheme
+P2900,2025-05-13,Orthopaedics,67,3,23924.0,31,No,Cash
+P2901,2025-01-24,Paediatrics,58,1,18400.0,61,No,Cash
+P2902,2025-05-05,Paediatrics,24,7,71482.0,46,No,Govt Scheme
+P2903,2025-03-24,Cardiology,4,5,59909.0,30,No,Cash
+P2904,2025-04-04,Orthopaedics,41,3,39848.0,23,No,Insurance
+P2905,2025-04-13,Orthopaedics,49,4,68494.0,10,No,Insurance
+P2906,2025-02-06,Neurology,58,7,66311.0,81,No,Cash
+P2907,2025-03-10,Cardiology,71,2,25294.0,27,No,Insurance
+P2908,2025-01-07,Cardiology,18,8,97052.0,48,No,Govt Scheme
+P2909,2025-02-20,Cardiology,85,2,31011.0,21,No,Cash
+P2910,2025-01-27,Orthopaedics,30,1,14301.0,46,Yes,Insurance
+P2911,2025-04-09,Cardiology,62,4,43549.0,112,No,Insurance
+P2912,2025-05-24,Cardiology,1,11,89248.0,40,No,Cash
+P2913,2025-03-15,Paediatrics,86,6,73984.0,19,No,Cash
+P2914,2025-01-18,Orthopaedics,74,3,34854.0,38,No,Cash
+P2915,2025-02-15,Cardiology,83,3,41639.0,15,No,Cash
+P2916,2025-02-14,General Medicine,55,1,19106.0,62,No,Insurance
+P2917,2025-01-15,Cardiology,39,3,40711.0,53,No,Insurance
+P2918,2025-05-12,General Medicine,80,4,29066.0,37,No,Insurance
+P2919,2025-02-11,Orthopaedics,66,4,32494.0,35,No,Insurance
+P2920,2025-06-21,Oncology,5,5,65736.0,14,No,Cash
+P2921,2025-05-02,Neurology,34,4,63195.0,25,No,Cash
+P2922,2025-05-01,Paediatrics,15,5,81490.0,13,No,Insurance
+P2923,2025-03-23,Orthopaedics,9,5,81275.0,69,No,Insurance
+P2924,2025-06-10,Cardiology,52,13,128568.0,34,No,Insurance
+P2925,2025-01-01,General Medicine,23,2,24894.0,7,No,Insurance
+P2926,2025-02-19,Orthopaedics,29,2,31745.0,112,Yes,Insurance
+P2927,2025-04-12,Paediatrics,58,1,16943.0,23,No,Govt Scheme
+P2928,2025-06-09,General Medicine,7,5,55409.0,42,No,Cash
+P2929,2025-04-10,Cardiology,39,4,49947.0,34,No,Cash
+P2930,2025-05-11,Cardiology,46,3,23120.0,11,No,Cash
+P2931,2025-05-20,Orthopaedics,50,7,82733.0,114,No,Insurance
+P2932,2025-01-19,Neurology,64,3,39405.0,67,No,Insurance
+P2933,2025-04-15,Oncology,34,5,42861.0,49,No,Cash
+P2934,2025-06-01,Orthopaedics,85,5,41662.0,25,No,Insurance
+P2935,2025-04-21,General Medicine,31,2,25388.0,15,No,Cash
+P2936,2025-03-21,Orthopaedics,3,1,16935.0,32,No,Cash
+P2937,2025-05-08,Neurology,10,3,33121.0,104,No,Insurance
+P2938,2025-01-16,Orthopaedics,3,2,33297.0,10,No,Insurance
+P2939,2025-05-13,General Medicine,23,2,32628.0,36,No,Cash
+P2940,2025-01-25,Neurology,5,8,155222.0,24,No,Cash
+P2941,2025-01-25,Paediatrics,43,2,24568.0,30,No,Insurance
+P2942,2025-05-10,General Medicine,83,4,40764.0,10,No,Insurance
+P2943,2025-03-04,Oncology,14,5,50538.0,24,No,Govt Scheme
+P2944,2025-01-27,Paediatrics,67,2,28843.0,5,No,Govt Scheme
+P2945,2025-04-08,Orthopaedics,59,5,40131.0,38,No,Cash
+P2946,2025-03-13,Oncology,77,1,21708.0,5,No,Cash
+P2947,2025-01-17,General Medicine,52,5,63465.0,19,Yes,Cash
+P2948,2025-05-16,Orthopaedics,40,3,48476.0,99,No,Insurance
+P2949,2025-01-06,Paediatrics,27,1,13017.0,58,No,Cash
+P2950,2025-04-18,Orthopaedics,9,3,37396.0,6,No,Cash
+P2951,2025-01-03,Orthopaedics,66,2,27051.0,63,Yes,Insurance
+P2952,2025-03-09,Paediatrics,52,4,53184.0,40,No,Cash
+P2953,2025-03-30,Neurology,17,3,52468.0,14,No,Insurance
+P2954,2025-05-03,Orthopaedics,53,3,35154.0,10,No,Govt Scheme
+P2955,2025-04-25,Neurology,8,8,96223.0,32,No,Cash
+P2956,2025-02-12,Orthopaedics,33,2,18685.0,49,Yes,Insurance
+P2957,2025-02-14,Paediatrics,71,8,70356.0,17,No,Cash
+P2958,2025-02-15,General Medicine,62,3,28544.0,31,No,Govt Scheme
+P2959,2025-01-25,Neurology,59,2,23302.0,68,No,Insurance
+P2960,2025-03-18,Neurology,73,4,68950.0,32,No,Insurance
+P2961,2025-01-27,Paediatrics,12,5,48133.0,26,No,Cash
+P2962,2025-04-16,Orthopaedics,21,3,38226.0,41,No,Insurance
+P2963,2025-01-16,Oncology,40,8,86819.0,24,Yes,Insurance
+P2964,2025-03-10,General Medicine,57,6,72178.0,6,No,Cash
+P2965,2025-01-20,Neurology,18,3,35158.0,31,No,Cash
+P2966,2025-01-18,Neurology,73,3,24284.0,13,No,Cash
+P2967,2025-05-25,Neurology,45,3,40031.0,12,No,Cash
+P2968,2025-04-16,Neurology,88,3,41999.0,20,No,Insurance
+P2969,2025-04-26,Cardiology,14,1,27517.0,19,No,Govt Scheme
+P2970,2025-06-15,Neurology,18,9,123553.0,27,No,Cash
+P2971,2025-03-06,Orthopaedics,90,3,31392.0,21,No,Cash
+P2972,2025-04-19,Neurology,11,2,26768.0,29,No,Insurance
+P2973,2025-03-06,Orthopaedics,40,4,39148.0,46,No,Insurance
+P2974,2025-05-31,Oncology,60,7,36163.0,14,No,Govt Scheme
+P2975,2025-06-06,Cardiology,6,2,20447.0,14,No,Cash
+P2976,2025-03-11,General Medicine,51,1,8599.0,65,No,Cash
+P2977,2025-04-23,Neurology,75,2,26197.0,30,Yes,Cash
+P2978,2025-04-29,General Medicine,64,2,23613.0,35,No,Insurance
+P2979,2025-01-30,General Medicine,88,7,85419.0,24,No,Cash
+P2980,2025-04-02,Orthopaedics,24,2,28874.0,16,No,Cash
+P2981,2025-06-10,Cardiology,67,2,20641.0,17,No,Insurance
+P2982,2025-04-16,Oncology,69,5,38768.0,45,No,Insurance
+P2983,2025-05-07,Orthopaedics,8,4,51087.0,83,No,Cash
+P2984,2025-03-09,Orthopaedics,22,3,25413.0,12,No,Insurance
+P2985,2025-02-11,Neurology,88,4,36412.0,38,No,Cash
+P2986,2025-03-19,Cardiology,57,3,45061.0,49,No,Insurance
+P2987,2025-05-28,Orthopaedics,41,1,15217.0,49,No,Cash
+P2988,2025-01-24,Neurology,90,7,42556.0,32,No,Insurance
+P2989,2025-03-16,General Medicine,77,7,47198.0,35,No,Cash
+P2990,2025-01-14,Cardiology,90,4,58223.0,86,No,Cash
+P2991,2025-06-21,Oncology,35,5,68671.0,10,No,Insurance
+P2992,2025-05-08,Neurology,13,1,13948.0,19,No,Insurance
+P2993,2025-05-18,General Medicine,9,5,61257.0,91,No,Insurance
+P2994,2025-05-07,General Medicine,48,3,42140.0,19,No,Govt Scheme
+P2995,2025-02-21,Neurology,31,4,42802.0,23,No,Govt Scheme
+P2996,2025-03-21,General Medicine,47,1,17251.0,17,No,Insurance
+P2997,2025-05-20,Cardiology,91,4,33560.0,26,Yes,Govt Scheme
+P2998,2025-06-27,General Medicine,25,11,128425.0,21,No,Insurance
+P2999,2025-02-14,General Medicine,4,7,100734.0,14,No,Insurance
+P3000,2025-01-04,Paediatrics,14,3,47604.0,17,No,Cash
+P3001,2025-06-01,Paediatrics,53,2,24994.0,86,No,Cash
+P3002,2025-06-18,General Medicine,46,2,26705.0,78,No,Insurance
+P3003,2025-02-28,Oncology,70,4,51834.0,12,No,Insurance
+P3004,2025-01-10,Neurology,81,2,29325.0,11,No,Insurance
+P3005,2025-04-24,Neurology,22,6,46883.0,7,Yes,Insurance
+P3006,2025-06-05,Orthopaedics,91,1,19887.0,24,No,Insurance
+P3007,2025-02-11,Cardiology,38,5,53960.0,40,No,Govt Scheme
+P3008,2025-06-17,Orthopaedics,7,2,26738.0,44,No,Cash
+P3009,2025-04-24,Paediatrics,78,1,15906.0,68,No,Insurance
+P3010,2025-06-15,Cardiology,67,5,83984.0,14,No,Cash
+P3011,2025-02-09,General Medicine,30,7,40101.0,70,No,Govt Scheme
+P3012,2025-03-16,Oncology,52,1,23859.0,19,No,Cash
+P3013,2025-01-18,Orthopaedics,47,4,45142.0,8,No,Cash
+P3014,2025-03-13,Orthopaedics,44,4,43874.0,46,No,Cash
+P3015,2025-02-05,General Medicine,81,2,23304.0,22,No,Insurance
+P3016,2025-06-27,Oncology,44,5,32198.0,51,No,Cash
+P3017,2025-06-02,General Medicine,50,15,170852.0,5,No,Govt Scheme
+P3018,2025-06-14,Orthopaedics,38,5,53376.0,23,No,Cash
+P3019,2025-01-25,Neurology,48,5,43584.0,27,No,Cash
+P3020,2025-04-04,General Medicine,29,3,27067.0,23,No,Cash
+P3021,2025-05-16,Paediatrics,34,5,31143.0,5,No,Insurance
+P3022,2025-06-04,Orthopaedics,16,1,15227.0,40,No,Cash
+P3023,2025-06-11,Cardiology,65,5,55523.0,9,No,Cash
+P3024,2025-02-22,Orthopaedics,62,15,180161.0,42,No,Cash
+P3025,2025-02-24,General Medicine,89,3,40285.0,6,No,Cash
+P3026,2025-03-05,Cardiology,44,2,29346.0,30,No,Insurance
+P3027,2025-06-01,Orthopaedics,28,6,49992.0,11,No,Insurance
+P3028,2025-05-31,General Medicine,58,1,25247.0,9,Yes,Cash
+P3029,2025-02-19,General Medicine,34,2,24453.0,165,Yes,Cash
+P3030,2025-05-02,Cardiology,25,3,40077.0,89,No,Govt Scheme
+P3031,2025-03-08,Paediatrics,23,6,46735.0,18,No,Cash
+P3032,2025-03-19,Cardiology,15,2,27408.0,20,No,Cash
+P3033,2025-06-05,General Medicine,29,3,47949.0,31,No,Cash
+P3034,2025-05-09,Cardiology,75,1,16117.0,16,No,Cash
+P3035,2025-04-28,Cardiology,13,4,62679.0,54,No,Insurance
+P3036,2025-01-18,Neurology,86,1,19632.0,17,No,Insurance
+P3037,2025-04-08,Cardiology,22,5,75937.0,21,No,Insurance
+P3038,2025-02-04,General Medicine,40,6,83253.0,22,No,Govt Scheme
+P3039,2025-01-13,General Medicine,89,3,36614.0,12,No,Govt Scheme
+P3040,2025-05-16,Cardiology,1,2,24626.0,18,No,Insurance
+P3041,2025-06-22,Neurology,84,6,72733.0,19,No,Cash
+P3042,2025-01-20,Orthopaedics,84,3,23597.0,8,No,Cash
+P3043,2025-01-02,Paediatrics,68,2,32128.0,17,No,Cash
+P3044,2025-01-31,Cardiology,45,3,36401.0,30,No,Insurance
+P3045,2025-04-01,General Medicine,43,3,36836.0,12,No,Cash
+P3046,2025-03-14,Paediatrics,60,1,16189.0,30,Yes,Cash
+P3047,2025-05-19,Oncology,84,1,25959.0,46,Yes,Cash
+P3048,2025-03-25,Cardiology,6,5,60260.0,38,No,Insurance
+P3049,2025-03-23,Cardiology,36,5,55028.0,12,No,Insurance
+P3050,2025-03-13,Cardiology,20,3,33470.0,56,No,Insurance
+P3051,2025-01-11,Oncology,22,5,58787.0,68,No,Cash
+P3052,2025-02-04,Paediatrics,42,2,27157.0,48,No,Govt Scheme
+P3053,2025-05-16,Cardiology,77,3,40792.0,5,No,Insurance
+P3054,2025-03-09,General Medicine,46,5,40682.0,15,No,Cash
+P3055,2025-06-17,Paediatrics,4,1,18684.0,18,No,Insurance
+P3056,2025-05-16,Cardiology,29,3,28510.0,19,No,Govt Scheme
+P3057,2025-06-13,Orthopaedics,66,3,32007.0,15,No,Cash
+P3058,2025-01-19,General Medicine,82,4,24685.0,26,No,Insurance
+P3059,2025-05-11,Paediatrics,11,1,19443.0,6,No,Cash
+P3060,2025-02-25,Cardiology,40,3,31465.0,32,No,Govt Scheme
+P3061,2025-03-17,Cardiology,53,7,52457.0,43,No,Insurance
+P3062,2025-03-21,Orthopaedics,39,8,70857.0,82,No,Govt Scheme
+P3063,2025-02-25,Paediatrics,70,5,66744.0,73,No,Cash
+P3064,2025-03-29,Orthopaedics,1,9,78401.0,30,No,Cash
+P3065,2025-02-18,Orthopaedics,40,4,35371.0,47,No,Insurance
+P3066,2025-01-31,General Medicine,42,1,12269.0,35,No,Cash
+P3067,2025-05-23,Oncology,14,4,46286.0,13,No,Govt Scheme
+P3068,2025-05-03,Cardiology,55,1,22682.0,20,No,Insurance
+P3069,2025-01-02,General Medicine,41,1,14542.0,16,No,Cash
+P3070,2025-03-08,Neurology,9,10,129236.0,48,No,Govt Scheme
+P3071,2025-04-19,Neurology,44,3,46155.0,22,No,Cash
+P3072,2025-06-17,Orthopaedics,34,4,55470.0,105,No,Cash
+P3073,2025-01-16,Oncology,54,3,36765.0,23,No,Govt Scheme
+P3074,2025-06-24,Orthopaedics,34,1,22926.0,5,No,Insurance
+P3075,2025-04-27,Oncology,22,2,27606.0,5,No,Govt Scheme
+P3076,2025-03-20,General Medicine,70,5,57556.0,41,No,Govt Scheme
+P3077,2025-01-02,General Medicine,36,1,20725.0,20,No,Govt Scheme
+P3078,2025-06-29,Orthopaedics,1,1,27179.0,50,No,Insurance
+P3079,2025-01-09,Neurology,39,6,116153.0,42,No,Cash
+P3080,2025-01-03,General Medicine,31,2,26929.0,46,Yes,Cash
+P3081,2025-05-22,Oncology,18,1,19914.0,37,No,Cash
+P3082,2025-04-02,Orthopaedics,1,1,14598.0,25,No,Insurance
+P3083,2025-03-27,Neurology,49,1,10965.0,101,No,Govt Scheme
+P3084,2025-03-12,Cardiology,88,2,25659.0,9,No,Insurance
+P3085,2025-05-06,General Medicine,24,2,31641.0,19,No,Insurance
+P3086,2025-04-22,General Medicine,78,1,19620.0,10,No,Insurance
+P3087,2025-04-14,General Medicine,88,1,19204.0,26,No,Insurance
+P3088,2025-01-02,Cardiology,83,13,146482.0,85,No,Cash
+P3089,2025-05-23,Cardiology,62,1,10906.0,22,No,Cash
+P3090,2025-01-17,General Medicine,84,4,37570.0,145,No,Cash
+P3091,2025-06-24,Cardiology,51,6,50217.0,59,No,Cash
+P3092,2025-06-03,Paediatrics,48,2,31315.0,9,No,Cash
+P3093,2025-01-30,Neurology,59,2,17221.0,23,No,Insurance
+P3094,2025-03-14,Neurology,43,6,80605.0,55,No,Govt Scheme
+P3095,2025-03-24,Paediatrics,13,1,17003.0,21,No,Cash
+P3096,2025-01-25,General Medicine,59,2,27639.0,13,No,Cash
+P3097,2025-03-26,Paediatrics,20,3,24780.0,60,No,Govt Scheme
+P3098,2025-01-30,General Medicine,48,4,42523.0,9,No,Cash
+P3099,2025-02-21,Oncology,25,5,37656.0,108,No,Insurance
+P3100,2025-05-18,Neurology,91,4,50694.0,63,No,Govt Scheme
+P3101,2025-04-06,Paediatrics,42,3,32904.0,55,No,Insurance
+P3102,2025-01-31,Paediatrics,28,6,88260.0,47,No,Cash
+P3103,2025-01-27,Cardiology,88,1,25954.0,28,No,Govt Scheme
+P3104,2025-02-02,Cardiology,91,2,32124.0,45,No,Insurance
+P3105,2025-06-19,Neurology,52,3,38228.0,20,Yes,Cash
+P3106,2025-02-15,Orthopaedics,1,3,48261.0,7,No,Insurance
+P3107,2025-02-05,Cardiology,65,12,79456.0,7,No,Govt Scheme
+P3108,2025-03-24,General Medicine,2,4,48364.0,17,No,Insurance
+P3109,2025-05-10,Cardiology,32,7,70521.0,34,Yes,Insurance
+P3110,2025-03-19,Orthopaedics,67,3,44257.0,43,No,Govt Scheme
+P3111,2025-02-02,Neurology,50,2,25809.0,48,No,Cash
+P3112,2025-03-10,Cardiology,60,6,71363.0,25,No,Insurance
+P3113,2025-02-20,Cardiology,10,5,37219.0,16,No,Insurance
+P3114,2025-01-29,General Medicine,27,4,38237.0,44,No,Insurance
+P3115,2025-05-30,Orthopaedics,43,5,60010.0,27,Yes,Cash
+P3116,2025-06-07,Paediatrics,52,2,29591.0,43,No,Govt Scheme
+P3117,2025-05-31,Neurology,13,6,60801.0,38,No,Cash
+P3118,2025-05-23,Paediatrics,3,2,26654.0,68,No,Insurance
+P3119,2025-01-10,General Medicine,68,3,42586.0,11,No,Cash
+P3120,2025-01-10,Cardiology,91,1,17299.0,46,No,Cash
+P3121,2025-02-28,General Medicine,14,5,49731.0,9,No,Insurance
+P3122,2025-01-25,General Medicine,81,5,79555.0,74,No,Cash
+P3123,2025-04-03,General Medicine,27,6,68314.0,46,No,Insurance
+P3124,2025-05-04,Orthopaedics,65,2,27181.0,29,No,Insurance
+P3125,2025-05-24,Cardiology,87,4,37218.0,24,Yes,Insurance
+P3126,2025-01-21,Oncology,50,10,117870.0,5,No,Insurance
+P3127,2025-01-22,Orthopaedics,86,7,87160.0,8,No,Insurance
+P3128,2025-04-25,Paediatrics,13,4,59473.0,23,No,Cash
+P3129,2025-03-13,General Medicine,58,1,19265.0,25,No,Insurance
+P3130,2025-06-04,Cardiology,46,8,94184.0,10,No,Cash
+P3131,2025-06-06,Cardiology,65,4,37741.0,31,No,Cash
+P3132,2025-06-08,Cardiology,58,6,81637.0,10,No,Cash
+P3133,2025-05-16,Oncology,87,2,31960.0,43,Yes,Cash
+P3134,2025-01-01,Paediatrics,25,2,31429.0,49,No,Cash
+P3135,2025-01-13,General Medicine,87,9,97140.0,71,No,Insurance
+P3136,2025-04-29,Paediatrics,69,5,57630.0,22,No,Cash
+P3137,2025-04-12,General Medicine,3,3,32732.0,20,No,Insurance
+P3138,2025-05-11,General Medicine,36,4,46891.0,19,No,Cash
+P3139,2025-05-09,Cardiology,1,6,63333.0,35,No,Cash
+P3140,2025-03-10,Cardiology,1,1,10373.0,35,No,Govt Scheme
+P3141,2025-05-10,Cardiology,75,4,66026.0,27,No,Cash
+P3142,2025-03-16,Cardiology,19,4,32616.0,98,No,Cash
+P3143,2025-04-18,Cardiology,16,2,15986.0,29,No,Insurance
+P3144,2025-02-02,General Medicine,37,1,11819.0,36,Yes,Govt Scheme
+P3145,2025-03-10,Neurology,51,1,16214.0,58,No,Insurance
+P3146,2025-02-05,Cardiology,78,8,145483.0,120,No,Cash
+P3147,2025-06-08,Oncology,85,3,31750.0,53,No,Govt Scheme
+P3148,2025-06-10,Neurology,9,1,16037.0,37,No,Cash
+P3149,2025-03-20,Oncology,6,3,35964.0,96,No,Govt Scheme
+P3150,2025-03-28,Cardiology,19,4,22281.0,21,No,Govt Scheme
+P3151,2025-03-07,Cardiology,9,1,22483.0,5,No,Cash
+P3152,2025-06-19,General Medicine,46,8,55395.0,29,No,Insurance
+P3153,2025-03-25,Orthopaedics,28,1,21596.0,20,No,Govt Scheme
+P3154,2025-05-30,Paediatrics,36,1,12249.0,47,Yes,Insurance
+P3155,2025-06-03,Orthopaedics,15,2,26504.0,12,No,Insurance
+P3156,2025-04-10,Oncology,17,9,86482.0,35,No,Govt Scheme
+P3157,2025-03-25,Cardiology,5,6,60595.0,21,No,Cash
+P3158,2025-05-31,Orthopaedics,42,1,13664.0,11,Yes,Govt Scheme
+P3159,2025-05-05,Paediatrics,19,2,24052.0,63,Yes,Govt Scheme
+P3160,2025-01-14,Oncology,26,6,31889.0,43,No,Cash
+P3161,2025-05-13,Cardiology,43,5,71645.0,45,No,Cash
+P3162,2025-04-22,Cardiology,70,3,45146.0,42,Yes,Govt Scheme
+P3163,2025-05-04,General Medicine,90,5,60092.0,61,No,Insurance
+P3164,2025-02-01,Orthopaedics,45,1,14315.0,23,No,Cash
+P3165,2025-05-08,Orthopaedics,11,3,38410.0,46,No,Govt Scheme
+P3166,2025-03-28,General Medicine,59,9,98814.0,17,Yes,Cash
+P3167,2025-03-07,Orthopaedics,85,3,25851.0,24,No,Cash
+P3168,2025-05-03,Paediatrics,12,3,40479.0,9,No,Insurance
+P3169,2025-01-03,Orthopaedics,51,7,87294.0,82,No,Insurance
+P3170,2025-05-08,General Medicine,46,3,35886.0,70,No,Govt Scheme
+P3171,2025-05-18,Paediatrics,91,2,34648.0,115,No,Insurance
+P3172,2025-03-29,Paediatrics,3,1,19068.0,13,No,Cash
+P3173,2025-04-16,General Medicine,62,14,132327.0,49,Yes,Cash
+P3174,2025-01-16,Neurology,15,9,94566.0,25,Yes,Insurance
+P3175,2025-06-12,Cardiology,61,8,108097.0,16,No,Govt Scheme
+P3176,2025-02-16,Neurology,53,2,20368.0,101,No,Insurance
+P3177,2025-05-05,Cardiology,20,10,134520.0,14,No,Insurance
+P3178,2025-05-23,General Medicine,70,8,67198.0,32,No,Cash
+P3179,2025-01-10,General Medicine,38,1,30667.0,17,Yes,Insurance
+P3180,2025-04-25,Cardiology,33,8,58085.0,25,No,Govt Scheme
+P3181,2025-05-08,Paediatrics,23,1,20921.0,20,No,Insurance
+P3182,2025-03-11,Orthopaedics,47,2,29431.0,39,No,Cash
+P3183,2025-02-18,Orthopaedics,28,13,51330.0,10,Yes,Cash
+P3184,2025-03-04,Cardiology,56,2,31009.0,93,No,Insurance
+P3185,2025-06-25,Orthopaedics,43,6,70901.0,47,No,Cash
+P3186,2025-03-13,General Medicine,58,2,32338.0,24,No,Cash
+P3187,2025-04-03,Paediatrics,44,3,30659.0,24,No,Insurance
+P3188,2025-05-19,Oncology,6,1,20504.0,62,No,Cash
+P3189,2025-03-27,Orthopaedics,59,6,71290.0,32,No,Cash
+P3190,2025-01-19,General Medicine,84,4,41107.0,45,No,Cash
+P3191,2025-03-23,Cardiology,46,2,28640.0,20,No,Cash
+P3192,2025-02-26,Orthopaedics,56,5,60782.0,56,No,Cash
+P3193,2025-02-09,Paediatrics,58,2,35495.0,37,No,Insurance
+P3194,2025-06-14,Paediatrics,72,3,33863.0,15,No,Cash
+P3195,2025-03-16,Neurology,28,2,26846.0,38,No,Cash
+P3196,2025-02-27,Oncology,20,4,42624.0,70,No,Insurance
+P3197,2025-03-18,Neurology,71,2,28463.0,24,No,Insurance
+P3198,2025-01-15,Oncology,46,3,45920.0,42,No,Cash
+P3199,2025-06-12,Cardiology,14,1,11870.0,34,No,Cash
+P3200,2025-03-11,General Medicine,26,3,34666.0,34,No,Govt Scheme
+P3201,2025-01-05,Cardiology,66,3,40237.0,27,No,Cash
+P3202,2025-05-14,Paediatrics,11,10,91047.0,18,No,Insurance
+P3203,2025-04-28,Paediatrics,34,2,25107.0,13,No,Cash
+P3204,2025-03-25,Oncology,27,5,48850.0,24,No,Insurance
+P3205,2025-03-05,Orthopaedics,37,9,112443.0,32,No,Cash
+P3206,2025-04-22,Orthopaedics,17,1,22007.0,11,No,Cash
+P3207,2025-03-17,General Medicine,71,13,173725.0,73,No,Insurance
+P3208,2025-01-20,Orthopaedics,57,1,12979.0,16,No,Cash
+P3209,2025-06-19,General Medicine,25,2,30093.0,5,No,Govt Scheme
+P3210,2025-01-01,Cardiology,58,3,37649.0,19,No,Insurance
+P3211,2025-03-13,Cardiology,66,4,53346.0,71,No,Cash
+P3212,2025-03-18,General Medicine,51,2,18279.0,36,Yes,Insurance
+P3213,2025-06-15,Cardiology,34,4,46752.0,14,No,Insurance
+P3214,2025-05-23,Orthopaedics,48,3,37865.0,31,No,Cash
+P3215,2025-05-31,Cardiology,55,2,14382.0,8,No,Cash
+P3216,2025-06-28,Paediatrics,8,10,89156.0,15,No,Insurance
+P3217,2025-03-21,Orthopaedics,84,4,50969.0,27,No,Cash
+P3218,2025-03-25,Orthopaedics,60,1,15397.0,95,No,Insurance
+P3219,2025-06-18,General Medicine,87,1,21506.0,101,No,Cash
+P3220,2025-03-31,Cardiology,86,2,39045.0,37,No,Cash
+P3221,2025-04-04,Cardiology,60,4,42803.0,20,No,Cash
+P3222,2025-03-14,Paediatrics,91,7,88631.0,24,Yes,Insurance
+P3223,2025-06-07,Cardiology,26,1,20450.0,39,No,Govt Scheme
+P3224,2025-06-19,General Medicine,86,4,51799.0,20,No,Cash
+P3225,2025-03-24,General Medicine,41,4,45029.0,20,No,Cash
+P3226,2025-03-26,Oncology,28,2,35053.0,14,No,Govt Scheme
+P3227,2025-06-15,General Medicine,16,1,25333.0,20,No,Insurance
+P3228,2025-02-12,General Medicine,27,4,42827.0,22,No,Cash
+P3229,2025-06-13,Cardiology,56,3,27930.0,16,No,Insurance
+P3230,2025-06-28,Cardiology,18,5,60633.0,38,Yes,Cash
+P3231,2025-02-17,Neurology,40,2,26394.0,13,No,Cash
+P3232,2025-04-19,General Medicine,65,1,19958.0,65,No,Insurance
+P3233,2025-04-08,Cardiology,46,8,61117.0,38,Yes,Cash
+P3234,2025-04-23,Oncology,50,7,103883.0,50,No,Cash
+P3235,2025-06-29,Paediatrics,70,5,48447.0,59,No,Cash
+P3236,2025-04-08,Orthopaedics,7,2,29470.0,25,No,Cash
+P3237,2025-04-04,General Medicine,75,4,28543.0,48,No,Insurance
+P3238,2025-02-22,Cardiology,75,2,24125.0,44,No,Govt Scheme
+P3239,2025-04-11,Cardiology,12,7,106464.0,30,No,Insurance
+P3240,2025-05-15,Orthopaedics,48,19,209181.0,6,No,Insurance
+P3241,2025-01-02,Paediatrics,61,6,88013.0,23,No,Insurance
+P3242,2025-05-02,General Medicine,8,5,59663.0,8,No,Cash
+P3243,2025-03-23,Orthopaedics,40,8,74874.0,34,Yes,Insurance
+P3244,2025-06-02,Cardiology,44,2,32290.0,37,No,Cash
+P3245,2025-01-16,Paediatrics,44,9,99188.0,26,No,Insurance
+P3246,2025-01-24,Neurology,19,3,30110.0,16,No,Insurance
+P3247,2025-05-26,Neurology,59,1,21180.0,16,No,Insurance
+P3248,2025-04-15,Paediatrics,45,1,22108.0,5,No,Insurance
+P3249,2025-06-26,Orthopaedics,88,5,72462.0,52,No,Insurance
+P3250,2025-01-05,Oncology,85,10,91499.0,26,No,Cash
+P3251,2025-01-16,General Medicine,90,3,13330.0,108,Yes,Govt Scheme
+P3252,2025-02-01,Paediatrics,48,2,27191.0,39,No,Cash
+P3253,2025-03-27,Orthopaedics,35,2,27043.0,59,No,Cash
+P3254,2025-01-31,Cardiology,60,1,10566.0,14,No,Insurance
+P3255,2025-02-16,Neurology,70,7,63963.0,72,No,Insurance
+P3256,2025-05-12,General Medicine,64,3,40836.0,7,No,Insurance
+P3257,2025-05-23,Neurology,3,6,42465.0,22,No,Insurance
+P3258,2025-02-24,Oncology,8,5,38289.0,49,No,Insurance
+P3259,2025-04-18,Orthopaedics,58,2,25689.0,33,No,Insurance
+P3260,2025-01-27,Cardiology,88,4,43819.0,6,No,Cash
+P3261,2025-02-05,Paediatrics,47,2,38970.0,15,No,Govt Scheme
+P3262,2025-04-11,Orthopaedics,80,4,44904.0,24,No,Cash
+P3263,2025-03-12,Neurology,70,6,80511.0,11,No,Insurance
+P3264,2025-01-24,General Medicine,50,2,32679.0,47,No,Insurance
+P3265,2025-06-06,Orthopaedics,53,6,75255.0,42,No,Cash
+P3266,2025-01-13,Paediatrics,89,3,45713.0,7,No,Insurance
+P3267,2025-06-04,General Medicine,53,7,120448.0,44,No,Cash
+P3268,2025-05-24,Orthopaedics,14,2,22576.0,7,No,Cash
+P3269,2025-06-10,General Medicine,71,2,25410.0,21,Yes,Cash
+P3270,2025-02-14,Neurology,54,2,30737.0,43,No,Govt Scheme
+P3271,2025-05-12,Orthopaedics,1,1,5662.0,64,No,Insurance
+P3272,2025-05-09,Orthopaedics,13,1,18554.0,15,No,Cash
+P3273,2025-02-15,Orthopaedics,69,1,10796.0,7,No,Insurance
+P3274,2025-03-18,General Medicine,43,3,21378.0,23,No,Cash
+P3275,2025-02-26,Paediatrics,53,2,19255.0,6,No,Cash
+P3276,2025-04-12,Cardiology,74,1,23010.0,54,No,Insurance
+P3277,2025-06-09,Paediatrics,15,3,32108.0,38,No,Govt Scheme
+P3278,2025-03-14,Paediatrics,12,2,29182.0,16,No,Cash
+P3279,2025-02-15,Paediatrics,23,4,45228.0,46,No,Cash
+P3280,2025-03-14,Neurology,73,8,97388.0,10,No,Cash
+P3281,2025-02-10,Cardiology,26,1,18575.0,18,No,Cash
+P3282,2025-03-11,Neurology,90,3,37952.0,33,No,Cash
+P3283,2025-06-09,Orthopaedics,80,9,126395.0,29,No,Govt Scheme
+P3284,2025-06-15,Orthopaedics,35,4,45879.0,80,Yes,Insurance
+P3285,2025-02-21,Paediatrics,79,3,41084.0,6,No,Cash
+P3286,2025-02-23,Cardiology,82,6,59336.0,8,No,Insurance
+P3287,2025-04-28,Orthopaedics,82,2,20588.0,73,No,Insurance
+P3288,2025-04-23,General Medicine,71,7,84536.0,113,No,Cash
+P3289,2025-01-22,General Medicine,72,1,16170.0,55,No,Cash
+P3290,2025-02-26,General Medicine,16,2,29332.0,11,No,Cash
+P3291,2025-02-24,General Medicine,81,2,29459.0,25,No,Cash
+P3292,2025-03-11,Cardiology,72,3,33478.0,29,No,Cash
+P3293,2025-05-07,Orthopaedics,89,5,54339.0,49,No,Govt Scheme
+P3294,2025-04-05,Neurology,8,1,11961.0,14,No,Cash
+P3295,2025-06-07,General Medicine,72,2,24407.0,16,No,Insurance
+P3296,2025-02-25,Cardiology,4,4,44416.0,12,No,Insurance
+P3297,2025-01-03,General Medicine,50,6,69325.0,70,No,Insurance
+P3298,2025-05-14,General Medicine,4,5,60296.0,5,No,Cash
+P3299,2025-02-13,Paediatrics,70,2,25475.0,6,No,Govt Scheme
+P3300,2025-05-20,Cardiology,45,5,51563.0,28,No,Cash
+P3301,2025-06-21,Paediatrics,36,1,9990.0,89,Yes,Cash
+P3302,2025-06-20,Orthopaedics,16,7,86097.0,29,No,Insurance
+P3303,2025-04-01,Orthopaedics,55,6,81107.0,33,No,Insurance
+P3304,2025-05-29,Orthopaedics,18,2,22215.0,35,No,Cash
+P3305,2025-05-13,Cardiology,79,4,30892.0,39,No,Insurance
+P3306,2025-01-13,Orthopaedics,47,1,14541.0,51,No,Cash
+P3307,2025-06-08,Neurology,16,7,95216.0,19,No,Cash
+P3308,2025-04-17,Orthopaedics,16,1,24589.0,90,Yes,Govt Scheme
+P3309,2025-01-11,General Medicine,18,3,29153.0,38,No,Cash
+P3310,2025-04-24,General Medicine,65,3,35422.0,42,No,Insurance
+P3311,2025-02-19,Cardiology,79,8,96912.0,32,No,Cash
+P3312,2025-01-12,General Medicine,62,2,19221.0,5,No,Govt Scheme
+P3313,2025-05-09,Oncology,32,2,30031.0,37,No,Insurance
+P3314,2025-03-17,Orthopaedics,43,7,91751.0,31,No,Cash
+P3315,2025-01-06,Orthopaedics,16,3,35898.0,40,No,Insurance
+P3316,2025-05-21,Paediatrics,22,8,125110.0,16,No,Insurance
+P3317,2025-03-27,Orthopaedics,7,4,41849.0,38,No,Cash
+P3318,2025-04-06,Oncology,89,3,22148.0,21,Yes,Cash
+P3319,2025-01-26,General Medicine,38,5,55186.0,90,Yes,Insurance
+P3320,2025-05-14,Cardiology,35,7,50084.0,9,No,Cash
+P3321,2025-05-15,Neurology,51,5,68776.0,32,No,Govt Scheme
+P3322,2025-02-28,Cardiology,72,6,80840.0,39,No,Govt Scheme
+P3323,2025-06-23,Paediatrics,36,5,42296.0,36,No,Cash
+P3324,2025-03-28,General Medicine,38,3,40784.0,13,No,Cash
+P3325,2025-01-13,Neurology,55,1,18025.0,55,No,Cash
+P3326,2025-06-23,Cardiology,1,1,12654.0,8,No,Insurance
+P3327,2025-04-11,Neurology,65,4,44892.0,17,No,Insurance
+P3328,2025-04-02,Orthopaedics,16,10,102715.0,40,No,Cash
+P3329,2025-01-30,Orthopaedics,20,4,47596.0,29,No,Cash
+P3330,2025-01-31,Orthopaedics,26,1,19962.0,6,No,Insurance
+P3331,2025-05-15,Cardiology,14,4,40945.0,88,No,Cash
+P3332,2025-05-07,Oncology,62,5,39289.0,5,Yes,Insurance
+P3333,2025-05-19,Paediatrics,64,4,42066.0,5,No,Insurance
+P3334,2025-06-26,Cardiology,34,2,21645.0,67,Yes,Insurance
+P3335,2025-06-20,General Medicine,58,3,47824.0,38,No,Govt Scheme
+P3336,2025-05-02,Orthopaedics,49,6,35266.0,25,No,Cash
+P3337,2025-02-01,Paediatrics,70,1,18761.0,33,No,Cash
+P3338,2025-02-09,General Medicine,20,1,18872.0,42,No,Cash
+P3339,2025-01-24,Paediatrics,14,1,12263.0,32,No,Govt Scheme
+P3340,2025-03-26,Cardiology,38,6,73802.0,26,No,Cash
+P3341,2025-04-03,Oncology,26,3,31977.0,44,No,Cash
+P3342,2025-01-11,Paediatrics,82,2,31548.0,20,No,Cash
+P3343,2025-04-13,General Medicine,80,3,35448.0,106,No,Cash
+P3344,2025-01-07,Orthopaedics,50,1,18637.0,62,No,Insurance
+P3345,2025-06-20,Neurology,18,4,45912.0,12,No,Cash
+P3346,2025-01-06,Neurology,27,14,128653.0,33,No,Govt Scheme
+P3347,2025-03-27,Cardiology,7,2,19240.0,27,No,Insurance
+P3348,2025-02-07,Paediatrics,29,4,45692.0,69,No,Insurance
+P3349,2025-06-28,Paediatrics,17,10,96024.0,60,No,Cash
+P3350,2025-02-26,Orthopaedics,11,6,66128.0,57,No,Cash
+P3351,2025-03-06,Neurology,51,3,41920.0,24,No,Cash
+P3352,2025-05-13,General Medicine,63,2,25309.0,31,No,Cash
+P3353,2025-04-17,Oncology,21,11,92225.0,39,No,Cash
+P3354,2025-02-27,Cardiology,12,5,26185.0,45,No,Govt Scheme
+P3355,2025-02-22,Oncology,78,1,22805.0,29,No,Insurance
+P3356,2025-02-19,Neurology,37,5,65473.0,18,No,Govt Scheme
+P3357,2025-02-12,Orthopaedics,48,1,13950.0,8,No,Insurance
+P3358,2025-02-10,Paediatrics,84,7,67440.0,36,No,Cash
+P3359,2025-04-23,Neurology,36,2,33545.0,35,No,Govt Scheme
+P3360,2025-05-20,Oncology,7,5,45265.0,16,No,Govt Scheme
+P3361,2025-05-11,General Medicine,34,4,55433.0,8,No,Insurance
+P3362,2025-05-23,Oncology,84,1,24371.0,21,No,Insurance
+P3363,2025-03-07,Orthopaedics,24,6,59222.0,22,No,Govt Scheme
+P3364,2025-02-08,Cardiology,62,11,82711.0,52,No,Govt Scheme
+P3365,2025-01-22,General Medicine,85,5,63455.0,61,No,Insurance
+P3366,2025-06-01,General Medicine,15,1,23098.0,56,No,Insurance
+P3367,2025-04-01,General Medicine,60,1,17717.0,29,Yes,Cash
+P3368,2025-02-05,Cardiology,12,2,25872.0,6,No,Cash
+P3369,2025-03-10,Orthopaedics,80,5,42774.0,12,Yes,Cash
+P3370,2025-04-26,Cardiology,78,1,15813.0,12,No,Cash
+P3371,2025-03-05,Neurology,88,1,12645.0,44,No,Insurance
+P3372,2025-02-26,Cardiology,44,4,51131.0,13,No,Cash
+P3373,2025-06-01,Oncology,69,10,85210.0,44,No,Insurance
+P3374,2025-02-03,Orthopaedics,46,2,24718.0,44,No,Insurance
+P3375,2025-04-01,Orthopaedics,56,2,15957.0,29,No,Insurance
+P3376,2025-02-09,Paediatrics,65,6,97274.0,36,Yes,Cash
+P3377,2025-05-11,Oncology,88,6,68222.0,16,No,Insurance
+P3378,2025-06-29,Cardiology,36,3,45265.0,13,No,Cash
+P3379,2025-02-17,Paediatrics,78,8,62380.0,43,No,Insurance
+P3380,2025-01-09,Orthopaedics,59,5,48687.0,35,No,Insurance
+P3381,2025-02-06,Cardiology,44,2,27357.0,10,No,Insurance
+P3382,2025-01-22,Cardiology,82,4,47066.0,59,No,Insurance
+P3383,2025-01-27,General Medicine,47,2,29912.0,10,No,Insurance
+P3384,2025-05-25,General Medicine,15,6,58152.0,43,Yes,Govt Scheme
+P3385,2025-03-16,Paediatrics,61,1,19021.0,36,No,Cash
+P3386,2025-05-21,General Medicine,3,1,18334.0,96,No,Insurance
+P3387,2025-04-23,Neurology,67,5,54034.0,21,No,Insurance
+P3388,2025-03-18,Cardiology,9,5,47834.0,65,No,Cash
+P3389,2025-05-08,General Medicine,18,4,39166.0,44,No,Cash
+P3390,2025-01-09,General Medicine,67,2,31340.0,29,No,Govt Scheme
+P3391,2025-01-21,Neurology,28,3,22507.0,10,No,Govt Scheme
+P3392,2025-02-08,Cardiology,78,2,20388.0,14,No,Cash
+P3393,2025-01-27,Orthopaedics,77,7,73922.0,12,No,Cash
+P3394,2025-02-15,Orthopaedics,17,4,52630.0,35,No,Insurance
+P3395,2025-04-26,General Medicine,85,2,44340.0,34,No,Cash
+P3396,2025-03-22,Cardiology,63,3,30501.0,11,No,Govt Scheme
+P3397,2025-06-13,Oncology,63,5,56772.0,18,No,Cash
+P3398,2025-05-21,General Medicine,72,6,53518.0,34,No,Govt Scheme
+P3399,2025-05-15,General Medicine,52,9,92490.0,32,No,Cash
+P3400,2025-06-02,General Medicine,78,7,85890.0,26,No,Cash
+P3401,2025-06-02,Neurology,11,1,11221.0,5,No,Insurance
+P3402,2025-01-01,Paediatrics,55,6,70125.0,23,No,Insurance
+P3403,2025-02-08,Cardiology,69,2,20489.0,80,No,Govt Scheme
+P3404,2025-01-17,Orthopaedics,66,4,38841.0,7,No,Govt Scheme
+P3405,2025-06-11,Paediatrics,50,1,21249.0,38,No,Govt Scheme
+P3406,2025-01-19,Neurology,32,2,21110.0,16,Yes,Cash
+P3407,2025-03-06,Oncology,74,4,42861.0,9,No,Insurance
+P3408,2025-02-01,Orthopaedics,47,7,88735.0,80,No,Cash
+P3409,2025-04-15,Cardiology,21,4,66754.0,13,No,Cash
+P3410,2025-03-20,General Medicine,87,2,26357.0,45,Yes,Govt Scheme
+P3411,2025-06-08,Cardiology,57,3,36943.0,26,No,Cash
+P3412,2025-04-27,Orthopaedics,71,5,47920.0,47,No,Cash
+P3413,2025-02-04,General Medicine,21,8,67406.0,29,No,Govt Scheme
+P3414,2025-06-05,Cardiology,6,2,21879.0,18,No,Govt Scheme
+P3415,2025-06-23,Neurology,17,5,43977.0,24,No,Insurance
+P3416,2025-04-09,Orthopaedics,10,10,100040.0,8,No,Cash
+P3417,2025-06-06,Paediatrics,43,1,18268.0,5,Yes,Cash
+P3418,2025-05-28,General Medicine,63,4,40603.0,11,No,Cash
+P3419,2025-01-08,Cardiology,51,3,37099.0,8,No,Govt Scheme
+P3420,2025-04-01,General Medicine,4,4,44850.0,53,No,Cash
+P3421,2025-05-14,Oncology,83,2,24735.0,17,No,Insurance
+P3422,2025-04-25,Cardiology,38,7,82604.0,100,No,Insurance
+P3423,2025-05-31,Orthopaedics,83,3,54135.0,64,No,Cash
+P3424,2025-03-04,General Medicine,87,5,62324.0,22,No,Insurance
+P3425,2025-04-20,Paediatrics,67,6,82260.0,29,No,Insurance
+P3426,2025-04-07,General Medicine,72,7,86583.0,53,No,Govt Scheme
+P3427,2025-04-05,General Medicine,26,2,25259.0,32,No,Cash
+P3428,2025-04-16,Oncology,33,4,54000.0,93,No,Insurance
+P3429,2025-05-07,Orthopaedics,75,4,43148.0,17,No,Insurance
+P3430,2025-04-17,Oncology,19,4,28632.0,20,No,Cash
+P3431,2025-02-03,Cardiology,5,1,22643.0,24,No,Insurance
+P3432,2025-03-21,Neurology,34,4,68865.0,14,No,Cash
+P3433,2025-05-14,Orthopaedics,49,3,29835.0,5,Yes,Insurance
+P3434,2025-03-12,Cardiology,36,1,18701.0,31,No,Cash
+P3435,2025-05-18,General Medicine,48,21,132749.0,33,Yes,Cash
+P3436,2025-02-26,Orthopaedics,23,4,68695.0,31,No,Cash
+P3437,2025-06-07,General Medicine,66,9,87809.0,36,No,Cash
+P3438,2025-01-10,Cardiology,36,1,12901.0,20,Yes,Govt Scheme
+P3439,2025-05-19,Oncology,21,4,43482.0,42,No,Insurance
+P3440,2025-01-14,General Medicine,25,3,37816.0,19,No,Insurance
+P3441,2025-02-20,Oncology,81,6,47097.0,29,No,Insurance
+P3442,2025-06-11,General Medicine,60,4,34523.0,32,No,Insurance
+P3443,2025-03-11,Cardiology,14,13,137006.0,28,No,Insurance
+P3444,2025-02-17,Neurology,2,7,81726.0,76,No,Insurance
+P3445,2025-06-20,Orthopaedics,12,4,51464.0,26,No,Cash
+P3446,2025-03-31,Cardiology,15,6,70735.0,5,Yes,Cash
+P3447,2025-06-25,Orthopaedics,38,3,52473.0,71,Yes,Insurance
+P3448,2025-05-19,Oncology,64,4,54042.0,37,No,Insurance
+P3449,2025-04-09,General Medicine,63,5,61242.0,23,No,Govt Scheme
+P3450,2025-03-09,Neurology,3,2,26640.0,22,No,Insurance
+P3451,2025-03-29,Orthopaedics,44,2,33345.0,92,No,Insurance
+P3452,2025-03-27,Neurology,32,1,16975.0,27,No,Insurance
+P3453,2025-02-27,Oncology,9,7,99465.0,63,No,Cash
+P3454,2025-04-21,Cardiology,9,3,23758.0,48,No,Govt Scheme
+P3455,2025-04-24,Orthopaedics,45,4,18770.0,54,No,Cash
+P3456,2025-01-18,General Medicine,82,5,51748.0,16,No,Cash
+P3457,2025-03-22,Neurology,20,1,15654.0,47,No,Insurance
+P3458,2025-06-20,Paediatrics,83,2,37906.0,15,Yes,Insurance
+P3459,2025-06-01,Neurology,91,2,26043.0,12,Yes,Govt Scheme
+P3460,2025-05-02,Cardiology,66,4,69366.0,19,Yes,Cash
+P3461,2025-03-01,Cardiology,60,5,51924.0,74,No,Cash
+P3462,2025-04-29,Paediatrics,72,6,67778.0,11,No,Insurance
+P3463,2025-06-13,Neurology,27,6,72940.0,62,No,Govt Scheme
+P3464,2025-05-06,Cardiology,44,6,47745.0,7,No,Insurance
+P3465,2025-06-26,General Medicine,72,9,91333.0,35,No,Cash
+P3466,2025-05-18,Paediatrics,50,1,12365.0,12,Yes,Insurance
+P3467,2025-06-27,General Medicine,12,2,27630.0,59,No,Insurance
+P3468,2025-01-11,Paediatrics,21,3,36440.0,36,No,Cash
+P3469,2025-05-26,General Medicine,54,3,34299.0,57,No,Insurance
+P3470,2025-05-01,Paediatrics,7,4,40121.0,47,No,Cash
+P3471,2025-04-16,Cardiology,3,7,79712.0,24,No,Insurance
+P3472,2025-03-31,Cardiology,60,1,24738.0,12,No,Govt Scheme
+P3473,2025-01-21,Cardiology,16,10,80865.0,50,No,Cash
+P3474,2025-01-05,Paediatrics,14,3,38315.0,19,No,Cash
+P3475,2025-04-03,Neurology,90,4,55124.0,80,No,Cash
+P3476,2025-02-11,Orthopaedics,86,4,50453.0,6,No,Cash
+P3477,2025-06-26,Neurology,37,3,46391.0,14,No,Cash
+P3478,2025-04-24,Orthopaedics,89,5,33685.0,55,No,Insurance
+P3479,2025-04-02,Oncology,14,3,33040.0,97,No,Cash
+P3480,2025-01-01,General Medicine,61,14,137516.0,5,No,Cash
+P3481,2025-05-13,Oncology,30,1,16614.0,8,No,Cash
+P3482,2025-05-07,Oncology,39,1,14454.0,22,No,Insurance
+P3483,2025-01-18,General Medicine,71,3,37753.0,52,No,Cash
+P3484,2025-05-01,Orthopaedics,19,10,102347.0,65,No,Cash
+P3485,2025-06-22,General Medicine,57,7,74344.0,59,No,Insurance
+P3486,2025-04-04,Paediatrics,72,3,47304.0,138,No,Insurance
+P3487,2025-06-26,Neurology,4,1,20103.0,39,No,Govt Scheme
+P3488,2025-06-01,General Medicine,16,8,74170.0,30,No,Insurance
+P3489,2025-02-04,Paediatrics,58,2,30450.0,26,No,Insurance
+P3490,2025-02-24,Paediatrics,53,1,16981.0,27,No,Cash
+P3491,2025-02-14,Paediatrics,86,9,84828.0,22,No,Govt Scheme
+P3492,2025-03-26,General Medicine,60,2,16790.0,36,Yes,Insurance
+P3493,2025-03-16,Paediatrics,45,7,90078.0,29,No,Cash
+P3494,2025-04-29,General Medicine,43,2,35944.0,46,No,Insurance
+P3495,2025-05-17,Paediatrics,3,4,39827.0,5,No,Insurance
+P3496,2025-02-28,Cardiology,86,1,16215.0,57,No,Cash
+P3497,2025-05-14,Paediatrics,12,2,29537.0,54,No,Cash
+P3498,2025-01-10,Oncology,41,3,33937.0,42,Yes,Cash
+P3499,2025-03-21,Cardiology,67,4,38056.0,10,No,Cash
+P3500,2025-05-12,Neurology,54,5,49344.0,23,No,Cash
+P3501,2025-05-16,Neurology,63,1,14621.0,30,No,Insurance
+P3502,2025-06-05,Neurology,33,5,34957.0,8,No,Cash
+P3503,2025-05-30,General Medicine,33,4,38808.0,22,No,Insurance
+P3504,2025-06-26,Cardiology,76,11,118912.0,82,No,Cash
+P3505,2025-03-21,Oncology,42,4,37513.0,23,No,Cash
+P3506,2025-02-15,Neurology,14,1,19533.0,35,No,Cash
+P3507,2025-06-04,General Medicine,50,2,24325.0,29,No,Cash
+P3508,2025-02-25,Cardiology,86,5,35454.0,67,No,Govt Scheme
+P3509,2025-03-05,General Medicine,9,3,40559.0,9,No,Cash
+P3510,2025-06-18,Neurology,35,1,19555.0,14,No,Insurance
+P3511,2025-02-04,Neurology,72,4,27470.0,39,No,Cash
+P3512,2025-04-24,Cardiology,88,2,35398.0,29,No,Insurance
+P3513,2025-02-21,General Medicine,21,3,31148.0,47,No,Cash
+P3514,2025-05-11,General Medicine,89,2,20086.0,12,Yes,Cash
+P3515,2025-01-02,Paediatrics,14,4,42143.0,119,No,Govt Scheme
+P3516,2025-06-18,Paediatrics,12,3,55464.0,32,No,Insurance
+P3517,2025-01-27,Paediatrics,23,2,20304.0,28,No,Insurance
+P3518,2025-03-06,Neurology,53,6,55265.0,67,No,Govt Scheme
+P3519,2025-03-08,General Medicine,4,6,73488.0,20,No,Govt Scheme
+P3520,2025-01-04,Cardiology,25,5,47892.0,35,No,Cash
+P3521,2025-04-30,Neurology,85,3,48471.0,58,No,Govt Scheme
+P3522,2025-04-27,General Medicine,59,2,23995.0,34,No,Insurance
+P3523,2025-01-16,Neurology,69,4,53593.0,35,No,Govt Scheme
+P3524,2025-05-09,Oncology,48,2,21839.0,70,No,Govt Scheme
+P3525,2025-02-21,General Medicine,43,9,95159.0,65,No,Cash
+P3526,2025-05-29,Orthopaedics,6,1,16504.0,107,No,Insurance
+P3527,2025-04-14,Neurology,59,1,19769.0,18,Yes,Insurance
+P3528,2025-03-04,Neurology,43,4,47012.0,43,No,Cash
+P3529,2025-01-18,Orthopaedics,86,4,46247.0,8,No,Insurance
+P3530,2025-03-26,General Medicine,60,2,24354.0,5,No,Insurance
+P3531,2025-02-23,General Medicine,50,1,20858.0,35,No,Insurance
+P3532,2025-05-04,General Medicine,43,2,21070.0,14,No,Insurance
+P3533,2025-02-11,Paediatrics,52,4,53166.0,42,No,Cash
+P3534,2025-04-21,General Medicine,24,1,18917.0,8,No,Govt Scheme
+P3535,2025-02-04,Orthopaedics,3,8,64798.0,66,No,Cash
+P3536,2025-03-30,General Medicine,30,3,27991.0,56,No,Insurance
+P3537,2025-01-07,General Medicine,37,7,82134.0,23,No,Cash
+P3538,2025-06-23,Orthopaedics,64,3,38467.0,16,No,Govt Scheme
+P3539,2025-06-17,Paediatrics,61,3,33744.0,52,No,Cash
+P3540,2025-02-18,Cardiology,16,4,52943.0,10,No,Cash
+P3541,2025-06-16,Orthopaedics,25,2,13137.0,22,No,Insurance
+P3542,2025-01-31,Paediatrics,71,7,99328.0,58,No,Cash
+P3543,2025-04-03,Neurology,82,6,65475.0,41,No,Cash
+P3544,2025-01-29,Paediatrics,70,6,43413.0,40,No,Cash
+P3545,2025-04-01,General Medicine,56,3,48593.0,18,No,Cash
+P3546,2025-06-11,Paediatrics,91,3,40322.0,66,Yes,Cash
+P3547,2025-01-04,Orthopaedics,50,4,50172.0,30,No,Cash
+P3548,2025-01-01,Orthopaedics,30,9,71735.0,51,Yes,Govt Scheme
+P3549,2025-02-17,Paediatrics,21,6,45346.0,5,No,Insurance
+P3550,2025-02-12,Oncology,70,5,46085.0,58,No,Cash
+P3551,2025-05-20,Cardiology,44,1,26826.0,32,No,Insurance
+P3552,2025-03-10,Neurology,40,6,55123.0,23,No,Cash
+P3553,2025-06-07,Cardiology,22,6,76978.0,76,No,Insurance
+P3554,2025-03-16,Cardiology,78,5,63705.0,48,No,Insurance
+P3555,2025-05-18,Paediatrics,74,2,34138.0,5,No,Insurance
+P3556,2025-06-02,Paediatrics,4,3,44143.0,57,No,Insurance
+P3557,2025-03-26,Paediatrics,43,3,26256.0,58,Yes,Govt Scheme
+P3558,2025-03-11,Cardiology,20,3,33358.0,70,No,Insurance
+P3559,2025-04-20,Cardiology,81,3,32028.0,5,No,Cash
+P3560,2025-06-16,Orthopaedics,14,1,20453.0,7,No,Insurance
+P3561,2025-03-10,General Medicine,52,3,42671.0,12,No,Govt Scheme
+P3562,2025-01-02,Cardiology,87,6,77688.0,24,No,Insurance
+P3563,2025-04-15,Orthopaedics,61,10,122728.0,31,No,Insurance
+P3564,2025-03-22,Cardiology,35,1,23835.0,24,No,Cash
+P3565,2025-02-12,Paediatrics,21,6,81795.0,50,No,Cash
+P3566,2025-04-05,General Medicine,91,1,16735.0,8,Yes,Insurance
+P3567,2025-05-30,Neurology,32,2,27016.0,33,No,Insurance
+P3568,2025-06-07,General Medicine,18,2,34081.0,16,No,Insurance
+P3569,2025-03-06,Orthopaedics,61,3,36272.0,116,No,Cash
+P3570,2025-02-28,Oncology,82,4,45601.0,30,No,Govt Scheme
+P3571,2025-03-27,Orthopaedics,74,1,16869.0,15,No,Insurance
+P3572,2025-05-03,Cardiology,62,6,48163.0,40,No,Insurance
+P3573,2025-05-19,General Medicine,65,1,22293.0,89,No,Govt Scheme
+P3574,2025-02-15,Oncology,43,1,22248.0,14,No,Govt Scheme
+P3575,2025-06-14,Neurology,89,11,110114.0,14,Yes,Insurance
+P3576,2025-01-20,Cardiology,67,5,28201.0,17,No,Cash
+P3577,2025-01-26,Orthopaedics,14,3,33720.0,73,No,Govt Scheme
+P3578,2025-05-25,Neurology,7,1,20565.0,12,Yes,Insurance
+P3579,2025-01-20,Cardiology,14,10,95705.0,23,No,Govt Scheme
+P3580,2025-06-14,Neurology,83,4,41790.0,7,Yes,Govt Scheme
+P3581,2025-05-03,Neurology,37,3,23114.0,88,No,Cash
+P3582,2025-02-07,Cardiology,78,8,67426.0,17,No,Cash
+P3583,2025-02-25,Cardiology,29,1,22018.0,78,No,Insurance
+P3584,2025-03-17,Neurology,89,3,44699.0,55,No,Cash
+P3585,2025-01-05,General Medicine,8,7,73329.0,56,No,Govt Scheme
+P3586,2025-06-02,Paediatrics,54,7,82687.0,89,No,Cash
+P3587,2025-04-19,Paediatrics,60,7,65830.0,14,No,Insurance
+P3588,2025-04-19,Cardiology,41,4,42960.0,87,No,Insurance
+P3589,2025-02-10,Orthopaedics,57,2,23700.0,28,Yes,Insurance
+P3590,2025-03-21,Oncology,53,4,37179.0,40,Yes,Cash
+P3591,2025-05-14,General Medicine,17,5,62109.0,44,No,Insurance
+P3592,2025-01-02,General Medicine,87,8,43152.0,7,No,Insurance
+P3593,2025-05-30,Paediatrics,56,7,74371.0,50,No,Cash
+P3594,2025-02-21,Orthopaedics,6,4,42660.0,7,No,Cash
+P3595,2025-04-17,General Medicine,90,6,61953.0,55,No,Insurance
+P3596,2025-05-04,Neurology,82,4,55836.0,42,No,Cash
+P3597,2025-05-19,Orthopaedics,45,4,27284.0,33,No,Cash
+P3598,2025-04-19,General Medicine,33,2,27709.0,7,No,Cash
+P3599,2025-03-21,Paediatrics,64,3,37982.0,22,No,Cash
+P3600,2025-06-25,Orthopaedics,18,3,35818.0,20,No,Cash
+P3601,2025-01-15,Orthopaedics,57,4,51714.0,38,No,Cash
+P3602,2025-03-11,Cardiology,63,1,16733.0,55,No,Govt Scheme
+P3603,2025-03-11,Orthopaedics,25,6,66657.0,32,No,Insurance
+P3604,2025-05-21,Orthopaedics,83,2,37342.0,18,Yes,Insurance
+P3605,2025-05-14,General Medicine,53,1,13549.0,20,No,Insurance
+P3606,2025-04-28,General Medicine,3,1,22242.0,64,No,Insurance
+P3607,2025-01-23,Orthopaedics,55,7,115862.0,47,No,Cash
+P3608,2025-06-28,Oncology,29,3,44615.0,32,No,Insurance
+P3609,2025-02-25,General Medicine,85,4,43036.0,93,No,Insurance
+P3610,2025-05-02,General Medicine,3,1,12900.0,98,Yes,Insurance
+P3611,2025-06-02,Orthopaedics,77,8,103047.0,27,No,Insurance
+P3612,2025-06-21,Orthopaedics,1,4,53354.0,15,No,Insurance
+P3613,2025-04-13,General Medicine,37,6,72932.0,18,No,Cash
+P3614,2025-06-26,Cardiology,61,2,22962.0,119,Yes,Govt Scheme
+P3615,2025-01-14,Paediatrics,82,9,132205.0,45,No,Govt Scheme
+P3616,2025-05-05,Neurology,24,5,64306.0,53,No,Govt Scheme
+P3617,2025-04-28,General Medicine,24,4,58714.0,91,No,Cash
+P3618,2025-05-27,General Medicine,75,2,36239.0,54,No,Insurance
+P3619,2025-01-19,Paediatrics,44,8,79914.0,8,No,Cash
+P3620,2025-04-05,General Medicine,27,5,60201.0,72,No,Insurance
+P3621,2025-03-20,General Medicine,76,3,31110.0,64,No,Cash
+P3622,2025-04-09,Oncology,38,1,19026.0,42,Yes,Insurance
+P3623,2025-04-05,Cardiology,54,7,87371.0,22,No,Govt Scheme
+P3624,2025-01-22,Neurology,1,6,68598.0,45,No,Cash
+P3625,2025-03-31,General Medicine,58,12,121707.0,19,No,Cash
+P3626,2025-05-10,Neurology,69,1,14680.0,46,No,Cash
+P3627,2025-01-16,General Medicine,66,1,9858.0,13,No,Govt Scheme
+P3628,2025-03-10,Neurology,55,4,59805.0,10,No,Insurance
+P3629,2025-04-18,Cardiology,91,4,34517.0,29,No,Cash
+P3630,2025-05-29,Neurology,39,5,65316.0,8,Yes,Insurance
+P3631,2025-03-14,Cardiology,26,1,13817.0,82,No,Cash
+P3632,2025-05-20,General Medicine,69,4,51198.0,66,No,Govt Scheme
+P3633,2025-05-11,Cardiology,80,3,40374.0,73,No,Cash
+P3634,2025-03-30,Oncology,29,7,70068.0,30,No,Insurance
+P3635,2025-05-22,Cardiology,32,1,18084.0,70,No,Insurance
+P3636,2025-05-08,Paediatrics,60,3,52848.0,30,No,Cash
+P3637,2025-03-03,General Medicine,44,3,44908.0,6,No,Insurance
+P3638,2025-05-16,Oncology,48,5,63230.0,30,No,Cash
+P3639,2025-03-26,Neurology,68,2,25783.0,57,No,Cash
+P3640,2025-05-25,Cardiology,70,10,117465.0,51,No,Insurance
+P3641,2025-04-16,Paediatrics,30,9,65717.0,61,No,Cash
+P3642,2025-05-07,Neurology,42,7,86917.0,11,No,Cash
+P3643,2025-05-19,Cardiology,58,5,52569.0,28,No,Cash
+P3644,2025-02-22,Orthopaedics,47,1,18312.0,99,No,Govt Scheme
+P3645,2025-03-07,General Medicine,79,10,87085.0,22,Yes,Govt Scheme
+P3646,2025-01-24,Neurology,25,1,7358.0,56,Yes,Insurance
+P3647,2025-04-12,Orthopaedics,61,1,12916.0,50,No,Insurance
+P3648,2025-05-05,General Medicine,78,2,24615.0,11,Yes,Cash
+P3649,2025-05-19,Paediatrics,64,5,67925.0,114,No,Insurance
+P3650,2025-03-23,Orthopaedics,74,4,58943.0,46,No,Govt Scheme
+P3651,2025-03-25,Paediatrics,27,8,145945.0,42,No,Govt Scheme
+P3652,2025-05-12,Orthopaedics,40,3,38333.0,77,No,Insurance
+P3653,2025-02-05,General Medicine,79,5,49770.0,5,No,Insurance
+P3654,2025-06-16,Paediatrics,35,3,33344.0,5,No,Insurance
+P3655,2025-02-10,Cardiology,20,10,102734.0,27,No,Insurance
+P3656,2025-05-14,Orthopaedics,34,6,61103.0,5,No,Govt Scheme
+P3657,2025-01-02,General Medicine,16,5,48217.0,28,No,Insurance
+P3658,2025-02-23,Orthopaedics,23,1,20572.0,64,Yes,Insurance
+P3659,2025-05-12,Cardiology,11,2,24004.0,20,No,Govt Scheme
+P3660,2025-06-28,General Medicine,57,6,65956.0,84,No,Cash
+P3661,2025-02-04,Oncology,41,2,35426.0,12,No,Cash
+P3662,2025-01-26,Cardiology,60,2,30847.0,40,No,Govt Scheme
+P3663,2025-03-03,Cardiology,78,10,184062.0,89,No,Insurance
+P3664,2025-01-29,Cardiology,73,3,38325.0,32,No,Cash
+P3665,2025-02-23,Cardiology,53,1,22639.0,8,No,Insurance
+P3666,2025-02-03,Cardiology,71,8,77066.0,9,No,Govt Scheme
+P3667,2025-01-15,Cardiology,49,8,96280.0,109,No,Insurance
+P3668,2025-02-25,Orthopaedics,78,3,33498.0,20,No,Insurance
+P3669,2025-06-11,Orthopaedics,40,6,99106.0,67,No,Cash
+P3670,2025-01-07,Neurology,50,5,56284.0,30,No,Insurance
+P3671,2025-02-16,Orthopaedics,74,5,41564.0,47,No,Govt Scheme
+P3672,2025-01-15,Orthopaedics,59,4,52576.0,22,No,Insurance
+P3673,2025-01-18,Cardiology,15,12,110011.0,17,No,Cash
+P3674,2025-03-13,Oncology,43,2,42049.0,21,No,Cash
+P3675,2025-05-05,Cardiology,51,1,11502.0,37,No,Cash
+P3676,2025-02-17,Orthopaedics,47,3,55774.0,7,No,Cash
+P3677,2025-02-21,Orthopaedics,7,7,77073.0,19,No,Insurance
+P3678,2025-01-11,General Medicine,76,4,51744.0,100,No,Insurance
+P3679,2025-01-28,Neurology,70,5,62359.0,39,No,Cash
+P3680,2025-02-07,Orthopaedics,71,7,86095.0,22,No,Cash
+P3681,2025-04-16,Orthopaedics,72,1,20587.0,46,Yes,Insurance
+P3682,2025-02-24,Neurology,2,7,78743.0,55,No,Govt Scheme
+P3683,2025-05-07,Cardiology,10,6,52947.0,8,No,Insurance
+P3684,2025-03-17,Oncology,21,1,19033.0,67,No,Cash
+P3685,2025-01-29,Orthopaedics,73,1,17175.0,15,Yes,Insurance
+P3686,2025-01-24,Orthopaedics,25,4,38407.0,13,No,Govt Scheme
+P3687,2025-01-24,Paediatrics,20,1,15652.0,64,No,Cash
+P3688,2025-06-07,Orthopaedics,46,5,46576.0,66,No,Cash
+P3689,2025-04-13,Paediatrics,83,2,25837.0,7,No,Cash
+P3690,2025-05-09,General Medicine,2,2,29003.0,48,Yes,Govt Scheme
+P3691,2025-01-08,General Medicine,46,3,49078.0,53,No,Insurance
+P3692,2025-02-23,Neurology,11,2,21759.0,51,No,Cash
+P3693,2025-01-21,Orthopaedics,32,5,32744.0,57,No,Insurance
+P3694,2025-06-23,Paediatrics,33,13,91106.0,39,No,Insurance
+P3695,2025-02-02,General Medicine,64,2,27381.0,63,No,Insurance
+P3696,2025-03-10,Orthopaedics,72,2,30241.0,22,No,Insurance
+P3697,2025-01-24,Cardiology,12,4,56797.0,15,No,Govt Scheme
+P3698,2025-02-03,Paediatrics,81,5,50633.0,28,No,Cash
+P3699,2025-03-18,Cardiology,60,1,22502.0,25,No,Insurance
+P3700,2025-06-02,Orthopaedics,71,5,49426.0,57,No,Cash
+P3701,2025-04-21,Cardiology,44,5,38364.0,5,No,Insurance
+P3702,2025-02-11,Neurology,54,3,30149.0,23,No,Insurance
+P3703,2025-03-21,Paediatrics,40,2,17271.0,16,No,Insurance
+P3704,2025-06-19,Neurology,7,4,48455.0,51,No,Insurance
+P3705,2025-06-04,Cardiology,14,2,22401.0,26,No,Insurance
+P3706,2025-01-10,Cardiology,68,3,49793.0,19,No,Insurance
+P3707,2025-04-10,Orthopaedics,71,1,17334.0,46,No,Insurance
+P3708,2025-03-20,Cardiology,24,2,41114.0,34,Yes,Cash
+P3709,2025-05-25,General Medicine,46,3,45561.0,94,No,Govt Scheme
+P3710,2025-04-29,Orthopaedics,47,4,62381.0,21,No,Govt Scheme
+P3711,2025-04-27,Orthopaedics,1,2,31504.0,11,Yes,Cash
+P3712,2025-03-18,Orthopaedics,82,6,53939.0,18,No,Insurance
+P3713,2025-01-22,General Medicine,34,1,17433.0,57,Yes,Insurance
+P3714,2025-02-28,Neurology,87,4,42217.0,14,No,Cash
+P3715,2025-06-29,Cardiology,85,2,25448.0,52,No,Insurance
+P3716,2025-01-26,Cardiology,36,6,87337.0,33,No,Govt Scheme
+P3717,2025-03-12,Orthopaedics,35,17,151048.0,36,No,Cash
+P3718,2025-04-21,Neurology,33,2,14476.0,25,No,Insurance
+P3719,2025-03-27,Orthopaedics,34,2,22259.0,9,No,Cash
+P3720,2025-01-01,Paediatrics,59,2,26869.0,18,No,Insurance
+P3721,2025-06-17,General Medicine,16,4,42554.0,35,No,Cash
+P3722,2025-04-20,General Medicine,71,3,37543.0,18,No,Cash
+P3723,2025-03-19,Orthopaedics,40,4,44252.0,6,Yes,Cash
+P3724,2025-05-15,Neurology,3,1,22035.0,78,No,Insurance
+P3725,2025-02-10,Oncology,14,4,50584.0,53,No,Cash
+P3726,2025-06-10,Paediatrics,14,3,23880.0,36,No,Cash
+P3727,2025-03-01,Paediatrics,70,3,33793.0,62,No,Cash
+P3728,2025-01-03,Paediatrics,87,8,78328.0,16,No,Insurance
+P3729,2025-01-23,Cardiology,59,3,44132.0,24,No,Cash
+P3730,2025-05-09,Cardiology,61,2,27871.0,9,No,Insurance
+P3731,2025-02-05,Orthopaedics,24,4,36111.0,20,No,Cash
+P3732,2025-05-21,General Medicine,23,2,29302.0,45,No,Insurance
+P3733,2025-04-22,Neurology,12,4,52619.0,43,No,Insurance
+P3734,2025-03-31,Paediatrics,45,2,31677.0,113,No,Insurance
+P3735,2025-06-17,Cardiology,63,1,17113.0,21,No,Cash
+P3736,2025-01-01,Neurology,79,3,43505.0,58,No,Govt Scheme
+P3737,2025-04-27,General Medicine,2,1,18532.0,90,No,Cash
+P3738,2025-02-05,Oncology,49,1,14191.0,17,No,Insurance
+P3739,2025-06-03,Cardiology,90,6,83421.0,130,No,Insurance
+P3740,2025-06-29,Orthopaedics,83,2,27150.0,47,No,Cash
+P3741,2025-03-03,Orthopaedics,19,1,21480.0,18,No,Govt Scheme
+P3742,2025-01-15,Neurology,48,6,30076.0,53,No,Cash
+P3743,2025-04-17,General Medicine,14,3,37673.0,22,No,Insurance
+P3744,2025-02-25,Cardiology,34,2,26659.0,53,Yes,Govt Scheme
+P3745,2025-01-03,Oncology,12,2,36276.0,17,No,Cash
+P3746,2025-02-26,General Medicine,16,2,28150.0,21,No,Insurance
+P3747,2025-02-28,Cardiology,69,3,40524.0,36,No,Insurance
+P3748,2025-02-16,Orthopaedics,80,4,41144.0,5,No,Govt Scheme
+P3749,2025-01-01,Neurology,89,5,57498.0,59,No,Cash
+P3750,2025-06-09,Paediatrics,47,1,21461.0,40,No,Insurance
+P3751,2025-05-09,Paediatrics,64,2,21507.0,59,No,Cash
+P3752,2025-04-29,Neurology,47,2,30233.0,37,Yes,Insurance
+P3753,2025-06-01,General Medicine,81,3,40115.0,21,No,Govt Scheme
+P3754,2025-04-11,Oncology,62,4,40941.0,16,No,Cash
+P3755,2025-04-14,Orthopaedics,32,4,40448.0,11,No,Cash
+P3756,2025-03-24,Paediatrics,70,3,39663.0,52,No,Insurance
+P3757,2025-02-06,General Medicine,14,1,19441.0,48,Yes,Insurance
+P3758,2025-01-24,General Medicine,64,2,20563.0,36,No,Cash
+P3759,2025-01-24,Orthopaedics,59,1,22235.0,50,No,Cash
+P3760,2025-04-19,Cardiology,70,4,63398.0,47,No,Cash
+P3761,2025-01-06,Paediatrics,29,2,28188.0,23,No,Insurance
+P3762,2025-04-21,Neurology,70,6,70725.0,25,No,Cash
+P3763,2025-05-01,Cardiology,36,5,45848.0,12,No,Cash
+P3764,2025-06-16,Cardiology,54,6,56458.0,21,No,Cash
+P3765,2025-02-27,Oncology,79,3,39533.0,56,No,Insurance
+P3766,2025-05-24,Cardiology,64,3,39164.0,64,No,Govt Scheme
+P3767,2025-06-25,General Medicine,36,13,113028.0,8,No,Cash
+P3768,2025-05-20,General Medicine,37,4,60143.0,36,No,Cash
+P3769,2025-05-11,Paediatrics,3,1,15842.0,5,No,Cash
+P3770,2025-06-28,General Medicine,44,3,36794.0,51,No,Cash
+P3771,2025-05-09,Paediatrics,48,6,36963.0,17,No,Insurance
+P3772,2025-02-22,Neurology,78,6,75937.0,31,No,Insurance
+P3773,2025-01-31,Cardiology,28,3,41178.0,34,No,Govt Scheme
+P3774,2025-01-13,Cardiology,60,6,74414.0,5,No,Govt Scheme
+P3775,2025-03-03,General Medicine,27,5,43098.0,65,No,Insurance
+P3776,2025-06-29,Paediatrics,73,9,142954.0,29,No,Insurance
+P3777,2025-05-02,Paediatrics,80,4,56419.0,13,No,Cash
+P3778,2025-01-28,Paediatrics,27,5,47301.0,78,No,Govt Scheme
+P3779,2025-03-09,Paediatrics,39,3,38176.0,22,No,Govt Scheme
+P3780,2025-05-27,General Medicine,43,11,121322.0,5,No,Cash
+P3781,2025-03-28,Neurology,91,3,26586.0,20,No,Insurance
+P3782,2025-05-07,Neurology,17,4,38890.0,46,No,Govt Scheme
+P3783,2025-04-26,Cardiology,8,5,60874.0,31,No,Insurance
+P3784,2025-02-23,General Medicine,63,1,23644.0,5,Yes,Cash
+P3785,2025-03-13,Orthopaedics,67,5,46556.0,14,No,Insurance
+P3786,2025-06-08,General Medicine,16,7,73258.0,41,No,Govt Scheme
+P3787,2025-03-03,Orthopaedics,76,6,79408.0,75,No,Insurance
+P3788,2025-03-12,Neurology,34,2,26348.0,26,No,Insurance
+P3789,2025-04-28,General Medicine,58,2,41506.0,18,No,Insurance
+P3790,2025-04-13,Oncology,52,2,32804.0,5,No,Cash
+P3791,2025-03-30,General Medicine,8,2,21034.0,28,Yes,Govt Scheme
+P3792,2025-05-11,General Medicine,91,5,62907.0,49,No,Insurance
+P3793,2025-01-24,Orthopaedics,1,1,25093.0,18,No,Insurance
+P3794,2025-02-17,Cardiology,30,2,26500.0,44,Yes,Insurance
+P3795,2025-05-25,Orthopaedics,74,3,46688.0,43,No,Govt Scheme
+P3796,2025-01-29,Cardiology,52,9,85308.0,6,No,Cash
+P3797,2025-04-08,General Medicine,85,4,40429.0,5,No,Cash
+P3798,2025-01-27,Oncology,75,3,39814.0,14,No,Insurance
+P3799,2025-06-24,Cardiology,82,6,69787.0,21,No,Insurance
+P3800,2025-04-25,General Medicine,19,1,20113.0,68,No,Cash
+P3801,2025-02-26,General Medicine,53,5,50409.0,20,No,Govt Scheme
+P3802,2025-01-04,Cardiology,85,6,68811.0,63,No,Cash
+P3803,2025-04-08,General Medicine,28,4,50810.0,58,No,Insurance
+P3804,2025-01-14,Oncology,69,6,65026.0,27,No,Cash
+P3805,2025-04-22,Orthopaedics,24,3,40099.0,15,No,Insurance
+P3806,2025-05-29,Neurology,51,1,24760.0,9,No,Insurance
+P3807,2025-05-25,Orthopaedics,72,2,19880.0,7,Yes,Cash
+P3808,2025-05-14,General Medicine,85,3,38368.0,61,No,Insurance
+P3809,2025-06-26,Paediatrics,76,12,47278.0,6,Yes,Insurance
+P3810,2025-06-14,Neurology,35,1,23084.0,19,No,Cash
+P3811,2025-03-27,Orthopaedics,59,7,114548.0,51,No,Govt Scheme
+P3812,2025-01-11,General Medicine,44,4,51651.0,9,Yes,Govt Scheme
+P3813,2025-04-01,Cardiology,91,3,27891.0,32,No,Cash
+P3814,2025-03-13,Oncology,35,3,39128.0,16,No,Govt Scheme
+P3815,2025-03-28,Neurology,88,4,41167.0,18,No,Insurance
+P3816,2025-01-08,Paediatrics,69,4,57803.0,29,Yes,Insurance
+P3817,2025-01-26,Paediatrics,2,4,52592.0,5,No,Insurance
+P3818,2025-04-02,General Medicine,10,3,30331.0,79,No,Insurance
+P3819,2025-06-03,Cardiology,51,8,54236.0,18,No,Cash
+P3820,2025-02-08,Cardiology,5,5,21835.0,20,No,Cash
+P3821,2025-01-13,Neurology,75,3,37529.0,34,No,Insurance
+P3822,2025-06-28,Paediatrics,53,5,38420.0,5,No,Insurance
+P3823,2025-05-23,Cardiology,79,5,48120.0,40,No,Cash
+P3824,2025-03-30,Orthopaedics,54,5,59173.0,45,Yes,Cash
+P3825,2025-05-24,Orthopaedics,21,2,22508.0,43,Yes,Insurance
+P3826,2025-04-30,General Medicine,34,4,33646.0,11,No,Cash
+P3827,2025-06-17,Orthopaedics,62,3,38274.0,14,No,Cash
+P3828,2025-02-15,Oncology,57,2,27610.0,12,Yes,Insurance
+P3829,2025-03-19,Orthopaedics,37,4,47575.0,11,No,Insurance
+P3830,2025-04-29,Cardiology,67,4,64797.0,14,No,Govt Scheme
+P3831,2025-03-31,Cardiology,89,4,68375.0,22,No,Insurance
+P3832,2025-05-11,General Medicine,22,3,30839.0,40,No,Govt Scheme
+P3833,2025-06-28,Paediatrics,18,4,51484.0,10,No,Insurance
+P3834,2025-04-11,General Medicine,88,2,23063.0,79,No,Insurance
+P3835,2025-03-16,Orthopaedics,46,3,21761.0,28,No,Insurance
+P3836,2025-01-26,Orthopaedics,23,1,19698.0,30,No,Insurance
+P3837,2025-02-07,Cardiology,58,3,26004.0,9,No,Insurance
+P3838,2025-01-07,Orthopaedics,83,1,25443.0,25,No,Insurance
+P3839,2025-02-04,Cardiology,52,3,38691.0,15,No,Insurance
+P3840,2025-04-15,Paediatrics,46,4,41260.0,25,No,Govt Scheme
+P3841,2025-01-18,Cardiology,70,5,43293.0,26,No,Insurance
+P3842,2025-05-21,General Medicine,48,1,20390.0,77,No,Insurance
+P3843,2025-02-19,Neurology,53,2,27415.0,55,Yes,Insurance
+P3844,2025-03-21,General Medicine,32,2,19460.0,67,No,Insurance
+P3845,2025-05-09,Paediatrics,56,4,41169.0,25,No,Insurance
+P3846,2025-02-27,Paediatrics,76,3,36740.0,14,No,Insurance
+P3847,2025-03-01,General Medicine,77,14,155382.0,57,No,Cash
+P3848,2025-04-03,Cardiology,43,13,116331.0,20,No,Insurance
+P3849,2025-05-01,Cardiology,11,4,47544.0,8,No,Govt Scheme
+P3850,2025-04-13,Oncology,36,3,31473.0,42,No,Cash
+P3851,2025-01-22,Cardiology,72,4,41981.0,71,No,Insurance
+P3852,2025-04-06,Oncology,72,1,17493.0,70,No,Insurance
+P3853,2025-03-17,Cardiology,46,4,49275.0,37,No,Govt Scheme
+P3854,2025-05-15,Paediatrics,81,8,74624.0,40,No,Cash
+P3855,2025-02-04,General Medicine,63,7,66689.0,64,Yes,Insurance
+P3856,2025-02-20,General Medicine,22,7,94887.0,9,No,Cash
+P3857,2025-05-08,General Medicine,57,5,57486.0,77,Yes,Insurance
+P3858,2025-04-15,Orthopaedics,76,7,92623.0,25,No,Cash
+P3859,2025-05-15,Oncology,32,1,14101.0,31,No,Cash
+P3860,2025-01-12,Neurology,82,2,31423.0,35,No,Govt Scheme
+P3861,2025-05-04,Cardiology,29,5,60054.0,30,No,Insurance
+P3862,2025-01-09,Oncology,25,3,35533.0,56,No,Cash
+P3863,2025-01-12,General Medicine,15,18,212285.0,136,Yes,Cash
+P3864,2025-01-11,Paediatrics,46,2,30021.0,24,No,Insurance
+P3865,2025-05-28,Neurology,17,8,62038.0,72,No,Insurance
+P3866,2025-05-23,General Medicine,21,4,23113.0,39,No,Cash
+P3867,2025-05-03,General Medicine,22,5,58384.0,7,No,Cash
+P3868,2025-01-19,Neurology,16,1,15953.0,46,No,Insurance
+P3869,2025-06-06,Orthopaedics,10,2,26324.0,49,Yes,Cash
+P3870,2025-01-28,General Medicine,19,3,51242.0,24,No,Govt Scheme
+P3871,2025-06-10,General Medicine,56,2,23119.0,9,No,Insurance
+P3872,2025-02-26,Cardiology,29,5,39248.0,25,No,Govt Scheme
+P3873,2025-05-08,Cardiology,32,2,34195.0,48,No,Cash
+P3874,2025-01-06,General Medicine,17,3,46941.0,66,No,Insurance
+P3875,2025-05-07,General Medicine,67,5,77563.0,29,No,Cash
+P3876,2025-04-02,Orthopaedics,26,2,21863.0,115,No,Cash
+P3877,2025-04-24,Paediatrics,91,2,25197.0,17,No,Insurance
+P3878,2025-05-27,Cardiology,58,1,19747.0,36,No,Insurance
+P3879,2025-05-06,General Medicine,52,10,91810.0,41,No,Cash
+P3880,2025-05-01,General Medicine,33,3,46318.0,26,No,Insurance
+P3881,2025-02-19,Cardiology,37,1,13001.0,9,No,Govt Scheme
+P3882,2025-03-31,General Medicine,4,4,36794.0,13,No,Insurance
+P3883,2025-05-05,Orthopaedics,27,2,20458.0,109,No,Cash
+P3884,2025-05-20,Neurology,6,7,94912.0,5,No,Insurance
+P3885,2025-06-07,Oncology,24,3,39515.0,29,No,Insurance
+P3886,2025-05-25,General Medicine,5,4,43431.0,80,No,Insurance
+P3887,2025-02-21,Neurology,21,1,15717.0,18,Yes,Cash
+P3888,2025-05-15,General Medicine,54,6,69192.0,19,No,Insurance
+P3889,2025-03-17,Orthopaedics,41,4,49545.0,9,No,Insurance
+P3890,2025-03-26,Cardiology,12,1,21192.0,8,No,Cash
+P3891,2025-03-15,Orthopaedics,18,2,28909.0,5,No,Insurance
+P3892,2025-04-11,Neurology,2,1,16435.0,19,No,Cash
+P3893,2025-04-29,Paediatrics,17,5,51002.0,46,Yes,Insurance
+P3894,2025-01-13,Cardiology,16,3,37041.0,45,No,Insurance
+P3895,2025-04-28,Neurology,2,1,16876.0,36,Yes,Cash
+P3896,2025-03-05,Cardiology,3,4,35151.0,24,No,Insurance
+P3897,2025-05-02,Orthopaedics,32,4,48300.0,72,No,Insurance
+P3898,2025-06-20,Paediatrics,22,3,41959.0,48,Yes,Cash
+P3899,2025-01-21,Orthopaedics,3,4,30190.0,14,No,Govt Scheme
+P3900,2025-02-17,Cardiology,31,4,58703.0,22,No,Insurance
+P3901,2025-06-15,Paediatrics,21,4,46420.0,20,No,Cash
+P3902,2025-04-27,Neurology,55,7,79378.0,59,No,Insurance
+P3903,2025-01-29,Cardiology,43,3,28622.0,27,No,Cash
+P3904,2025-06-04,Cardiology,66,3,38853.0,58,No,Insurance
+P3905,2025-02-22,Orthopaedics,11,3,54103.0,34,No,Insurance
+P3906,2025-04-28,Oncology,51,5,58133.0,33,No,Cash
+P3907,2025-04-21,Orthopaedics,37,2,22525.0,26,No,Insurance
+P3908,2025-04-27,Oncology,91,2,16835.0,35,No,Cash
+P3909,2025-04-20,General Medicine,66,8,76728.0,32,No,Cash
+P3910,2025-04-27,Oncology,89,4,41819.0,103,No,Insurance
+P3911,2025-02-01,General Medicine,23,2,29392.0,5,No,Insurance
+P3912,2025-04-23,General Medicine,66,5,44117.0,8,No,Govt Scheme
+P3913,2025-02-28,Cardiology,1,1,16227.0,56,No,Cash
+P3914,2025-04-13,Orthopaedics,33,4,44752.0,38,No,Govt Scheme
+P3915,2025-05-23,Paediatrics,1,13,85140.0,12,No,Cash
+P3916,2025-01-25,Orthopaedics,67,2,32676.0,76,No,Cash
+P3917,2025-04-07,Paediatrics,69,5,47869.0,23,Yes,Insurance
+P3918,2025-05-01,Cardiology,4,5,43730.0,23,No,Insurance
+P3919,2025-06-16,Neurology,62,10,103510.0,42,No,Cash
+P3920,2025-01-04,General Medicine,50,3,37234.0,144,No,Insurance
+P3921,2025-03-26,General Medicine,89,1,17852.0,31,Yes,Cash
+P3922,2025-02-15,Orthopaedics,12,3,40582.0,11,No,Cash
+P3923,2025-03-06,General Medicine,41,4,35824.0,30,No,Cash
+P3924,2025-02-09,Paediatrics,72,8,111348.0,39,Yes,Cash
+P3925,2025-05-06,Orthopaedics,60,6,40154.0,22,No,Insurance
+P3926,2025-02-02,Cardiology,56,9,78504.0,17,No,Cash
+P3927,2025-04-14,Cardiology,62,12,150737.0,46,No,Cash
+P3928,2025-03-20,Cardiology,38,5,42382.0,14,No,Govt Scheme
+P3929,2025-04-12,General Medicine,16,6,59111.0,92,Yes,Govt Scheme
+P3930,2025-06-24,Cardiology,16,3,24235.0,55,No,Cash
+P3931,2025-02-28,Neurology,18,1,24854.0,107,No,Insurance
+P3932,2025-06-16,Cardiology,12,1,18550.0,15,No,Govt Scheme
+P3933,2025-03-19,General Medicine,66,4,55050.0,58,No,Cash
+P3934,2025-01-08,Cardiology,56,3,37619.0,42,No,Govt Scheme
+P3935,2025-01-01,Paediatrics,8,1,10889.0,10,Yes,Insurance
+P3936,2025-04-18,Paediatrics,90,2,19643.0,58,No,Cash
+P3937,2025-02-14,Cardiology,6,1,14977.0,17,No,Insurance
+P3938,2025-05-04,Orthopaedics,33,2,33608.0,28,No,Insurance
+P3939,2025-01-09,Oncology,90,3,38059.0,34,No,Cash
+P3940,2025-05-29,Cardiology,86,1,21126.0,16,No,Cash
+P3941,2025-06-12,General Medicine,54,14,87644.0,28,No,Insurance
+P3942,2025-04-05,General Medicine,25,1,25128.0,33,Yes,Insurance
+P3943,2025-03-16,Cardiology,26,6,73244.0,5,Yes,Cash
+P3944,2025-06-20,General Medicine,37,1,12782.0,38,No,Cash
+P3945,2025-06-27,Cardiology,57,2,21272.0,103,No,Govt Scheme
+P3946,2025-02-12,Paediatrics,22,1,27295.0,70,Yes,Insurance
+P3947,2025-03-26,Cardiology,78,5,43930.0,65,No,Cash
+P3948,2025-03-19,Paediatrics,84,14,189745.0,11,No,Cash
+P3949,2025-01-17,Paediatrics,38,4,38047.0,32,No,Cash
+P3950,2025-05-01,Cardiology,81,7,90809.0,12,No,Govt Scheme
+P3951,2025-05-09,General Medicine,74,2,23002.0,9,No,Cash
+P3952,2025-05-12,Cardiology,74,2,35791.0,10,No,Cash
+P3953,2025-04-21,Cardiology,62,6,77833.0,49,Yes,Cash
+P3954,2025-06-02,General Medicine,66,11,155243.0,58,No,Govt Scheme
+P3955,2025-04-22,Cardiology,25,5,71520.0,36,No,Cash
+P3956,2025-05-23,Oncology,3,9,108778.0,53,No,Cash
+P3957,2025-06-22,Oncology,36,5,52886.0,9,Yes,Cash
+P3958,2025-03-11,Cardiology,13,5,29465.0,14,No,Insurance
+P3959,2025-06-02,Paediatrics,66,2,22456.0,40,No,Cash
+P3960,2025-05-16,Paediatrics,27,2,24296.0,50,No,Govt Scheme
+P3961,2025-05-04,Cardiology,82,3,48667.0,40,No,Cash
+P3962,2025-04-14,Oncology,33,2,33265.0,6,No,Cash
+P3963,2025-03-08,Orthopaedics,3,4,52125.0,64,No,Govt Scheme
+P3964,2025-05-05,Cardiology,48,1,23951.0,14,No,Cash
+P3965,2025-06-02,Oncology,44,4,65494.0,9,No,Insurance
+P3966,2025-05-24,Cardiology,57,2,20399.0,41,No,Cash
+P3967,2025-04-03,Orthopaedics,35,1,19458.0,82,No,Insurance
+P3968,2025-02-03,Neurology,34,2,21845.0,53,No,Cash
+P3969,2025-06-14,Orthopaedics,75,11,125284.0,32,Yes,Insurance
+P3970,2025-06-20,General Medicine,2,7,70814.0,16,No,Insurance
+P3971,2025-01-02,Neurology,72,4,24125.0,71,No,Cash
+P3972,2025-03-17,Paediatrics,78,5,77287.0,5,No,Cash
+P3973,2025-06-08,Paediatrics,85,9,91834.0,59,Yes,Insurance
+P3974,2025-05-02,Oncology,62,8,117128.0,29,Yes,Cash
+P3975,2025-01-31,General Medicine,63,3,50924.0,12,No,Insurance
+P3976,2025-04-10,Cardiology,6,4,52144.0,42,No,Cash
+P3977,2025-04-05,General Medicine,89,2,20420.0,22,No,Cash
+P3978,2025-02-10,Paediatrics,20,5,61663.0,18,No,Govt Scheme
+P3979,2025-05-05,General Medicine,91,5,51316.0,16,No,Govt Scheme
+P3980,2025-01-25,Oncology,54,5,81533.0,48,No,Insurance
+P3981,2025-05-11,Oncology,58,5,61059.0,14,No,Insurance
+P3982,2025-05-25,Paediatrics,9,3,42479.0,110,No,Insurance
+P3983,2025-05-02,General Medicine,4,2,27271.0,46,No,Insurance
+P3984,2025-03-20,Neurology,53,8,109404.0,24,Yes,Insurance
+P3985,2025-03-18,General Medicine,25,5,66185.0,18,No,Cash
+P3986,2025-05-02,Cardiology,47,4,36308.0,31,No,Insurance
+P3987,2025-03-22,Neurology,25,1,19821.0,46,No,Cash
+P3988,2025-02-24,General Medicine,51,2,19679.0,32,No,Insurance
+P3989,2025-06-03,Oncology,71,1,22236.0,64,No,Insurance
+P3990,2025-03-28,General Medicine,29,1,16911.0,32,No,Cash
+P3991,2025-04-18,Cardiology,65,2,34180.0,56,No,Insurance
+P3992,2025-03-01,Paediatrics,9,2,24416.0,51,No,Insurance
+P3993,2025-03-25,Paediatrics,23,3,26568.0,23,No,Insurance
+P3994,2025-02-26,Cardiology,53,5,63535.0,30,No,Insurance
+P3995,2025-01-24,Orthopaedics,16,5,63367.0,55,No,Insurance
+P3996,2025-01-12,Cardiology,73,2,12262.0,7,No,Insurance
+P3997,2025-03-10,Neurology,30,5,50681.0,44,No,Insurance
+P3998,2025-05-14,Paediatrics,69,4,24136.0,36,No,Insurance
+P3999,2025-03-28,General Medicine,18,3,34391.0,5,No,Govt Scheme
+P4000,2025-05-23,Cardiology,56,3,31135.0,5,No,Cash
+P4001,2025-06-22,Neurology,90,1,15311.0,5,No,Cash
+P4002,2025-01-27,Orthopaedics,20,1,12929.0,23,No,Insurance
+P4003,2025-03-14,Neurology,13,2,32330.0,23,No,Cash
+P4004,2025-04-01,General Medicine,18,3,23378.0,27,No,Insurance
+P4005,2025-01-06,Oncology,46,4,58747.0,37,No,Cash
+P4006,2025-03-04,Cardiology,79,8,111469.0,5,No,Insurance
+P4007,2025-01-28,Orthopaedics,51,4,35657.0,42,No,Insurance
+P4008,2025-05-24,Oncology,21,3,37171.0,61,No,Cash
+P4009,2025-02-07,Paediatrics,68,3,40218.0,31,No,Cash
+P4010,2025-04-26,General Medicine,53,5,32054.0,31,No,Insurance
+P4011,2025-01-25,Neurology,42,9,87452.0,33,No,Govt Scheme
+P4012,2025-06-21,Cardiology,59,1,19070.0,74,No,Govt Scheme
+P4013,2025-02-26,Orthopaedics,44,9,88943.0,31,No,Cash
+P4014,2025-06-19,Cardiology,42,2,20414.0,28,No,Insurance
+P4015,2025-03-06,Cardiology,81,4,49614.0,23,No,Cash
+P4016,2025-01-01,Paediatrics,43,7,72321.0,14,Yes,Cash
+P4017,2025-04-18,Neurology,51,15,165889.0,20,No,Cash
+P4018,2025-04-01,Orthopaedics,45,7,60829.0,24,No,Cash
+P4019,2025-02-01,Paediatrics,44,6,15692.0,39,No,Cash
+P4020,2025-05-25,Paediatrics,11,6,57207.0,34,Yes,Insurance
+P4021,2025-01-12,General Medicine,84,2,20670.0,10,Yes,Insurance
+P4022,2025-03-22,Orthopaedics,7,3,43001.0,13,No,Insurance
+P4023,2025-06-26,General Medicine,70,4,31012.0,24,No,Cash
+P4024,2025-01-04,General Medicine,69,4,54452.0,36,Yes,Cash
+P4025,2025-05-23,Oncology,11,5,63470.0,23,No,Cash
+P4026,2025-03-15,Cardiology,65,3,37607.0,77,No,Cash
+P4027,2025-02-19,General Medicine,5,8,112043.0,9,No,Cash
+P4028,2025-06-20,Cardiology,37,2,11012.0,20,No,Cash
+P4029,2025-04-24,Neurology,69,5,62248.0,8,No,Insurance
+P4030,2025-01-24,Neurology,23,6,64940.0,22,No,Insurance
+P4031,2025-06-28,Cardiology,40,3,34184.0,40,No,Insurance
+P4032,2025-04-19,Neurology,12,7,77026.0,52,No,Cash
+P4033,2025-01-20,Orthopaedics,74,7,65735.0,5,No,Insurance
+P4034,2025-03-14,Orthopaedics,89,12,84627.0,14,No,Insurance
+P4035,2025-06-16,Paediatrics,79,5,59815.0,107,No,Cash
+P4036,2025-01-19,Paediatrics,48,2,27166.0,17,No,Insurance
+P4037,2025-05-01,General Medicine,67,3,40175.0,20,No,Insurance
+P4038,2025-04-21,General Medicine,43,8,83857.0,56,No,Insurance
+P4039,2025-02-24,General Medicine,55,3,46259.0,31,No,Govt Scheme
+P4040,2025-02-01,General Medicine,69,3,49970.0,11,No,Govt Scheme
+P4041,2025-06-09,Cardiology,87,2,19095.0,13,No,Cash
+P4042,2025-03-04,Orthopaedics,82,3,47202.0,5,No,Insurance
+P4043,2025-05-15,Paediatrics,55,7,86844.0,19,No,Govt Scheme
+P4044,2025-01-12,Neurology,50,3,40209.0,21,Yes,Govt Scheme
+P4045,2025-01-28,General Medicine,90,2,30310.0,41,No,Cash
+P4046,2025-06-20,Neurology,24,1,19375.0,19,No,Insurance
+P4047,2025-01-26,Cardiology,83,4,42561.0,44,No,Cash
+P4048,2025-01-26,Cardiology,34,5,96325.0,8,No,Cash
+P4049,2025-02-23,General Medicine,43,4,37261.0,20,No,Cash
+P4050,2025-01-25,General Medicine,29,1,13970.0,42,No,Insurance
+P4051,2025-04-21,Oncology,8,2,30381.0,49,No,Cash
+P4052,2025-02-11,General Medicine,64,1,18124.0,55,No,Insurance
+P4053,2025-03-24,General Medicine,38,2,29978.0,25,No,Cash
+P4054,2025-03-09,Orthopaedics,53,2,30472.0,20,No,Cash
+P4055,2025-05-06,Paediatrics,66,3,44574.0,6,No,Govt Scheme
+P4056,2025-06-28,Neurology,76,2,31211.0,9,No,Govt Scheme
+P4057,2025-05-17,General Medicine,31,5,67003.0,75,No,Cash
+P4058,2025-04-17,Cardiology,80,1,11638.0,15,No,Insurance
+P4059,2025-01-24,Paediatrics,45,3,34396.0,72,No,Insurance
+P4060,2025-02-08,Orthopaedics,79,2,28175.0,15,No,Cash
+P4061,2025-02-23,Paediatrics,42,3,18641.0,27,No,Cash
+P4062,2025-01-19,General Medicine,87,5,56799.0,41,No,Insurance
+P4063,2025-03-10,Paediatrics,1,3,32243.0,11,No,Insurance
+P4064,2025-03-12,Neurology,32,6,60685.0,85,No,Cash
+P4065,2025-02-01,Orthopaedics,58,4,65728.0,45,No,Insurance
+P4066,2025-04-13,Oncology,66,5,69053.0,25,No,Cash
+P4067,2025-06-28,Cardiology,33,7,81508.0,17,No,Cash
+P4068,2025-03-29,Cardiology,88,7,60768.0,32,No,Govt Scheme
+P4069,2025-04-14,Oncology,83,5,73823.0,52,Yes,Cash
+P4070,2025-01-30,General Medicine,38,7,56972.0,16,No,Govt Scheme
+P4071,2025-02-18,Cardiology,11,2,24910.0,45,No,Insurance
+P4072,2025-04-13,Neurology,86,13,149417.0,93,No,Cash
+P4073,2025-03-08,General Medicine,67,21,221876.0,15,No,Insurance
+P4074,2025-01-22,Oncology,57,7,69656.0,26,Yes,Insurance
+P4075,2025-02-15,General Medicine,53,5,42925.0,66,No,Cash
+P4076,2025-05-20,Orthopaedics,69,5,76531.0,26,No,Insurance
+P4077,2025-06-25,General Medicine,76,2,16882.0,79,No,Govt Scheme
+P4078,2025-04-18,General Medicine,12,5,67775.0,20,No,Insurance
+P4079,2025-06-08,Orthopaedics,36,2,24157.0,52,No,Insurance
+P4080,2025-06-07,Oncology,1,2,19842.0,9,No,Cash
+P4081,2025-03-01,Orthopaedics,14,4,43693.0,43,No,Cash
+P4082,2025-04-07,Orthopaedics,26,2,28619.0,35,No,Insurance
+P4083,2025-05-25,Oncology,22,10,72886.0,13,No,Cash
+P4084,2025-04-18,Paediatrics,70,6,88061.0,35,No,Insurance
+P4085,2025-05-09,General Medicine,49,1,18000.0,9,No,Cash
+P4086,2025-04-22,Neurology,75,2,18792.0,34,No,Govt Scheme
+P4087,2025-06-21,Paediatrics,43,2,21717.0,50,No,Insurance
+P4088,2025-02-26,Oncology,5,3,26376.0,36,No,Cash
+P4089,2025-02-07,Paediatrics,6,8,89328.0,19,No,Govt Scheme
+P4090,2025-01-30,General Medicine,60,7,73582.0,20,No,Govt Scheme
+P4091,2025-01-18,Oncology,45,5,34255.0,68,Yes,Insurance
+P4092,2025-05-15,Paediatrics,5,6,47558.0,15,No,Govt Scheme
+P4093,2025-04-27,Oncology,22,2,29952.0,46,No,Cash
+P4094,2025-01-29,General Medicine,74,1,19371.0,14,No,Insurance
+P4095,2025-05-14,Orthopaedics,55,7,119097.0,9,No,Govt Scheme
+P4096,2025-02-22,Paediatrics,78,6,79911.0,6,No,Cash
+P4097,2025-01-15,Neurology,60,4,26160.0,15,No,Insurance
+P4098,2025-01-15,Orthopaedics,73,7,87624.0,21,No,Insurance
+P4099,2025-05-04,Neurology,15,6,60410.0,39,No,Insurance
+P4100,2025-02-08,General Medicine,79,4,47529.0,37,No,Cash
+P4101,2025-06-01,Paediatrics,41,5,46987.0,25,No,Insurance
+P4102,2025-05-14,Oncology,57,3,45048.0,16,No,Insurance
+P4103,2025-04-22,Paediatrics,3,2,31798.0,13,No,Cash
+P4104,2025-05-09,Orthopaedics,13,4,48499.0,9,No,Cash
+P4105,2025-04-27,General Medicine,72,1,14633.0,24,No,Cash
+P4106,2025-03-25,Cardiology,24,1,22095.0,18,Yes,Insurance
+P4107,2025-04-27,Paediatrics,11,2,33626.0,68,No,Cash
+P4108,2025-03-31,General Medicine,5,4,55808.0,47,No,Insurance
+P4109,2025-05-04,General Medicine,45,6,60038.0,78,No,Cash
+P4110,2025-06-21,Cardiology,35,4,27707.0,7,No,Insurance
+P4111,2025-05-20,General Medicine,58,2,27893.0,31,Yes,Insurance
+P4112,2025-03-08,Paediatrics,35,4,40176.0,70,No,Cash
+P4113,2025-04-22,Cardiology,49,2,29995.0,55,No,Govt Scheme
+P4114,2025-03-01,Cardiology,75,3,54299.0,22,No,Cash
+P4115,2025-03-14,Orthopaedics,81,2,33426.0,20,No,Insurance
+P4116,2025-06-27,Neurology,62,11,131844.0,51,No,Govt Scheme
+P4117,2025-02-26,Orthopaedics,68,4,44555.0,21,No,Govt Scheme
+P4118,2025-01-06,Cardiology,3,2,29295.0,48,No,Insurance
+P4119,2025-03-14,Neurology,4,6,30102.0,71,No,Insurance
+P4120,2025-06-20,Oncology,6,2,17236.0,99,No,Cash
+P4121,2025-02-19,Oncology,53,5,55982.0,84,No,Cash
+P4122,2025-03-12,Neurology,30,3,24990.0,73,No,Insurance
+P4123,2025-05-12,Oncology,31,4,64026.0,36,No,Govt Scheme
+P4124,2025-01-26,Cardiology,43,8,105623.0,19,No,Govt Scheme
+P4125,2025-01-26,General Medicine,35,4,62859.0,36,No,Insurance
+P4126,2025-05-08,Paediatrics,80,10,96779.0,16,No,Insurance
+P4127,2025-06-18,Cardiology,24,4,50890.0,13,No,Insurance
+P4128,2025-02-10,Cardiology,56,2,27611.0,68,No,Insurance
+P4129,2025-03-03,Cardiology,56,2,27443.0,38,No,Insurance
+P4130,2025-05-02,Orthopaedics,16,3,27321.0,21,No,Cash
+P4131,2025-02-16,Paediatrics,80,2,28716.0,22,No,Cash
+P4132,2025-05-30,General Medicine,1,5,48438.0,72,No,Cash
+P4133,2025-06-23,Paediatrics,53,5,60448.0,35,No,Insurance
+P4134,2025-05-07,Neurology,8,2,24317.0,21,No,Insurance
+P4135,2025-01-29,Orthopaedics,19,2,32977.0,17,No,Insurance
+P4136,2025-04-21,Paediatrics,81,11,90805.0,29,Yes,Cash
+P4137,2025-05-25,Oncology,5,2,26805.0,80,No,Cash
+P4138,2025-02-08,Oncology,19,3,36364.0,13,No,Insurance
+P4139,2025-02-10,Orthopaedics,22,7,72997.0,61,No,Cash
+P4140,2025-06-09,Neurology,59,6,59991.0,119,No,Govt Scheme
+P4141,2025-05-14,Neurology,62,3,41680.0,40,No,Govt Scheme
+P4142,2025-05-01,Paediatrics,20,4,45448.0,5,No,Cash
+P4143,2025-04-06,Neurology,79,7,99254.0,16,No,Insurance
+P4144,2025-01-16,Orthopaedics,80,4,45055.0,11,No,Cash
+P4145,2025-03-13,Cardiology,84,7,89581.0,42,No,Cash
+P4146,2025-03-12,General Medicine,21,5,57941.0,17,No,Cash
+P4147,2025-05-07,Neurology,84,8,50105.0,13,No,Cash
+P4148,2025-04-04,Cardiology,60,8,123786.0,134,No,Govt Scheme
+P4149,2025-03-12,Paediatrics,86,5,33810.0,25,Yes,Govt Scheme
+P4150,2025-02-22,Paediatrics,50,6,80239.0,27,No,Insurance
+P4151,2025-03-10,Cardiology,58,1,18087.0,44,No,Insurance
+P4152,2025-06-02,Oncology,75,5,55603.0,60,No,Insurance
+P4153,2025-04-04,Cardiology,11,2,25184.0,16,No,Insurance
+P4154,2025-03-13,Neurology,67,2,40511.0,52,No,Cash
+P4155,2025-05-07,Cardiology,14,5,45175.0,110,No,Govt Scheme
+P4156,2025-02-13,General Medicine,73,2,17304.0,43,No,Cash
+P4157,2025-06-29,Cardiology,53,1,18723.0,53,No,Insurance
+P4158,2025-06-05,General Medicine,54,6,86297.0,58,No,Cash
+P4159,2025-06-12,Orthopaedics,9,10,96022.0,14,No,Insurance
+P4160,2025-03-10,Neurology,56,6,47156.0,5,No,Insurance
+P4161,2025-06-17,General Medicine,59,6,62184.0,35,No,Insurance
+P4162,2025-05-13,Oncology,15,4,46575.0,9,No,Cash
+P4163,2025-06-11,Cardiology,63,1,20151.0,66,No,Insurance
+P4164,2025-06-09,General Medicine,22,1,23398.0,45,No,Cash
+P4165,2025-04-08,Cardiology,13,1,21881.0,14,Yes,Insurance
+P4166,2025-02-27,Cardiology,7,2,34405.0,12,No,Govt Scheme
+P4167,2025-04-01,General Medicine,70,2,21505.0,25,No,Cash
+P4168,2025-03-09,Orthopaedics,29,5,60069.0,44,No,Insurance
+P4169,2025-05-04,General Medicine,40,2,29735.0,11,Yes,Govt Scheme
+P4170,2025-02-23,General Medicine,58,6,41262.0,47,No,Insurance
+P4171,2025-06-12,Paediatrics,6,4,45416.0,76,No,Insurance
+P4172,2025-06-19,Orthopaedics,31,4,55859.0,34,No,Insurance
+P4173,2025-06-12,Cardiology,30,2,25321.0,37,No,Govt Scheme
+P4174,2025-05-12,Cardiology,78,2,24952.0,49,No,Cash
+P4175,2025-03-27,Paediatrics,89,4,53782.0,18,No,Cash
+P4176,2025-06-28,Neurology,55,2,30072.0,12,No,Insurance
+P4177,2025-05-31,Paediatrics,79,2,13586.0,34,No,Cash
+P4178,2025-05-19,Cardiology,6,7,103272.0,39,No,Govt Scheme
+P4179,2025-06-09,Orthopaedics,74,3,37161.0,5,No,Insurance
+P4180,2025-06-04,Cardiology,17,1,10359.0,28,No,Insurance
+P4181,2025-04-10,Oncology,75,4,52752.0,22,No,Insurance
+P4182,2025-01-09,Orthopaedics,23,1,18967.0,22,No,Insurance
+P4183,2025-06-23,Cardiology,45,4,54383.0,20,No,Cash
+P4184,2025-03-28,Cardiology,31,7,48757.0,33,Yes,Govt Scheme
+P4185,2025-04-30,Neurology,49,2,35560.0,13,No,Cash
+P4186,2025-06-16,Cardiology,12,1,10409.0,16,No,Insurance
+P4187,2025-04-15,Orthopaedics,83,2,22725.0,54,Yes,Cash
+P4188,2025-02-06,Paediatrics,42,3,36139.0,5,No,Insurance
+P4189,2025-06-29,Cardiology,6,3,56121.0,36,No,Cash
+P4190,2025-03-22,Neurology,61,4,64719.0,20,Yes,Cash
+P4191,2025-03-01,General Medicine,34,7,66839.0,61,No,Insurance
+P4192,2025-05-13,General Medicine,13,4,58761.0,54,No,Cash
+P4193,2025-02-09,Cardiology,6,1,14442.0,75,No,Insurance
+P4194,2025-02-01,Cardiology,19,5,74684.0,49,No,Insurance
+P4195,2025-03-30,General Medicine,31,2,31155.0,37,No,Govt Scheme
+P4196,2025-06-28,General Medicine,87,3,47805.0,6,No,Insurance
+P4197,2025-02-13,Orthopaedics,20,2,21554.0,24,No,Cash
+P4198,2025-06-03,General Medicine,71,6,57732.0,58,No,Insurance
+P4199,2025-05-25,Cardiology,50,11,146731.0,57,No,Cash
+P4200,2025-02-26,Cardiology,50,2,29889.0,65,Yes,Cash
+P4201,2025-05-19,Paediatrics,65,3,44046.0,33,No,Insurance
+P4202,2025-05-23,Paediatrics,30,1,24308.0,20,Yes,Cash
+P4203,2025-05-06,Paediatrics,48,6,75707.0,5,No,Insurance
+P4204,2025-04-05,General Medicine,70,3,35577.0,47,No,Cash
+P4205,2025-03-17,Orthopaedics,75,2,35808.0,56,Yes,Govt Scheme
+P4206,2025-03-23,Orthopaedics,23,5,64123.0,12,No,Cash
+P4207,2025-02-26,Paediatrics,21,2,28001.0,18,No,Cash
+P4208,2025-01-12,Oncology,32,2,21662.0,20,No,Cash
+P4209,2025-06-28,Neurology,76,8,72582.0,5,No,Cash
+P4210,2025-02-17,Cardiology,72,7,82330.0,23,No,Cash
+P4211,2025-03-20,General Medicine,70,1,12111.0,36,No,Insurance
+P4212,2025-04-06,Neurology,68,3,25922.0,14,No,Insurance
+P4213,2025-05-14,Cardiology,1,2,21855.0,12,No,Insurance
+P4214,2025-04-05,Cardiology,51,3,38780.0,28,No,Cash
+P4215,2025-03-09,General Medicine,78,2,20328.0,45,No,Cash
+P4216,2025-04-18,Oncology,23,12,85554.0,12,No,Insurance
+P4217,2025-04-12,General Medicine,81,4,38576.0,124,No,Insurance
+P4218,2025-03-26,Orthopaedics,63,2,30725.0,79,No,Cash
+P4219,2025-03-17,Paediatrics,38,1,17822.0,35,No,Insurance
+P4220,2025-06-12,Orthopaedics,56,2,30569.0,84,No,Insurance
+P4221,2025-03-25,Cardiology,34,14,91892.0,25,No,Insurance
+P4222,2025-05-24,General Medicine,57,4,47062.0,48,No,Insurance
+P4223,2025-06-28,General Medicine,46,5,47193.0,23,No,Insurance
+P4224,2025-05-29,General Medicine,87,2,21381.0,48,No,Cash
+P4225,2025-06-05,General Medicine,23,2,17293.0,17,No,Insurance
+P4226,2025-03-12,General Medicine,90,3,44360.0,51,No,Insurance
+P4227,2025-03-01,Paediatrics,68,9,54433.0,48,No,Govt Scheme
+P4228,2025-05-20,Cardiology,20,1,25086.0,79,No,Insurance
+P4229,2025-01-01,Cardiology,51,4,25041.0,45,No,Cash
+P4230,2025-05-26,Orthopaedics,34,3,42952.0,34,No,Cash
+P4231,2025-03-19,Cardiology,8,4,45646.0,22,No,Cash
+P4232,2025-01-05,Cardiology,39,11,135175.0,13,No,Insurance
+P4233,2025-01-15,Cardiology,79,1,16556.0,14,No,Insurance
+P4234,2025-06-13,Oncology,76,1,26411.0,34,No,Insurance
+P4235,2025-04-08,General Medicine,29,3,35216.0,24,No,Cash
+P4236,2025-06-11,Cardiology,28,14,154504.0,26,No,Govt Scheme
+P4237,2025-01-16,Cardiology,23,1,16405.0,8,No,Govt Scheme
+P4238,2025-02-06,General Medicine,29,2,31882.0,18,No,Insurance
+P4239,2025-04-08,Orthopaedics,71,5,51914.0,34,No,Cash
+P4240,2025-03-09,Oncology,30,3,46259.0,34,No,Cash
+P4241,2025-05-27,Oncology,46,6,44943.0,19,No,Govt Scheme
+P4242,2025-03-05,General Medicine,90,10,128551.0,24,No,Cash
+P4243,2025-02-11,Orthopaedics,86,4,40981.0,13,No,Insurance
+P4244,2025-05-21,General Medicine,48,6,63605.0,23,Yes,Govt Scheme
+P4245,2025-01-28,Orthopaedics,22,4,72311.0,10,No,Cash
+P4246,2025-02-08,Neurology,52,1,21467.0,58,No,Cash
+P4247,2025-01-22,Cardiology,55,2,14131.0,8,No,Insurance
+P4248,2025-03-15,Neurology,85,5,55167.0,8,No,Insurance
+P4249,2025-03-17,Orthopaedics,4,6,49988.0,37,No,Insurance
+P4250,2025-01-16,General Medicine,15,3,40437.0,51,No,Insurance
+P4251,2025-04-01,Paediatrics,90,3,46828.0,67,No,Cash
+P4252,2025-04-18,Neurology,46,2,22118.0,28,No,Cash
+P4253,2025-01-31,Paediatrics,1,3,37324.0,22,No,Insurance
+P4254,2025-01-17,Orthopaedics,48,2,23707.0,36,No,Cash
+P4255,2025-05-05,Cardiology,26,2,23314.0,16,No,Insurance
+P4256,2025-04-21,Orthopaedics,65,1,15339.0,38,No,Cash
+P4257,2025-04-01,Paediatrics,2,2,33013.0,50,No,Insurance
+P4258,2025-04-29,Cardiology,37,8,97313.0,44,No,Insurance
+P4259,2025-02-15,Neurology,25,2,23328.0,24,No,Govt Scheme
+P4260,2025-02-12,General Medicine,70,3,48265.0,5,No,Govt Scheme
+P4261,2025-01-04,Oncology,87,3,17751.0,29,No,Cash
+P4262,2025-03-25,Orthopaedics,47,3,16571.0,22,No,Cash
+P4263,2025-05-01,Paediatrics,34,4,43055.0,32,No,Insurance
+P4264,2025-06-03,Orthopaedics,91,1,15483.0,34,No,Insurance
+P4265,2025-03-17,Paediatrics,42,4,34933.0,32,No,Cash
+P4266,2025-03-29,Cardiology,52,6,104641.0,32,No,Govt Scheme
+P4267,2025-03-25,Cardiology,82,7,72871.0,7,No,Insurance
+P4268,2025-03-13,Paediatrics,5,5,53879.0,64,No,Govt Scheme
+P4269,2025-04-29,Orthopaedics,2,1,16928.0,8,No,Insurance
+P4270,2025-03-29,Neurology,62,3,25580.0,21,No,Cash
+P4271,2025-06-02,Neurology,84,1,21441.0,50,No,Insurance
+P4272,2025-01-08,Neurology,38,4,31433.0,61,No,Cash
+P4273,2025-03-06,Cardiology,90,3,27428.0,40,No,Insurance
+P4274,2025-04-07,Oncology,41,4,48864.0,28,No,Insurance
+P4275,2025-05-04,Cardiology,41,1,12443.0,23,No,Insurance
+P4276,2025-06-02,Orthopaedics,13,4,54303.0,38,No,Insurance
+P4277,2025-05-03,Neurology,18,7,65120.0,18,No,Govt Scheme
+P4278,2025-02-18,Paediatrics,52,6,81077.0,33,No,Govt Scheme
+P4279,2025-02-19,Cardiology,63,3,34639.0,7,No,Insurance
+P4280,2025-03-05,Orthopaedics,43,5,61537.0,38,No,Cash
+P4281,2025-02-05,General Medicine,71,4,42294.0,5,Yes,Cash
+P4282,2025-06-09,Paediatrics,32,4,40456.0,72,No,Insurance
+P4283,2025-06-11,Cardiology,38,8,83928.0,14,No,Cash
+P4284,2025-01-26,General Medicine,8,4,41964.0,71,No,Insurance
+P4285,2025-02-10,Orthopaedics,75,2,31953.0,16,No,Cash
+P4286,2025-06-27,General Medicine,28,2,24738.0,23,No,Cash
+P4287,2025-01-16,Cardiology,22,3,35585.0,58,No,Insurance
+P4288,2025-06-22,Orthopaedics,48,1,20561.0,13,No,Insurance
+P4289,2025-02-03,Neurology,5,2,32477.0,5,No,Govt Scheme
+P4290,2025-02-17,Oncology,57,1,21732.0,115,No,Insurance
+P4291,2025-06-02,Oncology,59,1,21551.0,23,No,Cash
+P4292,2025-02-18,Neurology,63,4,60065.0,46,No,Govt Scheme
+P4293,2025-06-07,Neurology,48,5,60962.0,35,No,Cash
+P4294,2025-05-25,Neurology,15,11,131488.0,53,No,Insurance
+P4295,2025-06-04,Orthopaedics,4,2,30796.0,37,No,Cash
+P4296,2025-02-05,Orthopaedics,19,8,66404.0,6,No,Insurance
+P4297,2025-03-07,General Medicine,20,6,76255.0,28,Yes,Govt Scheme
+P4298,2025-03-12,General Medicine,25,3,30652.0,55,No,Insurance
+P4299,2025-06-14,General Medicine,54,7,66014.0,23,No,Insurance
+P4300,2025-02-18,Cardiology,14,5,36926.0,35,No,Cash
+P4301,2025-06-19,Orthopaedics,60,1,26709.0,21,No,Govt Scheme
+P4302,2025-03-20,Paediatrics,53,2,21550.0,23,No,Cash
+P4303,2025-03-27,Oncology,62,3,36881.0,12,No,Cash
+P4304,2025-05-30,Cardiology,58,2,23160.0,25,No,Insurance
+P4305,2025-05-11,Cardiology,38,1,20422.0,39,No,Insurance
+P4306,2025-05-29,Cardiology,88,3,31195.0,25,No,Insurance
+P4307,2025-02-03,Oncology,68,4,39079.0,25,No,Cash
+P4308,2025-03-29,Neurology,83,1,17149.0,16,Yes,Insurance
+P4309,2025-03-25,Orthopaedics,63,1,18774.0,14,No,Insurance
+P4310,2025-06-21,Neurology,5,4,52624.0,46,No,Insurance
+P4311,2025-01-22,Cardiology,13,3,33506.0,46,No,Insurance
+P4312,2025-02-26,General Medicine,75,2,12684.0,42,Yes,Govt Scheme
+P4313,2025-06-07,Neurology,54,2,29671.0,59,Yes,Cash
+P4314,2025-02-09,Neurology,25,6,64568.0,5,No,Govt Scheme
+P4315,2025-03-05,General Medicine,18,1,19170.0,25,No,Insurance
+P4316,2025-05-04,Cardiology,44,12,144234.0,22,No,Cash
+P4317,2025-01-10,Orthopaedics,62,8,66371.0,21,No,Govt Scheme
+P4318,2025-03-01,Orthopaedics,51,9,124368.0,16,No,Cash
+P4319,2025-04-06,Orthopaedics,57,2,24275.0,29,No,Insurance
+P4320,2025-01-31,Orthopaedics,51,4,65093.0,5,No,Govt Scheme
+P4321,2025-02-07,General Medicine,85,3,24415.0,13,No,Cash
+P4322,2025-06-18,General Medicine,89,4,36781.0,17,No,Insurance
+P4323,2025-04-27,Cardiology,18,4,43085.0,56,No,Cash
+P4324,2025-01-05,Cardiology,43,8,96442.0,27,No,Cash
+P4325,2025-05-18,Cardiology,40,1,14132.0,5,Yes,Insurance
+P4326,2025-03-08,General Medicine,63,8,83720.0,5,No,Insurance
+P4327,2025-03-01,Orthopaedics,10,2,36239.0,83,No,Cash
+P4328,2025-02-19,General Medicine,53,1,15187.0,100,Yes,Insurance
+P4329,2025-03-30,Cardiology,29,2,25471.0,38,No,Cash
+P4330,2025-02-17,Cardiology,68,3,47518.0,20,No,Cash
+P4331,2025-01-26,Neurology,63,6,78241.0,32,No,Insurance
+P4332,2025-02-15,Paediatrics,88,3,43738.0,31,No,Cash
+P4333,2025-04-27,Neurology,17,2,13651.0,108,Yes,Cash
+P4334,2025-03-02,Cardiology,14,5,45692.0,60,No,Insurance
+P4335,2025-04-09,Cardiology,76,2,32314.0,29,Yes,Govt Scheme
+P4336,2025-02-12,Orthopaedics,50,6,94686.0,59,No,Insurance
+P4337,2025-01-21,Paediatrics,41,2,32518.0,8,No,Cash
+P4338,2025-05-24,Cardiology,79,2,26730.0,7,Yes,Insurance
+P4339,2025-06-19,Oncology,33,1,11312.0,51,No,Insurance
+P4340,2025-02-21,Cardiology,57,3,29739.0,41,Yes,Insurance
+P4341,2025-06-09,Paediatrics,73,5,53530.0,15,No,Insurance
+P4342,2025-05-04,Paediatrics,11,4,72760.0,71,No,Govt Scheme
+P4343,2025-02-25,Paediatrics,74,8,60160.0,46,No,Govt Scheme
+P4344,2025-03-16,Neurology,62,4,43014.0,9,No,Cash
+P4345,2025-04-29,Orthopaedics,9,4,42368.0,20,No,Insurance
+P4346,2025-04-26,Cardiology,73,8,87583.0,5,No,Insurance
+P4347,2025-06-06,Neurology,90,4,30549.0,64,No,Insurance
+P4348,2025-04-02,Orthopaedics,37,7,52721.0,35,No,Cash
+P4349,2025-01-29,Neurology,72,3,24510.0,5,No,Cash
+P4350,2025-01-05,Paediatrics,4,4,31245.0,26,Yes,Insurance
+P4351,2025-03-24,Orthopaedics,35,3,29137.0,15,No,Insurance
+P4352,2025-03-08,Neurology,26,3,34617.0,38,No,Cash
+P4353,2025-04-28,Oncology,5,6,88689.0,8,No,Insurance
+P4354,2025-06-17,Cardiology,34,2,24271.0,42,No,Insurance
+P4355,2025-06-04,General Medicine,20,9,75005.0,76,No,Insurance
+P4356,2025-02-13,Orthopaedics,81,1,17813.0,35,Yes,Govt Scheme
+P4357,2025-06-16,Neurology,13,5,67464.0,15,No,Govt Scheme
+P4358,2025-01-22,Cardiology,59,2,19026.0,24,No,Govt Scheme
+P4359,2025-02-11,Cardiology,4,1,14260.0,5,No,Cash
+P4360,2025-04-04,Cardiology,27,7,64957.0,27,No,Govt Scheme
+P4361,2025-06-24,Orthopaedics,33,4,42410.0,27,Yes,Cash
+P4362,2025-02-22,Cardiology,71,3,36274.0,46,No,Cash
+P4363,2025-03-08,Neurology,14,2,29622.0,38,No,Insurance
+P4364,2025-02-02,General Medicine,46,10,90433.0,26,No,Insurance
+P4365,2025-04-22,General Medicine,50,1,15490.0,23,No,Cash
+P4366,2025-02-08,Oncology,42,5,46798.0,51,Yes,Govt Scheme
+P4367,2025-02-12,Neurology,64,3,21557.0,83,No,Insurance
+P4368,2025-03-12,Cardiology,64,5,64405.0,35,No,Insurance
+P4369,2025-04-24,Neurology,27,4,31503.0,112,No,Cash
+P4370,2025-03-10,Neurology,41,2,25718.0,86,No,Cash
+P4371,2025-04-04,Oncology,18,2,28217.0,16,No,Govt Scheme
+P4372,2025-04-01,Neurology,44,4,51482.0,6,No,Cash
+P4373,2025-01-12,General Medicine,51,3,30365.0,19,No,Insurance
+P4374,2025-04-22,Oncology,5,4,59331.0,25,No,Govt Scheme
+P4375,2025-02-01,Paediatrics,89,6,83711.0,10,No,Govt Scheme
+P4376,2025-03-02,General Medicine,34,7,47838.0,18,No,Insurance
+P4377,2025-03-05,Oncology,66,1,8714.0,69,No,Insurance
+P4378,2025-02-25,General Medicine,80,3,34294.0,52,No,Cash
+P4379,2025-01-31,General Medicine,41,6,61345.0,33,No,Insurance
+P4380,2025-01-28,Orthopaedics,13,2,30863.0,18,No,Insurance
+P4381,2025-01-18,Paediatrics,22,4,62054.0,53,Yes,Cash
+P4382,2025-04-14,Oncology,43,5,82449.0,39,No,Cash
+P4383,2025-03-06,Orthopaedics,37,2,41237.0,55,No,Insurance
+P4384,2025-05-21,Orthopaedics,22,1,10351.0,7,No,Insurance
+P4385,2025-04-30,General Medicine,10,5,71166.0,20,No,Govt Scheme
+P4386,2025-05-29,Cardiology,90,9,55918.0,87,Yes,Govt Scheme
+P4387,2025-05-21,General Medicine,54,3,13433.0,31,No,Insurance
+P4388,2025-03-04,Paediatrics,40,6,42785.0,56,No,Govt Scheme
+P4389,2025-03-23,Paediatrics,23,2,23981.0,22,No,Cash
+P4390,2025-05-27,Orthopaedics,65,3,39050.0,25,No,Cash
+P4391,2025-02-06,Cardiology,14,1,12353.0,27,No,Cash
+P4392,2025-02-01,Paediatrics,89,3,38987.0,35,No,Cash
+P4393,2025-05-27,Orthopaedics,70,3,40025.0,60,No,Insurance
+P4394,2025-05-25,Neurology,69,2,21951.0,10,No,Insurance
+P4395,2025-04-01,Paediatrics,37,5,42921.0,27,No,Insurance
+P4396,2025-05-25,Orthopaedics,61,1,19415.0,51,No,Cash
+P4397,2025-05-20,Cardiology,71,1,22546.0,6,No,Govt Scheme
+P4398,2025-03-02,Orthopaedics,71,5,53423.0,10,No,Insurance
+P4399,2025-05-11,Paediatrics,24,1,14062.0,5,No,Cash
